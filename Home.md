@@ -3,9 +3,9 @@
 Welcome to the PhyNEST.jl wiki!
 [Introduction goes here]
 
-#Topics covered
+# Topics covered
 
-#Set-up
+# Set-up
 
 
-#More details
+# More details
