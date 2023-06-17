@@ -7,7 +7,7 @@ Welcome to the [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (Phylogen
 This page covers steps to go from a sequence alignment to estimating phylogenetic networks. More specifically, we go through extracting quartet site pattern frequencies from the alignment, using them to compute composite likelihood on a fixed topology, and estimating the topology that maximizes the composite likelihood using two heuristics (hill climbing and simulated annealing).
 
 - Input data
-- Quartet site pattern frequencies
+- Computing quartet site pattern frequencies from the data
 - Estimating phylogenetic networks using [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl)
 
 # Set-up
