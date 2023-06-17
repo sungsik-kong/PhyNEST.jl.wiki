@@ -8,7 +8,7 @@ This page covers steps to go from a sequence alignment to estimating phylogeneti
 
 - Input data
 - Computing quartet site pattern frequencies from the data
-- Estimating phylogenetic networks using [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl)
+- Estimating phylogenetic networks using `PhyNEST`
 
 # Set-up
 
@@ -16,7 +16,7 @@ This page covers steps to go from a sequence alignment to estimating phylogeneti
 
     >*Julia >= v1.7 is recommended to use PhyNEST.*
 
-- Install the Julia package [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl). You can check the version of the installed `PhyNEST` by typing `Pkg.status("PhyNEST")` in `julia` prompt. `Julia` can be closed by typing `exit()`.
+- Install the Julia package `PhyNEST`. You can check the version of the installed `PhyNEST` by typing `Pkg.status("PhyNEST")` in `julia` prompt. `Julia` can be closed by typing `exit()`.
 
 ```@julia
 julia> using Pkg
