@@ -1,1 +1,1 @@
-- [Home](https://github.com/sungsik-kong/PhyNEST.jl/wiki/home)
+- [1. Home](https://github.com/sungsik-kong/PhyNEST.jl/wiki/home)
