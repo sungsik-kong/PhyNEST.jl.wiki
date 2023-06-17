@@ -10,11 +10,12 @@ This page covers steps to go from a sequence alignment to estimating phylogeneti
 - Executing `PhyNEST`
 
 # Set-up
-- Download, install, and open [`Julia`](https://julialang.org).
+
+- Download, install, and open [`julia`](https://julialang.org).
 
     >*Julia >= v1.7 is recommended to use PhyNEST.*
 
-- Install the Julia package `PhyNEST`.
+- Install the Julia package [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl).
 
 ```@julia
 julia> using Pkg
