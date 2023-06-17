@@ -1,4 +1,5 @@
-Welcome to the [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (Phylogenetic Network Estimation using SiTe patterns) wiki! This page contains materials for a software workshop on phylogenetic networks for:
+Welcome to the [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (Phylogenetic Network Estimation using SiTe patterns) wiki! This page contains materials for a software workshop on phylogenetic networks in:
+
 - [2023 Botany](https://2023.botanyconference.org) (Boise, Idaho): [Methodological advances in reticulate evolution](https://2023.botanyconference.org/workshops.html)
 
 # Topics covered
