@@ -14,11 +14,12 @@ This page covers steps to go from a sequence alignment to estimating phylogeneti
 
     >*Julia >= v1.7 is recommended to use PhyNEST.*
 
-- Install the Julia package `PhyNEST`
+- Install the Julia package `PhyNEST`.
 ```@julia
-using Pkg
-Pkg.add("PhyNEST")
-using PhyNEST
+julia> using Pkg
+julia> Pkg.add("PhyNEST")
+julia> using PhyNEST
+julia> Pkg.status("PhyNEST")
 ```
 
 You can close `julia` by typing `exit()`.
