@@ -2,7 +2,7 @@ Welcome to the [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (**Phy**l
 
 [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) is a [`julia`](https://julialang.org) package for estimating phylogenetic networks from genomic data. This page contains materials for software workshop on phylogenetic networks and reticulate evolution in:
 
-- [2023 Botany](https://2023.botanyconference.org) (Boise, ID., USA): [Methodological advances in reticulate evolution](https://2023.botanyconference.org/workshops.html)
+- [Botany 2023](https://2023.botanyconference.org) (Boise, ID., USA): [Methodological advances in reticulate evolution](https://2023.botanyconference.org/workshops.html)
 
 # Topics covered
 
