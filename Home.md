@@ -8,7 +8,7 @@ This page covers steps to go from a sequence alignment to estimating phylogeneti
 
 - Input data
 - Quartet site pattern frequencies
-- Executing [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl)
+- Estimating phylogenetic networks using [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl)
 
 # Set-up
 
