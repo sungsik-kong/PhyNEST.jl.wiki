@@ -1,4 +1,4 @@
-Welcome to the [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (**Phy**logenetic **N**etwork **E**stimation using **S**i**T**e patterns) wiki! This page contains materials for a software workshop on phylogenetic networks in:
+Welcome to the [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (**Phy**logenetic **N**etwork **E**stimation using **S**i**T**e patterns) wiki! This page contains materials for software workshop on phylogenetic networks and reticulate evolution in:
 
 - [2023 Botany](https://2023.botanyconference.org) (Boise, Idaho): [Methodological advances in reticulate evolution](https://2023.botanyconference.org/workshops.html)
 
