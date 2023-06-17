@@ -16,14 +16,12 @@ This page covers steps to go from a sequence alignment to estimating phylogeneti
 
     >*Julia >= v1.7 is recommended to use PhyNEST.*
 
-- Install the Julia package [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl).
+- Install the Julia package [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (see below). You can close `julia` by typing `exit()`.
 
 ```@julia
 julia> using Pkg
 julia> Pkg.add("PhyNEST")
 julia> using PhyNEST
 ```
-
-You can close `julia` by typing `exit()`.
 
 - Install [Dendroscope](https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/dendroscope/) to visualize the final network
