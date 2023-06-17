@@ -1,4 +1,4 @@
-Welcome to the PhyNEST.jl wiki! This page contains materials for a software workshop on phylogenetic networks for:
+Welcome to the [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (Phylogenetic Network Estimation using SiTe patterns) wiki! This page contains materials for a software workshop on phylogenetic networks for:
 - [2023 Botany](https://2023.botanyconference.org) (Boise, Idaho): [Methodological advances in reticulate evolution](https://2023.botanyconference.org/workshops.html)
 
 # Topics covered
@@ -7,7 +7,7 @@ This page covers steps to go from a sequence alignment to estimating phylogeneti
 
 - Input data
 - Quartet site pattern frequencies
-- Executing `PhyNEST`
+- Executing [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl)
 
 # Set-up
 
