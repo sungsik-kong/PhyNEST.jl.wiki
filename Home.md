@@ -28,4 +28,4 @@ julia> Pkg.status("PhyNEST")
 julia> exit()
 ```
 
-- Download and install [Dendroscope](https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/dendroscope/) to visualize the final network.
+- Download and install [Dendroscope](https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/dendroscope/) to visualize the final network. Alternatively, you can use another [`julia`](https://julialang.org) package [`PhyloPlot`](https://github.com/cecileane/PhyloPlots.jl). 
