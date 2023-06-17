@@ -1,6 +1,6 @@
 Welcome to the [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (**Phy**logenetic **N**etwork **E**stimation using **S**i**T**e patterns) Wiki page! 
 
-`PhyNEST` is a `julia` package for estimating phylogenetic networks from genomic data. This page contains materials for software workshop on phylogenetic networks and reticulate evolution in:
+`PhyNEST` is a [`julia`](https://julialang.org) package for estimating phylogenetic networks from genomic data. This page contains materials for software workshop on phylogenetic networks and reticulate evolution in:
 
 - [2023 Botany](https://2023.botanyconference.org) (Boise, ID., USA): [Methodological advances in reticulate evolution](https://2023.botanyconference.org/workshops.html)
 
@@ -18,7 +18,7 @@ The workshop covers steps to go from a sequence alignment to estimating phylogen
 
     >*Julia >= v1.7 is recommended to use PhyNEST.*
 
-- Install the Julia package `PhyNEST`. You can check the version of the installed `PhyNEST` by typing `Pkg.status("PhyNEST")` in `julia` prompt. `Julia` can be closed by typing `exit()`.
+- Install the Julia package [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl). You can check the version of the installed `PhyNEST` by typing `Pkg.status("PhyNEST")` in `julia` prompt. `Julia` can be closed by typing `exit()`.
 
 ```@julia
 julia> using Pkg
