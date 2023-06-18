@@ -36,10 +36,13 @@ Describe empirical data
   ```
 </details>
 
->! Spoiler text
->! asdsada
-!Spoiler text
-! Spoiler text
+> This is a block quote,
+> using current syntax
+
+..but, the following is a spoiler!
+
+! This is a spoiler,
+! using a new syntax
 
 ## answer Qeustions
 q1. what is the spf of aabb for a quartet xyzk.
