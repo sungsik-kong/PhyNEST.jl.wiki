@@ -53,6 +53,8 @@ The alignment is parsed using the function `readPhylip("filename")`. The name of
 
 There are a few optional arguments. The progress can be visualized with `showProgress` option that takes a boolean argument (set as false in this example for brevity). Another Boolean option `checkpoint` creates the `.ckp` file. If `checkpoint=true`, a checkpoint file should appear in the working directory once the parsing the alignment is complete. The `.ckp` file will have the same name as the alignment file.
 
+In the following script, we parse the example PHYLIP alignment "sample_n5h1.phy", allow showing the progress, and create `.ckp` file upon completion.
+
 ```@julia
 julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=true, checkpoint=true)
 Progress: 100%[==================================================] Time: 0:00:22
