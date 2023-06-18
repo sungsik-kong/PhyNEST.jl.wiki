@@ -29,6 +29,7 @@ Describe empirical data
 ## Run 
 <details>
 <summary> <b>hide and show code upon click</b> </summary>
+  
   hide and show code upon click
   
   ```@julia
