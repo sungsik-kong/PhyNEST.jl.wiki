@@ -23,10 +23,6 @@ species_1 ACACTCGCTAGGGGGGGCTCGCGCTTGCGC
 species_2 ACCCTCGCTAGCGCTTGCTTGCTCCCGCGC
 ```
 
-- description - 5 taxa, bp, outgroup
-- simulation pipeline
-- file format : phylip
-
 ## readPhylip
 
 ## readCheckPoint
