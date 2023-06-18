@@ -47,11 +47,19 @@ Preprint available online on BioRxiv at https://doi.org/10.1101/2022.11.14.51646
 ```
 
 ## Parsing DNA alignment
+
 The alignment is parsed with the function `readPhylip()`. The progress can be visualized with `showProgress` option that takes a boolean argument (set as false in this example for brevity). In the following command, we also set `checkpoint` option as true to create the `.ckp` file. Once the parsing the alignment is complete, a checkpoint file `example_n5h1.phy.ckp` should appear in the directory. The `.ckp` file will have the same name as the alignment file.
 
 ```@julia
-
-
+julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=true, checkpoint=true)
+Progress: 100%[==================================================] Time: 0:00:22
+Summary of Phylip File
+Parsing the file [sample_n5h1.phy] took 24.229 seconds.
+Number of taxa: 5
+Species names: ["outgroup", "species_4", "species_3", "species_1", "species_2"]
+Alignment length (b.p): 1000000
+Site patterns frequencies for 120 quartets computed and stored.
+Try `show_sp()` function to see all quartet site patterns.
 ```
 ## readCheckPoint
 
