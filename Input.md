@@ -14,8 +14,7 @@ cd PhyNEST.jl.wiki/example-data; ls
 
 A file named `example_n5h1.phy` should be inside `example-data`. This is a simulated sequence alignment that contains five species including an outgroup (`outgroup`, `species_1`, `species_2`, `species_3`, `species_4`). The alignment is 1 million bp long composed of 4000 loci, each of which is 250 bp long. 
 
-> Current version of `PhyNEST` requires the sequence alignment to be in **sequential PHYLIP** format (derived from Joe Felsenstein's **PHYL**ogeny **I**nference **P**ackage). 
-
+> Current version of `PhyNEST` requires the sequence alignment to be in **sequential PHYLIP** format (derived from Joe Felsenstein's **PHYL**ogeny **I**nference **P**ackage). See below for an example. `PhyNEST` assumes that (1) the sequence name does not contain any space and (2) the sequence name and the corresponding sequence is separated by a single tab or a space.
 ```
 3 30
 Taxon_1 ACCCTCGCTAGCGCTGGCTCGCGCCCGCGC
