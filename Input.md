@@ -21,15 +21,15 @@
 Describe empirical data
 
 
-provide tasks
+## provide tasks
 - a
 - b
 - c
 
-Run 
+## Run 
 hide and show code upon click
 
-answer Qeustions
+## answer Qeustions
 q1. what is the spf of aabb for a quartet xyzk.
 q2. 
 q3.
