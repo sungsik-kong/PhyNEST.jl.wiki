@@ -1,20 +1,32 @@
-# Input data
+# Example input data
+
+- description - 5 taxa, bp, outgroup
+- simulation pipeline
+- file format : phylip
+
+## readPhylip
+
+## readCheckPoint
+
+## show_sp
+
+## writecsv
 
 
+## Empirical input data
 
-<!---
+Describe empirical data
 
-# Sequence data vs. gene trees
 
-# Site pattern frequencies
+provide tasks
+- a
+- b
+- c
 
-# Quartet site pattern frequencies
-## Quartet trees
+Run 
+hide and show code upon click
 
-## Quartet networks (Quarnets)
-
-# Parsing DNA alignment data
-
-# Storing and reading `.ckp` files
-
---->
+answer Qeustions
+q1. what is the spf of aabb for a quartet xyzk.
+q2. 
+q3.
