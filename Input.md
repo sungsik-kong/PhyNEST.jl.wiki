@@ -1,10 +1,12 @@
 # Example input data
 
-In terminal, browse to the desired working directory. An example data (as well as tutorial markdown files) can be downloaded by typing:
+In terminal, browse to the desired working directory and clone PhyNEST github wiki by typing:
 
 ```
-https://github.com/sungsik-kong/PhyNEST.jl.wiki.git
+git clone https://github.com/sungsik-kong/PhyNEST.jl.wiki.git
 ```
+
+In the working directory, a new folder named `PhyNEST.jl.wiki` that contains tutorial markdown and other relevant files should be created.
 
 - description - 5 taxa, bp, outgroup
 - simulation pipeline
