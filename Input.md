@@ -24,10 +24,7 @@ species_3 AGCCTCGCTAGCGCTTGCTTGCTCCCGCAC
 
 Input data must contain four or more sequences. `PhyNEST` further assumes that each line in input data (except for the first line) only contains sequence name and the sequence, sequence name does not contain any space, and the sequence name and the corresponding sequence is separated by a single tab or a space.
 
-
-
-
-
+---
 # Example input data
 
 A file named `example_n5h1.phy` is located in the folder `example-data`. This is a simulated sequence alignment that contains five species including an outgroup (`outgroup`, `species_1`, `species_2`, `species_3`, `species_4`). The alignment is 1 million bp long, composed of 4000 loci, each of which is 250 bp long. 
