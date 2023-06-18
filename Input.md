@@ -41,7 +41,7 @@ Describe empirical data
 
 ..but, the following is a spoiler!
 
-! This is a spoiler,
+>! This is a spoiler,
 ! using a new syntax
 
 ## answer Qeustions
