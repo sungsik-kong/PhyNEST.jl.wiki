@@ -27,7 +27,10 @@ Describe empirical data
 - c
 
 ## Run 
-hide and show code upon click
+<details>
+<summary> <b>hide and show code upon click</b> </summary>
+  hide and show code upon click
+<details>
 
 ## answer Qeustions
 q1. what is the spf of aabb for a quartet xyzk.
