@@ -82,9 +82,6 @@ The observed quartet site pattern frequencies can be presented in a tabular form
 
 ## readCheckPoint
 
-## writecsv
-
-
 
 ---
 
