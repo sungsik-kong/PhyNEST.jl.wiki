@@ -1,5 +1,11 @@
 # Example input data
 
+In terminal, browse to the desired working directory. An example data (as well as tutorial markdown files) can be downloaded by typing:
+
+```
+https://github.com/sungsik-kong/PhyNEST.jl.wiki.git
+```
+
 - description - 5 taxa, bp, outgroup
 - simulation pipeline
 - file format : phylip
