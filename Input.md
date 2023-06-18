@@ -37,6 +37,8 @@ Describe empirical data
 </details>
 
 >! Spoiler text
+>! Spoiler text
+>! Spoiler text
 
 ## answer Qeustions
 q1. what is the spf of aabb for a quartet xyzk.
