@@ -2,7 +2,7 @@
 
 ---
 
-# Requirements
+# Mandatory arguments
 
 ## Starting topology
 
@@ -12,7 +12,7 @@
 
 ---
 
-# Estimation
+# Network inference
 
 ## Hill-climbing
 
@@ -20,7 +20,7 @@
 
 ---
 
-# Interpretation
+# Output interpretation
 
 ## Output
 
