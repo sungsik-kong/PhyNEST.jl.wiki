@@ -17,13 +17,14 @@ A file named `example_n5h1.phy` should be inside `example-data`. This is a simul
 Current version of `PhyNEST` requires the sequence alignment to be in **sequential PHYLIP** format (derived from Joe Felsenstein's **PHYL**ogeny **I**nference **P**ackage). See below for an example (or type `cat simple_sample.phy` in terminal). 
 
 ```
-3 30
+4 30
 outgroup ACCCTCGCTAGCGCTGGCTCGCGCCCGCGC
 species_1 ACACTCGCTAGGGGGGGCTCGCGCTTGCGC
-species_2 ACCCTCGCTAGCGCTTGCTTGCTCCCGCGC
+species_2 ACCCTCGCTAGCGCTTGCTTGCTCGCGCAC
+species_3 AGCCTCGCTAGCGCTTGCTTGCTCCCGCAC
 ```
 
-`PhyNEST` further assumes that (1) the sequence name does not contain any space and (2) the sequence name and the corresponding sequence is separated by a single tab or a space.
+Input data must contain four or more sequences. `PhyNEST` further assumes that (1) the sequence name does not contain any space and (2) the sequence name and the corresponding sequence is separated by a single tab or a space.
 
 
 ## readPhylip
