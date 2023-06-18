@@ -16,6 +16,16 @@ A file named `example_n5h1.phy` should be inside `example-data`. This is a simul
 
 > Current version of `PhyNEST` requires the sequence alignment to be in **sequential PHYLIP** format (derived from Joe Felsenstein's **PHYL**ogeny **I**nference **P**ackage). 
 
+```
+3 30
+Taxon1     ACCGTTTCCACAGCATTATGG
+GCTCGATGA
+Taxon2     CACTTCACAAATCAATATTGA
+GCTAGTGCA
+Taxon3     TAAGGTATTGGGCTTGGTTCG
+CAGGGGACT
+```
+
 > 22
 
 > 33
