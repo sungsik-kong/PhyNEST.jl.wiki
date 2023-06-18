@@ -76,7 +76,7 @@ Now, we have parsed the PHYLIP alignment and summarized it into observed quartet
 
 ## Visualizing observed quartet site pattern frequencies
 
-The observed quartet site pattern frequencies can be presented in a tabular format using the function `show_sp()`. It creates a DataFrame object that is 
+The observed quartet site pattern frequencies can be presented in a tabular format using the function `show_sp()`. This function presents  *n* x *m* DataFrame object where *n*=(*k* choose 4)*24 and *m*=20.
 
 
 ## readCheckPoint
