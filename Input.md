@@ -30,6 +30,9 @@ Describe empirical data
 <details>
 <summary> <b>hide and show code upon click</b> </summary>
   hide and show code upon click
+  ```@julia
+    hello
+  ```
 </details>
 
 ## answer Qeustions
