@@ -57,6 +57,7 @@ In the following script, we parse the example PHYLIP alignment "sample_n5h1.phy"
 
 ```@julia
 julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=true, checkpoint=true)
+
 Progress: 100%[==================================================] Time: 0:00:22
 Summary of Phylip File
 Parsing the file [sample_n5h1.phy] took 24.229 seconds.
