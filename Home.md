@@ -1,4 +1,4 @@
-Welcome to the [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (**Phy**logenetic **N**etwork **E**stimation using **S**i**T**e patterns) Wiki page! 
+Welcome to the [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (**Phy**logenetic **N**etwork **E**stimation using **S**i**T**e patterns) <span style="font-family:Papyrus; font-size:4em;">wiki</span> page! 
 
 [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) is a [`julia`](https://julialang.org) package for estimating phylogenetic networks from genomic data. This page contains materials for software workshop on phylogenetic networks and reticulate evolution in:
 
