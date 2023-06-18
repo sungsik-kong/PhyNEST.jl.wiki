@@ -12,7 +12,13 @@ In the working directory, a new folder named `PhyNEST.jl.wiki` that contains tut
 cd PhyNEST.jl.wiki/example-data; ls
 ```
 
-A file named `example_n5h1.phy` should be inside `example-data`.
+A file named `example_n5h1.phy` should be inside `example-data`. This is a simulated sequence alignment that contains five species including an outgroup (`outgroup`, `species_1`, `species_2`, `species_3`, `species_4`). 
+
+> 11
+
+> 22
+
+> 33
 
 - description - 5 taxa, bp, outgroup
 - simulation pipeline
