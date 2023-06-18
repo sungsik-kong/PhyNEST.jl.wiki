@@ -35,7 +35,7 @@ Open `julia` and load `PhyNEST` using:
 julia> using PhyNEST
 ```
 
-Let's try to run function `greet()` to make sure `PhyNEST` is loaded properly.
+Let's run function `greet()` to make sure `PhyNEST` is loaded properly.
 
 ```@julia
 julia> greet()
