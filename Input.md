@@ -127,6 +127,8 @@ julia> df=show_sp(phylipdata)
                                                                                                                                                  83 rows omitted
 ```
 
+Typically, *n* is large and `julia` will show truncated version. For example, 83 rows were omitted in the above DataFrame. One can use the function `show(df, allrows=true)` in `julia` package `CSV` to see the entire rows. Alternatively, one can use the option `writecsv=true` when using `readPhylip()`. 
+
 
 ## readCheckPoint
 
