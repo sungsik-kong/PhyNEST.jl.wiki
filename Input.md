@@ -48,7 +48,10 @@ Preprint available online on BioRxiv at https://doi.org/10.1101/2022.11.14.51646
 
 ## Parsing DNA alignment
 
-The alignment is parsed with the function `readPhylip()`. The progress can be visualized with `showProgress` option that takes a boolean argument (set as false in this example for brevity). In the following command, we also set `checkpoint` option as true to create the `.ckp` file. Once the parsing the alignment is complete, a checkpoint file `example_n5h1.phy.ckp` should appear in the directory. The `.ckp` file will have the same name as the alignment file.
+The alignment is parsed using the function `readPhylip("filename")`. The name of the PHYLIP alignment (in this case "example_n5h1.phy") must be specified. 
+
+
+There are a few optional arguments. The progress can be visualized with `showProgress` option that takes a boolean argument (set as false in this example for brevity). Another Boolean option `checkpoint` creates the `.ckp` file. If `checkpoint=true`, a checkpoint file should appear in the working directory once the parsing the alignment is complete. The `.ckp` file will have the same name as the alignment file.
 
 ```@julia
 julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=true, checkpoint=true)
