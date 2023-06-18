@@ -35,6 +35,17 @@ Open `julia` and load `PhyNEST.jl` using:
 julia> using PhyNEST
 ```
 
+Let's try to run function `greet()` to make sure `PhyNEST` is loaded properly.
+
+```@julia
+julia> greet()
+Thank you for using PhyNEST: Phylogenetic Network Estimation using SiTe patterns (current time: 2023-06-18T14:59:14.416).
+Please report bugs or make suggestions to https://groups.google.com/g/phynest-users.
+If you conduct an analysis using PhyNEST, please cite:
+Sungsik Kong, David Swofford, and Laura Kubatko (2022) Inference of Phylogenetic Networks from Sequence Data using Composite Likelihood.
+Preprint available online on BioRxiv at https://doi.org/10.1101/2022.11.14.516468.
+```
+
 ## Parsing DNA alignment
 The alignment is parsed with the function `readPhylip()`. The progress can be visualized with `showProgress` option that takes a boolean argument (set as false in this example for brevity). In the following command, we also set `checkpoint` option as true to create the `.ckp` file. Once the parsing the alignment is complete, a checkpoint file `example_n5h1.phy.ckp` should appear in the directory. The `.ckp` file will have the same name as the alignment file.
 
