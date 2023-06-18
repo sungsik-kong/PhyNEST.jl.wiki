@@ -30,7 +30,7 @@ Input data must contain four or more sequences. `PhyNEST` further assumes that e
 
 # Example input data
 
-A file named `example_n5h1.phy` should be inside `example-data`. This is a simulated sequence alignment that contains five species including an outgroup (`outgroup`, `species_1`, `species_2`, `species_3`, `species_4`). The alignment is 1 million bp long composed of 4000 loci, each of which is 250 bp long. 
+A file named `example_n5h1.phy` is located in the folder `example-data`. This is a simulated sequence alignment that contains five species including an outgroup (`outgroup`, `species_1`, `species_2`, `species_3`, `species_4`). The alignment is 1 million bp long composed of 4000 loci, each of which is 250 bp long. 
 ## readPhylip
 
 ## readCheckPoint
