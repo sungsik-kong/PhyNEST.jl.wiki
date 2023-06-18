@@ -50,16 +50,16 @@ Preprint available online on BioRxiv at https://doi.org/10.1101/2022.11.14.51646
 
 The alignment is parsed and summarized into observed quartet site pattern frequencies using the function `readPhylip("filename")`. The name of the PHYLIP alignment (in this case "example_n5h1.phy") must be specified. 
 
-There are a few optional arguments. The progress can be visualized with `showProgress` option that takes a boolean argument (set as false in this example for brevity). Another Boolean option `checkpoint` creates the `.ckp` file. If `checkpoint=true`, a checkpoint file should appear in the working directory once the parsing the alignment is complete. The `.ckp` file will have the same name as the alignment file.
+There are a few optional arguments. The progress can be visualized with `showProgress` option that takes a boolean argument (set as false in this example for brevity). Another Boolean option `checkpoint` creates the `.ckp` file. If `checkpoint=true`, a checkpoint file should appear in the working directory once the parsing the alignment is complete. The `.ckp` file will have the same name as the alignment file. Finally, the Boolean option `writecsv` creates a `.csv` file upon completion that contains all observed quartet site pattern frequencies extracted from the data. The `.csv` file is named as `sitePatternCounts_filename.csv`. Information in this file can be useful for other analysis that uses quartet site pattern frequencies, for example, Patterson's *D*-statistic.
 
 Below, we parse the example PHYLIP alignment "sample_n5h1.phy", allow showing the progress, and create `.ckp` file upon completion.
 
 ```@julia
-julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=true, checkpoint=true)
-
+julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=true, checkpoint=true, writecsv=true)
 Progress: 100%[==================================================] Time: 0:00:22
+A [.csv] file is saved as sitePatternCounts_sample_n5h1.phy.csv in the current working directory.
 Summary of Phylip File
-Parsing the file [sample_n5h1.phy] took 24.229 seconds.
+Parsing the file [sample_n5h1.phy] took 24.338 seconds.
 Number of taxa: 5
 Species names: ["outgroup", "species_4", "species_3", "species_1", "species_2"]
 Alignment length (b.p): 1000000
@@ -71,7 +71,7 @@ Now, we have parsed the PHYLIP alignment and summarized it into observed quartet
 
 ## Visualizing observed quartet site pattern frequencies
 
-The observed quartet site pattern frequencies can be presented in a tabular format using the function `show_sp()`. 
+The observed quartet site pattern frequencies can be presented in a tabular format using the function `show_sp()`. It creates a DataFrame object that is 
 
 
 ## readCheckPoint
