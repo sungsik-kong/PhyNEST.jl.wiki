@@ -22,7 +22,7 @@ species_2 ACCCTCGCTAGCGCTTGCTTGCTCGCGCAC
 species_3 AGCCTCGCTAGCGCTTGCTTGCTCCCGCAC
 ```
 
-Input data must contain four or more sequences. `PhyNEST` further assumes that (1) the sequence name does not contain any space and (2) the sequence name and the corresponding sequence is separated by a single tab or a space.
+Input data must contain four or more sequences. `PhyNEST` further assumes that each line (except for the first line) only contains sequence name and the sequence, sequence name does not contain any space, and the sequence name and the corresponding sequence is separated by a single tab or a space.
 
 
 
