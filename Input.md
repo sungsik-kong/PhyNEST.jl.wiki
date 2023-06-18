@@ -30,7 +30,7 @@ Describe empirical data
 <details>
 <summary> <b>hide and show code upon click</b> </summary>
   hide and show code upon click
-<details>
+</details>
 
 ## answer Qeustions
 q1. what is the spf of aabb for a quartet xyzk.
