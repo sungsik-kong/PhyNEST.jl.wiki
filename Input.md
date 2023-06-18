@@ -2,7 +2,8 @@
 
 
 
-<!--->
+<!---
+
 # Sequence data vs. gene trees
 
 # Site pattern frequencies
@@ -15,3 +16,5 @@
 # Parsing DNA alignment data
 
 # Storing and reading `.ckp` files
+
+--->
