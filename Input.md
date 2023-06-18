@@ -61,11 +61,10 @@ There are a few optional arguments.
 Below, we parse the example PHYLIP alignment "sample_n5h1.phy", allow showing the progress, and create `.ckp` file upon completion.
 
 ```@julia
-julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=true, checkpoint=true, writecsv=true)
-Progress: 100%[==================================================] Time: 0:00:22
+julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, writecsv=true)
 A [.csv] file is saved as sitePatternCounts_sample_n5h1.phy.csv in the current working directory.
 Summary of Phylip File
-Parsing the file [sample_n5h1.phy] took 24.338 seconds.
+Parsing the file [sample_n5h1.phy] took 23.535 seconds.
 Number of taxa: 5
 Species names: ["outgroup", "species_4", "species_3", "species_1", "species_2"]
 Alignment length (b.p): 1000000
