@@ -27,9 +27,19 @@ Input data must contain four or more sequences. `PhyNEST` further assumes that e
 ---
 # Example input data
 
-A file named `example_n5h1.phy` is located in the folder `example-data`. This is a simulated sequence alignment that contains five species including an outgroup (`outgroup`, `species_1`, `species_2`, `species_3`, `species_4`). The alignment is 1 million bp long, composed of 4000 loci, each of which is 250 bp long. 
-## readPhylip
+A file named `example_n5h1.phy` is located in the folder `example-data`. This is a simulated sequence alignment that contains five species including an outgroup (`outgroup`, `species_1`, `species_2`, `species_3`, `species_4`). The alignment is 1 million base pairs (bp) long, composed of 4000 loci, each of which is 250 bp long. Open `julia` and load `PhyNEST.jl` using:
 
+```@julia
+julia> using PhyNEST
+```
+
+## Parsing DNA alignment
+The alignment is parsed with the function `readPhylip()`. The progress can be visualized with `showProgress` option that takes a boolean argument (set as false in this example for brevity). In the following command, we also set `checkpoint` option as true to create the `.ckp` file. Once the parsing the alignment is complete, a checkpoint file `example_n5h1.phy.ckp` should appear in the directory. The `.ckp` file will have the same name as the alignment file.
+
+```@julia
+
+
+```
 ## readCheckPoint
 
 ## show_sp
