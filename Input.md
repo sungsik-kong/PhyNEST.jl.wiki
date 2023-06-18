@@ -48,8 +48,7 @@ Preprint available online on BioRxiv at https://doi.org/10.1101/2022.11.14.51646
 
 ## Parsing DNA alignment
 
-The alignment is parsed using the function `readPhylip("filename")`. The name of the PHYLIP alignment (in this case "example_n5h1.phy") must be specified. 
-
+The alignment is parsed and summarized into quartet site pattern frequencies using the function `readPhylip("filename")`. The name of the PHYLIP alignment (in this case "example_n5h1.phy") must be specified. 
 
 There are a few optional arguments. The progress can be visualized with `showProgress` option that takes a boolean argument (set as false in this example for brevity). Another Boolean option `checkpoint` creates the `.ckp` file. If `checkpoint=true`, a checkpoint file should appear in the working directory once the parsing the alignment is complete. The `.ckp` file will have the same name as the alignment file.
 
@@ -67,9 +66,14 @@ Alignment length (b.p): 1000000
 Site patterns frequencies for 120 quartets computed and stored.
 Try `show_sp()` function to see all quartet site patterns.
 ```
-## readCheckPoint
+
+Now, we have parsed the PHYLIP alignment and summarized it into quartet site pattern frequencies and named the object as `phylipdata`. But what does this mean?
 
 ## show_sp
+
+
+
+## readCheckPoint
 
 ## writecsv
 
