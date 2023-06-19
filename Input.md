@@ -131,9 +131,25 @@ julia> df=show_sp(phylipdata)
 
 Typically, *n* is large and `julia` will show truncated version. For example, 83 rows were omitted in the above DataFrame. One can use the function `show(df, allrows=true)` in `julia` package `CSV` to see the entire rows. Alternatively, one can use the option `writecsv=true` when using `readPhylip()`. 
 
+row
+
+column
+
+site patterns
 
 ## readCheckPoint
 
+
+```@julia
+julia> phylipdata=readCheckPoint("sample_n5h1.phy.ckp")
+Summary of Phylip File
+Parsing the file [sample_n5h1.phy] took 26.123 seconds.
+Number of taxa: 5
+Species names: ["outgroup", "species_4", "species_3", "species_1", "species_2"]
+Alignment length (b.p): 1000000
+Site patterns frequencies for 120 quartets computed and stored.
+Try `show_sp()` function to see all quartet site patterns.
+```
 
 ---
 
