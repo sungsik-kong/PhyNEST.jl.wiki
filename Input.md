@@ -1,15 +1,16 @@
 
 
-In terminal, browse to the desired working directory and clone PhyNEST github wiki by typing:
+In terminal, browse to the desired working directory and clone PhyNEST github wiki locally by typing:
 
 ```
 git clone https://github.com/sungsik-kong/PhyNEST.jl.wiki.git
 ```
 
-In the working directory, a new folder named `PhyNEST.jl.wiki` that contains tutorial markdown files and other relevant files should be created. In `PhyNEST.jl.wiki/example-data`, we prepared a number of example datasets. Let's browse into that folder and see what is inside by typing:
+A new folder named `PhyNEST.jl.wiki` that contains tutorial markdown files and other relevant files is created in the working directory. Browse into `PhyNEST.jl.wiki/example-data` by typing: 
 
 ```
-cd PhyNEST.jl.wiki/example-data; ls
+cd PhyNEST.jl.wiki/example-data
+ls #list the files in this folder
 ```
 
 Current version of `PhyNEST` requires the sequence alignment to be in **sequential PHYLIP** format (derived from Joe Felsenstein's **PHYL**ogeny **I**nference **P**ackage). See below for an example (or type `cat simple_sample.phy` in terminal). 
