@@ -50,15 +50,15 @@ Preprint available online on BioRxiv at https://doi.org/10.1101/2022.11.14.51646
 
 ## Parsing DNA alignment
 
-Using the function `readPhylip("filename")`, the alignment is parsed and creates `PHYLIP` object that contains observed quartet site pattern frequencies along with other relevant information. The name of the sequence alignment (in this case "example_n5h1.phy") must be specified. 
+Using the function `readPhylip("filename")`, the alignment is parsed and creates a `PHYLIP` object that contains observed quartet site pattern frequencies along with other relevant information. The name of the sequence alignment (in this case "example_n5h1.phy") must be specified. 
 
 There are a few optional arguments. 
 
-- The progress can be visualized with `showProgress` option that takes a boolean argument (set as false in this example for brevity). 
+- Progress can be visualized with `showProgress` option that takes a boolean argument (set as false in this example for brevity). 
 
-- Another Boolean option `checkpoint` creates the `.ckp` file. If `checkpoint=true`, a checkpoint file should appear in the working directory once the parsing the alignment is complete. The `.ckp` file will have the same name as the alignment file. 
+- A boolean option `checkpoint` creates the `.ckp` file. If `checkpoint=true`, `.ckp` file should appear in the working directory once the parsing the alignment is complete. The `.ckp` file will have the same name as the alignment file. 
 
-- Finally, the Boolean option `writecsv` creates a `.csv` file upon completion that contains all observed quartet site pattern frequencies extracted from the data. The `.csv` file is named as `sitePatternCounts_filename.csv`. Information in this file can be useful for other analysis that uses quartet site pattern frequencies, for example, Patterson's *D*-statistic.
+- Finally, the Boolean option `writecsv` creates a `.csv` file upon completion that contains all observed quartet site pattern frequencies extracted from the data. By default, the `.csv` file is named as `sitePatternCounts_filename.csv`, but a user can also modify this using `csvname` option. Information in the `.csv` file can be useful for other analysis that uses quartet site pattern frequencies, for example, Patterson's *D*-statistic.
 
 Below, we parse the example PHYLIP alignment "sample_n5h1.phy", allow showing the progress, and create `.ckp` file upon completion.
 
