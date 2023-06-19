@@ -60,13 +60,13 @@ There are a few optional arguments.
 
 - Finally, the Boolean option `writecsv` creates a `.csv` file upon completion that contains all observed quartet site pattern frequencies extracted from the data. By default, the `.csv` file is named as `sitePatternCounts_filename.csv`, but a user can also modify this using `csvname` option. Information in the `.csv` file can be useful for other analysis that uses quartet site pattern frequencies, for example, Patterson's *D*-statistic.
 
-Below, we parse the example PHYLIP alignment "sample_n5h1.phy", allow showing the progress, and create `.ckp` file upon completion.
+Below, we parse the example PHYLIP alignment "sample_n5h1.phy", disallow showing the progress, create `.ckp` and `.csv` files upon completion. We modify name of the `.csv` file as `sample_n5h1.csv`. This will take about half a minute.
 
 ```@julia
-julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, writecsv=true)
-A [.csv] file is saved as sitePatternCounts_sample_n5h1.phy.csv in the current working directory.
+julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, writecsv=true, csvname="sample_n5h1.csv")
+A [.csv] file is saved as sample_n5h1.csv.csv in the current working directory.
 Summary of Phylip File
-Parsing the file [sample_n5h1.phy] took 23.535 seconds.
+Parsing the file [sample_n5h1.phy] took 26.123 seconds.
 Number of taxa: 5
 Species names: ["outgroup", "species_4", "species_3", "species_1", "species_2"]
 Alignment length (b.p): 1000000
