@@ -37,7 +37,7 @@ Open `julia` and load `PhyNEST` using:
 julia> using PhyNEST
 ```
 
-Let's run function `greet()` to make sure `PhyNEST` is loaded properly.
+Let's run function `greet()` to make sure `PhyNEST` is loaded properly. `greet()` also prints Google Group address to report bugs and make suggestions and citation information.
 
 ```@julia
 julia> greet()
