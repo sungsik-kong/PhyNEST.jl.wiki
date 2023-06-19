@@ -1,18 +1,16 @@
 # Optimization on a fixed topology
 
 ---
-
-# Mandatory arguments
-
-## Starting topology
-
-## Number of hybridization
-
-## Outgroup
-
----
-
 # Network inference
+
+## Mandatory arguments
+
+### Starting topology
+
+### Number of hybridization
+
+### Outgroup
+
 
 ## Hill-climbing
 
