@@ -141,7 +141,8 @@ site patterns
 
 
 ```@julia
-julia> phylipdata=readCheckPoint("sample_n5h1.phy.ckp")
+julia> @time phylipdata=readCheckPoint("sample_n5h1.phy.ckp")
+  0.001698 seconds (5.84 k allocations: 490.103 KiB)
 Summary of Phylip File
 Parsing the file [sample_n5h1.phy] took 26.123 seconds.
 Number of taxa: 5
