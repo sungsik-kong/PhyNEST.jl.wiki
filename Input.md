@@ -10,7 +10,7 @@ A new folder named `PhyNEST.jl.wiki` that contains tutorial markdown files and o
 
 ```
 cd PhyNEST.jl.wiki/example-data
-ls #list the files in this folder
+ls                    #list the files in this folder
 ```
 
 Current version of `PhyNEST` requires the sequence alignment to be in **sequential PHYLIP** format (derived from Joe Felsenstein's **PHYL**ogeny **I**nference **P**ackage). See below for an example (or type `cat simple_sample.phy` in terminal). 
