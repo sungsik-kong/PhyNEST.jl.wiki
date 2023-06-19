@@ -137,7 +137,7 @@ column
 
 site patterns
 
-## readCheckPoint
+## Save time when repeating with `readCheckPoint`
 
 
 ```@julia
