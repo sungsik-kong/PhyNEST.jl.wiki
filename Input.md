@@ -23,7 +23,7 @@ species_3 AGCCTCGCTAGCGCTTGCTTGCTCCCGCAC
 ```
 
 <blockquote>
-Sequential PHYLIP format contains two sections:<br>
+Multiple sequence alignment in a sequential PHYLIP format contains two sections:<br>
 (1) A header (line 1) describing the dimensions of the alignment (i.e., number of sequences and sequence length) and<br>
 (2) Multiple sequence alignment itself.<br>
 </blockquote>
