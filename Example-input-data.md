@@ -102,7 +102,7 @@ Typically, *n* is large and `julia` will show truncated version. For example, 83
 
 In the DataFrame, first four columns represent four taxa (i.e., sequences) in a quartet. At a given site in an alignment, any one of four nucleotides can be assigned to a taxon. This results in 256 possible quartet site patterns, which can be generalized into 15 patterns as shown in [Chifman and Kubatko (2015)](https://www.sciencedirect.com/science/article/abs/pii/S0022519315001095).
 
-For example, an integer under the column `AAAA` represents the number of sites where the four taxa in interest had identical nucleotide (i.e., AAAA, CCCC, GGGG, or TTTT). Similarly, the integer under the column AAAB represents the number of sites where the first three taxon in the quartet of interest shared the same nucleotide that is different from the nucleotide observed in the fourth taxa (i.e., AAAC, AAAT, AAAG, CCCA, CCCT, CCCG, etc.). Thus, the sum of the 15 integers in a row is equal to the length of the alignment.
+For example, an integer under the column `AAAA` represents the number of sites where the four taxa in interest had identical nucleotide (i.e., AAAA, CCCC, GGGG, or TTTT). Similarly, the integer under the column `AAAB` represents the number of sites where the first three taxon in the quartet of interest shared the same nucleotide that is different from the nucleotide observed in the fourth taxa (i.e., AAAC, AAAT, AAAG, CCCA, CCCT, CCCG, etc.). Thus, the sum of the 15 integers in a row is equal to the length of the alignment.
 
 ## Save time with `readCheckPoint` when repeating
 
