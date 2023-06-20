@@ -104,8 +104,12 @@ In the DataFrame, first four columns represent four taxa (i.e., sequences) in a 
 
 For example, an integer under the column `AAAA` represents the number of sites where the four taxa in interest had identical nucleotide (i.e., AAAA, CCCC, GGGG, or TTTT). Similarly, the integer under the column `AAAB` represents the number of sites where the first three taxon in the quartet of interest shared the same nucleotide that is different from the nucleotide observed in the fourth taxa (i.e., AAAC, AAAT, AAAG, CCCA, CCCT, CCCG, etc.). Thus, the sum of the 15 integers in a row is equal to the length of the alignment.
 
+
 ## Save time with `readCheckPoint` when repeating
 
+A user may want to parse the same input alignment multiple times when, for example, executing the network analysis in various settings. Parsing the alignment is usually not computationally heavy, however, it can take long time particularly when the alignment size is large. To save time when planning to repeat `readPhylip()` multiple times, user can create a `.ckp` file.
+
+A `.ckp` file can be created when parsing the data for the first time by setting `checkpoint=true`. We have set this option above and created `sample_n5h1.phy.ckp` file in the working directory. A `.ckp` file can be read by `PhyNEST` using function `readCheckpoint("checkpoint-file-name")`. Below, we show an example. It took 26.123 seconds when we parse `sample_n5h1.phy` using the function `readPhylip`, however, it only takes 0.001698 second using the function `readCheckPoint()`.
 
 ```@julia
 julia> @time phylipdata=readCheckPoint("sample_n5h1.phy.ckp")
