@@ -1,4 +1,9 @@
 1. [Home](https://github.com/sungsik-kong/PhyNEST.jl/wiki/home)
 2. [Input](https://github.com/sungsik-kong/PhyNEST.jl/wiki/Input)
     * [Example input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example-input-data)
+3. Inference
+4. Output
+5. Empirical data
     * [Empirical input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/empirical-input-data)
+    * Inference
+    * Output
