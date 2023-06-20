@@ -1,12 +1,12 @@
 
 
-In terminal, browse to the desired working directory and clone PhyNEST github wiki locally by typing:
+In terminal, browse to the desired working directory and clone `PhyNEST` github wiki locally by typing:
 
 ```
 git clone https://github.com/sungsik-kong/PhyNEST.jl.wiki.git
 ```
 
-A new folder named `PhyNEST.jl.wiki` that contains tutorial markdown files and other relevant files is created in the working directory. Browse into `PhyNEST.jl.wiki/example-data` by typing: 
+A new folder named `PhyNEST.jl.wiki` that contains tutorial markdown files and other relevant files is downloaded in the working directory. Browse into the folder located at `PhyNEST.jl.wiki/example-data` by typing: 
 
 ```
 cd PhyNEST.jl.wiki/example-data
