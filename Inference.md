@@ -10,20 +10,3 @@
 ### Number of hybridization
 
 ### Outgroup
-
-
-<!--->
-
-## Hill-climbing
-
-## Simulated annealing
-
----
-
-# Output interpretation
-
-## Output
-
-## Visualization
-
---->
