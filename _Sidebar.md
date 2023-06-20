@@ -2,6 +2,8 @@
 2. [Input](https://github.com/sungsik-kong/PhyNEST.jl/wiki/Input)
     * [Example input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example-input-data)
 3. Inference
+    * Hill climbing
+    * Simulated annealing
 4. Output
 5. Case study: Primate dataset
     * [Empirical input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/empirical-input-data)
