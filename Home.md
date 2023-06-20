@@ -8,7 +8,7 @@ Welcome to the [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (**Phy**l
 
 The workshop covers steps to go from parsing input sequence alignment to estimating phylogenetic networks. More specifically, we will walk through using [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) to extract quartet site pattern frequencies from the alignment, to use site pattern frequencies to compute composite likelihood on a fixed topology, and to estimate the phylogenetic network that maximizes composite likelihood using two heuristics: hill climbing and simulated annealing.
 
-<!--->
+<!---
 - Input data
 - Computing quartet site pattern frequencies from the data
 - Estimating phylogenetic networks using [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl)
