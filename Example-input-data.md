@@ -49,7 +49,7 @@ Now, we have parsed the PHYLIP alignment and summarized it into observed quartet
 
 The observed quartet site pattern frequencies can be presented in a tabular format using the function `show_sp(phylip-object)`. The mandatory argument is the PHYLIP object (see above). This function presents *n* x *m* DataFrame object where *n* = (*k* choose 4) x 24 and *m* = 20. *k* = number of sequences. Note *m* is composed of four columns that represents each species in a quartet plus 15 possible site patterns in a quartet.
 
-Below shows the case if we want to present `phylipdata` that contains the observed quartet site pattern frequencies from `sample_n5h1.phy`:
+Below shows the output of `show_sp(phylipdata)` that contains all quartet site pattern frequencies parsed from `sample_n5h1.phy`:
 
 ```@julia
 julia> df=show_sp(phylipdata)
