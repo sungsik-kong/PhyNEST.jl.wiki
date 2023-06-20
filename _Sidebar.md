@@ -3,7 +3,7 @@
     * [Example input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example-input-data)
 3. Inference
 4. Output
-5. Empirical data
+5. Case study: Primate dataset
     * [Empirical input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/empirical-input-data)
     * Inference
     * Output
