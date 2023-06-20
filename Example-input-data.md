@@ -1,12 +1,12 @@
 A sample PHYLIP sequence alignment named `example_n5h1.phy` is located in the folder `PhyNEST.jl.wiki/example-data`. This is a simulated data that contains five sequences including an outgroup. Each sequence represents a species and are named as `outgroup`, `species_1`, `species_2`, `species_3`, `species_4`. The alignment is 1 million base pairs (bp) long, composed of 4000 loci, each of which is 250 bp long. 
 
-Open `julia` and load `PhyNEST` using:
+Open `julia` and load `PhyNEST` by typing:
 
 ```@julia
 julia> using PhyNEST
 ```
 
-Let's run function `greet()` to make sure `PhyNEST` is loaded properly. `greet()` also prints Google Group address to report bugs and make suggestions as well as citation information.
+Let's execute function `greet()` to make sure `PhyNEST` is loaded correctly. `greet()` prints Google Group address that is available for users to report bugs and make suggestions, as well as citation information for `PhyNEST`.
 
 ```@julia
 julia> greet()
