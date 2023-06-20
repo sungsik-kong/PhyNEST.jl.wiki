@@ -23,7 +23,7 @@ Using the function `readPhylip("filename")`, the alignment is parsed and creates
 
 Nevertheless, there are a few optional arguments. 
 
-- Progress can be visualized with `showProgress` option that takes a boolean argument (set as false in this example for brevity). 
+- Progress of data parsing can be visualized with `showProgress` option that takes a boolean argument (set as false in this example for brevity) which tells users estimated remaining time until the completion of the data parsing. 
 
 - A boolean option `checkpoint` creates the `.ckp` file. If `checkpoint=true`, `.ckp` file should appear in the working directory once the parsing the alignment is complete. The `.ckp` file will have the same name as the alignment file. 
 
