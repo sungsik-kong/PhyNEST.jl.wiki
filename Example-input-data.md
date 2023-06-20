@@ -25,7 +25,7 @@ Nonetheless, there are a few optional arguments.
 
 - Progress of data parsing can be visualized with `showProgress` option that takes a boolean argument (set as `true` by default, however, we set it `false` in this example for brevity) which tells users estimated remaining time until the completion of the data parsing. 
 
-- A boolean option `checkpoint` creates the `.ckp` file. If `checkpoint=true`, `.ckp` file is created in the working directory once the data parsing is complete. The `.ckp` file will have the same name as the alignment file.
+- If a boolean argument `checkpoint=true`, `.ckp` file is created in the working directory once the data parsing is complete. The `.ckp` file will have the same name as the alignment file.
 
 - Finally, the Boolean option `writecsv` creates a `.csv` file upon completion that contains all observed quartet site pattern frequencies extracted from the data. By default, the `.csv` file is named as `sitePatternCounts_filename.csv`, but a user can also modify this using `csvname` option. Information in the `.csv` file can be useful for other analysis that uses quartet site pattern frequencies, for example, Patterson's *D*-statistic.
 
