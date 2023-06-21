@@ -25,8 +25,8 @@ julia> using PhyNEST #load PhyNEST
 julia> Pkg.status("PhyNEST") #check the installed version of PhyNEST
       Status `~/.julia/environments/v1.7/Project.toml`
   [115de871] PhyNEST v0.1.10
-  
-julia> exit() #quit julia
+
+julia> exit()
 ```
 
 
