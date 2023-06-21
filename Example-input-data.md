@@ -112,12 +112,9 @@ An integer under the column `AAAA` represents the number of sites where the four
 
 ## Save time with `readCheckPoint` for repeating analysis
 
+Parsing the input alignment using `readPhylip(args)` is typically efficient, however it can take a while particularly when the input alignment size is large. Sometimes a user may would like to conduct multiple analysis using the same data, for example, when running the network analysis in various settings. Here, a `.ckp` file can be useful.
 
-
-
-A user may want to parse the same input alignment multiple times when, for example, executing the network analysis in various settings. Parsing the alignment is usually not computationally heavy, however, it can take long time particularly when the alignment size is large. To save time when planning to repeat `readPhylip()` multiple times, user can create a `.ckp` file.
-
-A `.ckp` file can be created when parsing the data for the first time by setting `checkpoint=true`. We have set this option above and created `sample_n5h1.phy.ckp` file in the working directory. A `.ckp` file can be read by `PhyNEST` using function `readCheckpoint("checkpoint-file-name")`. Below, we show an example. It took 26.123 seconds when we parse `sample_n5h1.phy` using the function `readPhylip`, however, it only takes 0.001698 second using the function `readCheckPoint()`.
+A `.ckp` file, that is optionally created while parsing the input sequence alignment using `readPhylip(args)`, contains information stored in the `Phylip` object. Using the function `readCheckpoint(arg)`, we can back-transform the `.ckp` file to the `Phylip` object. Below example shows that it only takes 0.001698 seconds to backt-ransform the `sample_n5h1.phy.ckp` into the `Phylip` object, which originally took 26.123 seconds using `readPhylip(args)`.
 
 ```@julia
 julia> @time phylipdata=readCheckPoint("sample_n5h1.phy.ckp")
