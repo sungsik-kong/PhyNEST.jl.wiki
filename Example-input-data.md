@@ -25,7 +25,7 @@ What goes to `args`:
 
 - The name of the sequence alignment in parenthesis must be provided (e.g., `readPhylip("example_n5h1.phy")` for the example alignment.)
 
-Nonetheless, there are a few optional arguments. 
+There are a few optional arguments. 
 
 - Progress of data parsing can be visualized with `showProgress` option that takes a boolean argument (set as `true` by default, however, we set it `false` in this example for brevity) which tells users estimated remaining time until the completion of the data parsing. 
 
