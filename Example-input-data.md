@@ -33,7 +33,7 @@ There are a few optional arguments:
 
 - The boolean argument `writecsv` creates a `.csv` file in the working directory upon the completion of the data parsing. This `.csv` file contains observed site pattern frequencies extracted from the data for every quartet. `writecsv=false` by default.
 
-- `csvname` allows users to change the name of the `.csv` file created when `writecsv=true`. If `csvname` is not specified, the `.csv` file is named as `sitePatternCounts_filename.csv` by default.
+- `csvname` allows users to change the name of the `.csv` file created when `writecsv=true`. Desired name can be specified in the parenthesis. If `csvname` is not specified, the `.csv` file is named as `sitePatternCounts_filename.csv` by default.
 
 
 
