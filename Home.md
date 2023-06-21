@@ -20,9 +20,12 @@ The workshop covers steps to go from parsing input sequence alignment to estimat
 
 ```@julia
 julia> using Pkg #load julia package manager
-julia> Pkg.add("PhyNEST") #install PhyNEST
+julia> Pkg.add("PhyNEST") #install PhyNEST. This can take a while.
 julia> using PhyNEST #load PhyNEST
 julia> Pkg.status("PhyNEST") #check the installed version of PhyNEST
+      Status `~/.julia/environments/v1.7/Project.toml`
+  [115de871] PhyNEST v0.1.10
+  
 julia> exit() #quit julia
 ```
 
