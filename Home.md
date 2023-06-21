@@ -22,7 +22,7 @@ The workshop covers steps to go from parsing input sequence alignment to estimat
 julia> using Pkg
 julia> Pkg.add("PhyNEST")
 julia> using PhyNEST
-julia> Pkg.status("PhyNEST")
+julia> Pkg.status("PhyNEST") #check the installed version of PhyNEST
 julia> exit()
 ```
 
