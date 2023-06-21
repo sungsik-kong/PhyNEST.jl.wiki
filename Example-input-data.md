@@ -110,7 +110,10 @@ Ech site pattern frequency has the heading (i.e., AAAA, AAAB, AABA ...). At a gi
 
 An integer under the column `AAAA` represents the number of sites where the four taxa in interest had identical nucleotide (i.e., AAAA, CCCC, GGGG, or TTTT). Similarly, the integer under the column `AAAB` represents the number of sites where the first three taxon in the quartet of interest shared the same nucleotide that is different from the nucleotide observed in the fourth taxa (i.e., AAAC, AAAT, AAAG, CCCA, CCCT, CCCG, etc.). Thus, the sum of the 15 integers in a row is equal to the length of the alignment.
 
-## Save time with `readCheckPoint` when repeating
+## Save time with `readCheckPoint` for repeating analysis
+
+
+
 
 A user may want to parse the same input alignment multiple times when, for example, executing the network analysis in various settings. Parsing the alignment is usually not computationally heavy, however, it can take long time particularly when the alignment size is large. To save time when planning to repeat `readPhylip()` multiple times, user can create a `.ckp` file.
 
