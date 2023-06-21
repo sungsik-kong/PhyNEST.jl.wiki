@@ -49,7 +49,7 @@ Site patterns frequencies for 120 quartets computed and stored.
 Try `show_sp()` function to see all quartet site patterns.
 ```
 
-Now, we have parsed the PHYLIP alignment and summarized it into observed quartet site pattern frequencies and named the object as `phylipdata`. But what does this mean?
+Now, we have parsed the input sequence alignment and computed observed quartet site pattern frequencies. But what does this mean?
 
 ## Visualizing observed quartet site pattern frequencies
 
