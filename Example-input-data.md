@@ -102,17 +102,15 @@ julia> df=show_sp(phylipdata)
                                                                                                                                                  83 rows omitted
 ```
 
-Typically, *n* is large and `show_sp(arg)` will print the truncated table. For example, 83 rows are omitted in the above example. The truncated table is sufficient when quickly checking if `readPhylip(args)` has completed properly. To see the complete table, however, one can use the function `show(df, allrows=true)` using `julia` package `CSV`. Alternatively, the complete table can be stored locally if `writecsv=true` when using `readPhylip(args)`
+Typically, *n* is large and `show_sp(arg)` will print the truncated table. For example, 83 rows are omitted in the above example. The truncated table is sufficient when quickly checking if `readPhylip(args)` has completed properly. However, the full table may be needed if a user plans to conduct other analysis using quartet site pattern frequencies like Patterson's *D*-statistic, for instance.
 
+To see the complete table, however, one can use the function `show(df, allrows=true)` using `julia` package `CSV`. Alternatively, the complete table can be stored locally if `writecsv=true` when using `readPhylip(args)`
 
-In the DataFrame, first four columns represent four taxa (i.e., sequences) in a quartet. At a given site in an alignment, any one of four nucleotides can be assigned to a taxon. This results in 256 possible quartet site patterns, which can be generalized into 15 patterns as shown in [Chifman and Kubatko (2015)](https://www.sciencedirect.com/science/article/abs/pii/S0022519315001095).
-
-For example, an integer under the column `AAAA` represents the number of sites where the four taxa in interest had identical nucleotide (i.e., AAAA, CCCC, GGGG, or TTTT). Similarly, the integer under the column `AAAB` represents the number of sites where the first three taxon in the quartet of interest shared the same nucleotide that is different from the nucleotide observed in the fourth taxa (i.e., AAAC, AAAT, AAAG, CCCA, CCCT, CCCG, etc.). Thus, the sum of the 15 integers in a row is equal to the length of the alignment.
+You may notice that each site pattern frequency has the heading (e.g., AAAA, AAAB, AABA ...). At a given site in an alignment, any one of four nucleotides can be assigned to a taxon. This results in 256 possible quartet site patterns, which can be generalized into 15 patterns as shown in [Chifman and Kubatko (2015)](https://www.sciencedirect.com/science/article/abs/pii/S0022519315001095). For example, an integer under the column `AAAA` represents the number of sites where the four taxa in interest had identical nucleotide (i.e., AAAA, CCCC, GGGG, or TTTT). Similarly, the integer under the column `AAAB` represents the number of sites where the first three taxon in the quartet of interest shared the same nucleotide that is different from the nucleotide observed in the fourth taxa (i.e., AAAC, AAAT, AAAG, CCCA, CCCT, CCCG, etc.). Thus, the sum of the 15 integers in a row is equal to the length of the alignment.
 
 Not SNP but CIS
 
-Information in the `.csv` file can be useful for other analysis that uses quartet site 
-pattern frequencies, for example, Patterson's *D*-statistic.
+
 
 
 ## Save time with `readCheckPoint` when repeating
