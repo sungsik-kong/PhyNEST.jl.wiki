@@ -35,15 +35,10 @@ There are a few optional arguments:
 
 - `csvname` allows users to change the name of the `.csv` file created when `writecsv=true`. Desired name can be specified in the parenthesis. If `csvname` is not specified, the output `.csv` file will have the same name as the input alignment file with a prefix `sitePatternCounts_` by default.
 
-
-
-Below, we parse the example PHYLIP alignment "sample_n5h1.phy", disallow showing the progress, create `.ckp` and `.csv` files upon completion. We modify name of the `.csv` file as `sample_n5h1.csv`. This should take less than a minute.
-
-however, we set it `false` in this example for brevity) which tells users estimated remaining time until the completion of the data parsing. 
-Information in the `.csv` file can be useful for other analysis that uses quartet site pattern frequencies, for example, Patterson's *D*-statistic.
+Below we use `readPhylip(args)` to parse the input alignment `sample_n5h1.phy. We will name the `Phylip` object as `phylipdata`. Using the optional arguments, we disallow visualizing the progress, and create `.ckp` and `.csv` file upon completion, where the `.csv` file will have the name `sample_n5h1.csv`. This should take less than a minute.
 
 ```@julia
-julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, writecsv=true, csvname="sample_n5h1.csv")
+julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, writecsv=true, csvname="sample_n5h1")
 A [.csv] file is saved as sample_n5h1.csv.csv in the current working directory.
 Summary of Phylip File
 Parsing the file [sample_n5h1.phy] took 26.123 seconds.
@@ -116,6 +111,9 @@ In the DataFrame, first four columns represent four taxa (i.e., sequences) in a 
 For example, an integer under the column `AAAA` represents the number of sites where the four taxa in interest had identical nucleotide (i.e., AAAA, CCCC, GGGG, or TTTT). Similarly, the integer under the column `AAAB` represents the number of sites where the first three taxon in the quartet of interest shared the same nucleotide that is different from the nucleotide observed in the fourth taxa (i.e., AAAC, AAAT, AAAG, CCCA, CCCT, CCCG, etc.). Thus, the sum of the 15 integers in a row is equal to the length of the alignment.
 
 Not SNP but CIS
+
+Information in the `.csv` file can be useful for other analysis that uses quartet site 
+pattern frequencies, for example, Patterson's *D*-statistic.
 
 
 ## Save time with `readCheckPoint` when repeating
