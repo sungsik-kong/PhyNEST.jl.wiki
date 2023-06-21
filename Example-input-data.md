@@ -53,7 +53,7 @@ Now, we have parsed the input sequence alignment and computed observed quartet s
 
 ## Visualizing observed quartet site pattern frequencies
 
-The observed quartet site pattern frequencies can be presented in a tabular format using the function `show_sp(phylip-object)`. The output is *n* x *m* `DataFrame` object where *n* = (*k* choose 4) x 24 and *m* = 19. *k* = number of sequences. *m* is composed of four columns that represents each taxa in a quartet plus 15 possible site patterns in a quartet. Below shows the output of `show_sp(phylipdata)` that contains all quartet site pattern frequencies parsed from `sample_n5h1.phy`:
+The observed quartet site pattern frequencies can be presented in a tabular format using the function `show_sp(arg)`. The only mandatory `arg` is the `Phylip` objected created using `readPhylip(args)`. The output is *n* x *m* `DataFrame` object where *n* = (*k* choose 4) x 24 and *m* = 19. *k* = number of sequences. *m* is composed of four columns that represents each taxa in a quartet plus 15 possible site patterns in a quartet. Below shows the output of `show_sp(phylipdata)` that contains all quartet site pattern frequencies parsed from `sample_n5h1.phy`:
 
 ```@julia
 julia> df=show_sp(phylipdata)
@@ -102,7 +102,8 @@ julia> df=show_sp(phylipdata)
                                                                                                                                                  83 rows omitted
 ```
 
-Typically, *n* is large and `julia` will show truncated version. For example, 83 rows are omitted in the above example. One can use the function `show(df, allrows=true)` using `julia` package `CSV` to see the entire rows. Alternatively, one can use the option `writecsv=true` when using `readPhylip()`.
+Typically, *n* is large and `show_sp(arg)` will print the truncated table. For example, 83 rows are omitted in the above example. The truncated table is sufficient when quickly checking if `readPhylip(args)` has completed properly. To see the complete table, however, one can use the function `show(df, allrows=true)` using `julia` package `CSV`. Alternatively, the complete table can be stored locally if `writecsv=true` when using `readPhylip(args)`
+
 
 In the DataFrame, first four columns represent four taxa (i.e., sequences) in a quartet. At a given site in an alignment, any one of four nucleotides can be assigned to a taxon. This results in 256 possible quartet site patterns, which can be generalized into 15 patterns as shown in [Chifman and Kubatko (2015)](https://www.sciencedirect.com/science/article/abs/pii/S0022519315001095).
 
