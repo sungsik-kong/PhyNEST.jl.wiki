@@ -25,15 +25,20 @@ What goes to `args`:
 
 - The name of the sequence alignment in parenthesis must be provided (e.g., `readPhylip("example_n5h1.phy")` for the example alignment.)
 
-There are a few optional arguments. 
+There are a few optional arguments:
 
-- Progress of data parsing can be visualized with `showProgress` option that takes a boolean argument (set as `true` by default, however, we set it `false` in this example for brevity) which tells users estimated remaining time until the completion of the data parsing. 
+- `showProgress` option visualizes the process of data parsing and estimated remaining time. `showProgress=true` by default.
+
+
+
 
 - If the boolean argument `checkpoint=true`, `.ckp` file is created in the working directory once the data parsing is complete. The `.ckp` file will have the same name as the alignment file.
 
 - Finally, if the boolean argument `writecsv=true`, a `.csv` file, that contains all observed quartet site pattern frequencies extracted from the data, is created upon the completion of data parsing. By default, the `.csv` file is named as `sitePatternCounts_filename.csv`, but a user can also modify the file name using `csvname` option. Information in the `.csv` file can be useful for other analysis that uses quartet site pattern frequencies, for example, Patterson's *D*-statistic.
 
 Below, we parse the example PHYLIP alignment "sample_n5h1.phy", disallow showing the progress, create `.ckp` and `.csv` files upon completion. We modify name of the `.csv` file as `sample_n5h1.csv`. This should take less than a minute.
+
+however, we set it `false` in this example for brevity) which tells users estimated remaining time until the completion of the data parsing. 
 
 ```@julia
 julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, writecsv=true, csvname="sample_n5h1.csv")
