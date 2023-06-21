@@ -27,18 +27,20 @@ What goes to `args`:
 
 There are a few optional arguments:
 
-- `showProgress` option visualizes the process of data parsing and estimated remaining time. `showProgress=true` by default.
+- The boolean argument `showProgress` visualizes the process of data parsing and estimated remaining time. `showProgress=true` by default.
+
+- The boolean argument `checkpoint` creates a `.ckp` file in the working directory upon the completion of the data parsing. This file will have the same name as the alignment file with an extension `.ckp`. By default, `checkpoint=false`.
+
+- The boolean argument `writecsv` creates a `.csv` file in the working directory upon the completion of the data parsing. This `.csv` file contains observed site pattern frequencies extracted from the data for every quartet. `writecsv=false` by default.
+
+- `csvname` allows users to change the name of the `.csv` file created when `writecsv=true`. If `csvname` is not specified, the `.csv` file is named as `sitePatternCounts_filename.csv` by default.
 
 
-
-
-- If the boolean argument `checkpoint=true`, `.ckp` file is created in the working directory once the data parsing is complete. The `.ckp` file will have the same name as the alignment file.
-
-- Finally, if the boolean argument `writecsv=true`, a `.csv` file, that contains all observed quartet site pattern frequencies extracted from the data, is created upon the completion of data parsing. By default, the `.csv` file is named as `sitePatternCounts_filename.csv`, but a user can also modify the file name using `csvname` option. Information in the `.csv` file can be useful for other analysis that uses quartet site pattern frequencies, for example, Patterson's *D*-statistic.
 
 Below, we parse the example PHYLIP alignment "sample_n5h1.phy", disallow showing the progress, create `.ckp` and `.csv` files upon completion. We modify name of the `.csv` file as `sample_n5h1.csv`. This should take less than a minute.
 
 however, we set it `false` in this example for brevity) which tells users estimated remaining time until the completion of the data parsing. 
+Information in the `.csv` file can be useful for other analysis that uses quartet site pattern frequencies, for example, Patterson's *D*-statistic.
 
 ```@julia
 julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, writecsv=true, csvname="sample_n5h1.csv")
