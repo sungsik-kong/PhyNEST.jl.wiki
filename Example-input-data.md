@@ -23,7 +23,7 @@ Function `readPhylip(args)` parses the input alignment and creates a `Phylip` ob
 
 What goes to `args`:
 
-- The name of the sequence alignment (in this case "example_n5h1.phy") must be provided.
+- The name of the sequence alignment in parenthesis must be provided (e.g., `readPhylip("example_n5h1.phy")` for the example alignment.)
 
 Nonetheless, there are a few optional arguments. 
 
