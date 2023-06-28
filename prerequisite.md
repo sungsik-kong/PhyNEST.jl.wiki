@@ -5,7 +5,6 @@ In most cases, a `PhyNEST` user would be interested in estimating the network th
 - (Expected) number of hybridization events
 - An outgroup
 
-## Mandatory arguments
 ### Starting topology
 random or estimated from the data
 
