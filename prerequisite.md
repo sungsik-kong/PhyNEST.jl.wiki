@@ -3,7 +3,7 @@ In most cases, a `PhyNEST` user would be interested in estimating the network th
 
 - Starting topology
 - (Expected) number of hybridization events
-= An outgroup
+- An outgroup
 
 ## Mandatory arguments
 ### Starting topology
