@@ -53,6 +53,8 @@ tip labels: outgroup, species_4, species_1, species_2, ...
 )
 ```
 
+See [here](http://julianlsolvers.github.io/Optim.jl/v0.9.3/user/minimization/) for the specifics you can see in `stats`
+
 ```@julia
 julia> stats.minimum
 4.7413446340573225e6

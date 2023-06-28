@@ -5,8 +5,67 @@ In most cases, a `PhyNEST` user would be interested in estimating the network th
 - (Expected) number of hybridization events
 - An outgroup
 
-### Starting topology
-random or estimated from the data
+## Starting topology
+### Random topology
+A random topology can be selected to initiate the network search. See below for an example. Even a completely unresolved topology can be used as a starting topology, however, this is not recommended because it may increase chance of becoming stuck at the *local optimum* (when using hill-climbing searching strategy) and/or increased time to complete the analysis (using either strategy).
+
+```@julia
+random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
+```
+### Estimated topology
+
+```@julia
+random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
+julia> estimated_starting_topology=phyne!(random_starting_topology,phylipdata,"outgroup",hmax=0,number_of_runs=1)
+PhyNEST: Phylogenetic Network Estimation using SiTe patterns
+Analysis start: 2023-06-28 at 13:57:00
+Input sequence file: sample_n5h1.phy
+Number of sequences: 5
+Sequence length: 1000000
+Starting Topology: (outgroup,species_1,species_2,species_3,species_4);
+Outgroup specified for rooting: outgroup
+Number of maximum reticulation(s): 0
+The maximum number of iterations for each optimization: 1000
+Search algorithm selected: Hill climbing
+The maximum number of steps during search: 250000
+Output file store path: /Users/khaosan/Dropbox/PhyNEST.jl.wiki/example-data
+The number of processors for this analysis: 1
+
+(1/1) Searching for the best network using the hill climbing algorithm, 2023-06-28 13:57:0.101
+The search terminated at step 36 and at 24th consecutive failures.
+Summary of each move:
+Insertion of reticulation edge: 0 proposed, 0 accepted.
+Tail move of reticulation edge: 0 proposed, 0 accepted.
+Head move of reticulation edge: 0 proposed, 0 accepted.
+Change the direction of reticulation edge: 0 proposed, 0 accepted.
+Deletion of reticulation edge: 0 proposed, 0 accepted.
+Nearest-neighbor interchange (NNI): 35 proposed, 4 accepted.
+On the current topology, 25 moves were made, including 1 unsuccessful moves.
+Terminated although it neither reached the maximum number of steps or failures,
+possibly because there was no more move to make.
+(1/1) Estimated topology in this run: (outgroup:6.08464382936271,(((species_2:1.1164900075236928,species_3:1.1164900075236928):0.24378881437853406,species_1:1.3602788219022268):1.542970049485465,species_4:2.903248871387692):3.181394957975018);
+(1/1) Composite likelihood of the estimated topology in this run: 4.748445058064804e6
+
+-----Summary of the networks found
+Run   Composite Likelihood    Network
+1	4.74844505806e6         (outgroup:6.08464382936271,(((species_2:1.1164900075236928,species_3:1.1164900075236928):0.24378881437853406,species_1:1.3602788219022268):1.542970049485465,species_4:2.903248871387692):3.181394957975018);
+
+-----end of analysis
+PhyloNetworks.HybridNetwork, Rooted Network
+8 edges
+9 nodes: 5 tips, 0 hybrid nodes, 4 internal tree nodes.
+tip labels: outgroup, species_2, species_3, species_1, ...
+(outgroup:6.085,(((species_2:1.116,species_3:1.116):0.244,species_1:1.36):1.543,species_4:2.903):3.181);
+
+julia> estimated_starting_topology
+PhyloNetworks.HybridNetwork, Rooted Network
+8 edges
+9 nodes: 5 tips, 0 hybrid nodes, 4 internal tree nodes.
+tip labels: outgroup, species_2, species_3, species_1, ...
+(outgroup:6.085,(((species_2:1.116,species_3:1.116):0.244,species_1:1.36):1.543,species_4:2.903):3.181);
+```
+
+Now we can use `estimated_starting_topology` as the starting topology.
 
 ### Number of hybridization
 difficult to get 
