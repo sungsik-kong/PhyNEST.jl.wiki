@@ -2,6 +2,7 @@
 2. [Input](https://github.com/sungsik-kong/PhyNEST.jl/wiki/input)
     * [Example input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example-input-data)
 3. [Inference](https://github.com/sungsik-kong/PhyNEST.jl/wiki/inference)
+    * [Pre-requisite](https://github.com/sungsik-kong/PhyNEST.jl/wiki/prerequisite)
     * [Hill climbing](https://github.com/sungsik-kong/PhyNEST.jl/wiki/hill-climbing)
     * [Simulated annealing](https://github.com/sungsik-kong/PhyNEST.jl/wiki/sim-annealing)
 4. [Output](https://github.com/sungsik-kong/PhyNEST.jl/wiki/output)
