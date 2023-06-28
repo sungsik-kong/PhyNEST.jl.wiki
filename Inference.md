@@ -8,11 +8,11 @@ A network topology is typically represented in an extended Newick format. Briefl
 (outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));
 ```
 
-Using the function `do_optimization` in `PhyNEST`,  
+Using the function `do_optimization` in `PhyNEST`, we optimize the relevant parameter set that maximizes the composite likelihood of the given topology (either tree or network) and data. The relevant parameter set includes node ages measured in coalescent unit, inheritance parameter (i.e., $\gamma$), and the population size parameter, which are subsequently updated on the given topology when the optimization in complete. 
 
 ```@julia
-julia> topology1=readTopology("(outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));")
-julia> do_optimization(topology1,phylipdata)
+julia> topology_before=readTopology("(outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));")
+julia> stats,topology_after=do_optimization(topology_before,phylipdata)
 ( * Status: success
 
  * Candidate solution
