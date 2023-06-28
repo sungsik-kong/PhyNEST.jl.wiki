@@ -24,7 +24,7 @@ Using the function `do_optimization` in `PhyNEST`, we optimize the relevant para
 
 
 ```@julia
-julia> stats,topology_after=do_optimization(topology_0,phylipdata)
+julia> stats,topology_1=do_optimization(topology_0,phylipdata)
 ( * Status: success
 
  * Candidate solution
@@ -51,6 +51,27 @@ julia> stats,topology_after=do_optimization(topology_0,phylipdata)
 tip labels: outgroup, species_4, species_1, species_2, ...
 (outgroup:9.873,(species_4:4.979,((species_1:1.43,(species_2:1.43)#H6:0.0::0.475):1.567,(species_3:1.57,#H6:0.14::0.525):1.427):1.981):4.894);
 )
+
+julia> stats.minimum
+4.7413446340573225e6
+
+julia> stats.minimizer
+8-element Vector{Float64}:
+  2.2898048830601034
+  0.7896573002410422
+  0.8882702684308431
+  0.7625133974200224
+  0.809252270147902
+  0.7853981633974484
+  0.7607559290408911
+ -4.5969283495678575
+
+julia> topology_1
+PhyloNetworks.HybridNetwork, Rooted Network
+11 edges
+11 nodes: 5 tips, 1 hybrid nodes, 5 internal tree nodes.
+tip labels: outgroup, species_4, species_1, species_2, ...
+(outgroup:9.873,(species_4:4.979,((species_1:1.43,(species_2:1.43)#H6:0.0::0.475):1.567,(species_3:1.57,#H6:0.14::0.525):1.427):1.981):4.894);
 ```
 
 ---
