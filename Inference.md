@@ -8,11 +8,23 @@ A network topology is typically represented in an extended Newick format. Briefl
 (outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));
 ```
 
-Using the function `do_optimization` in `PhyNEST`, we optimize the relevant parameter set that maximizes the composite likelihood of the given topology (either tree or network) and data. The relevant parameter set includes node ages measured in coalescent unit, inheritance parameter (i.e., $\gamma$), and the population size parameter, which are subsequently updated on the given topology when the optimization in complete. 
+which can be read in using the function `readTopology`. We are going to name this topology as `topology_0`:
 
 ```@julia
-julia> topology_before=readTopology("(outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));")
-julia> stats,topology_after=do_optimization(topology_before,phylipdata)
+julia> topology_0=readTopology("(outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));")
+PhyloNetworks.HybridNetwork, Rooted Network
+11 edges
+11 nodes: 5 tips, 1 hybrid nodes, 5 internal tree nodes.
+tip labels: outgroup, species_4, species_1, species_2, ...
+(outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));
+```
+
+Using the function `do_optimization` in `PhyNEST`, we optimize the relevant parameter set that maximizes the composite likelihood of the given topology (either tree or network) and data. The relevant parameter set includes node ages measured in coalescent unit, inheritance parameter (i.e., $\gamma$), and the population size parameter, which are subsequently updated on the given topology when the optimization in complete. 
+
+
+
+```@julia
+julia> stats,topology_after=do_optimization(topology_0,phylipdata)
 ( * Status: success
 
  * Candidate solution
@@ -40,10 +52,6 @@ tip labels: outgroup, species_4, species_1, species_2, ...
 (outgroup:9.873,(species_4:4.979,((species_1:1.43,(species_2:1.43)#H6:0.0::0.475):1.567,(species_3:1.57,#H6:0.14::0.525):1.427):1.981):4.894);
 )
 ```
-
-Reading the output
-branch lengths
-gamma
 
 ---
 # Network inference
