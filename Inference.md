@@ -51,7 +51,9 @@ julia> stats,topology_1=do_optimization(topology_0,phylipdata)
 tip labels: outgroup, species_4, species_1, species_2, ...
 (outgroup:9.873,(species_4:4.979,((species_1:1.43,(species_2:1.43)#H6:0.0::0.475):1.567,(species_3:1.57,#H6:0.14::0.525):1.427):1.981):4.894);
 )
+```
 
+```@julia
 julia> stats.minimum
 4.7413446340573225e6
 
