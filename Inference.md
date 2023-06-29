@@ -22,24 +22,6 @@ tip labels: outgroup, species_4, species_1, species_2, ...
 (outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));
 ```
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Using the function `do_optimization` in `PhyNEST`, we optimize the relevant parameter set that maximizes the composite likelihood of the given topology (either tree or network) and data. The relevant parameter set includes node ages measured in coalescent unit, inheritance parameter (i.e., $\gamma$), and the population size parameter, which are subsequently updated on the given topology when the optimization in complete. 
 
 
@@ -74,22 +56,11 @@ tip labels: outgroup, species_4, species_1, species_2, ...
 )
 ```
 
-See [here](http://julianlsolvers.github.io/Optim.jl/v0.9.3/user/minimization/) for the specifics you can see in `stats`
+See [here](http://julianlsolvers.github.io/Optim.jl/v0.9.3/user/minimization/) for the specifics you can see in `stats`. Among the attributes stored in `stats`, `stats.minimum` tells us the composite likelihood of the topology.
 
 ```@julia
 julia> stats.minimum
 4.7413446340573225e6
-
-julia> stats.minimizer
-8-element Vector{Float64}:
-  2.2898048830601034
-  0.7896573002410422
-  0.8882702684308431
-  0.7625133974200224
-  0.809252270147902
-  0.7853981633974484
-  0.7607559290408911
- -4.5969283495678575
 
 julia> topology_1
 PhyloNetworks.HybridNetwork, Rooted Network
