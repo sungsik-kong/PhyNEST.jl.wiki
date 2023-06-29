@@ -1,1 +1,3 @@
-## Hill-climbing
+`PhyNEST` can search the network space using one of two strategies: hill-climbing and simulated annealing. Hill climbing is a straight forward heuristic strategy that traverses the network space by strictly allowing upward movement. It is relatively efficient and reasonable well performing strategy, however, one should keep in mind that it has risk of becoming stuck at the local optimum.
+
+# Hill-climbing
