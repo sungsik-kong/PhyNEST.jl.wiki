@@ -78,6 +78,5 @@ Then, one can conduct network estimation sequentially from $hmax=0$ to $hmax \ge
 For example, 
 
 ## Outgroup
-rooting
 
-Other options are explained in the following pages
+`PhyNEST` considers rooted topology. Currently, it requires an outgroup sequence to be specified that is included in the sequence alignment. 
