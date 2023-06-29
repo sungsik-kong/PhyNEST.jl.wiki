@@ -68,9 +68,11 @@ tip labels: outgroup, species_2, species_3, species_1, ...
 Now we can use `estimated_starting_topology` as the starting topology.
 
 ### Number of hybridization
-difficult to get 
 
-one way is do model selection
+The expected number of reticulations (`hmax`) must be specified to initiate network search. Unfortunately, there is no good way to get this value in prior to the analysis. One way to estimate `hmax` is via model selection procedure, the strategy used in `SNaQ` for example. 
+
+First, it is important to know that there is an upper limit of reticulations that a network can have. More specifically, the level-1 networks that are considered in `PhyNEST` can have maximum $\frac{n-1}{2}$
+
 
 ### Outgroup
 rooting
