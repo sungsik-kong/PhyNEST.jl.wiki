@@ -4,18 +4,13 @@ Composite likelihood refers to the formation of a likelihood function via multip
 
 Below, we demonstrate obtaining the composite likelihood of a fixed topology by optimizing a set of relevant parameters. 
 
-First, we need to specify a topology. A network topology is typically represented in an extended Newick format. Briefly, a network wih *k* hybrid nodes is written as a Newick string with *k* repeated nodes using `#` (see [Cardona et al. (2008)](doi.org/10.1186/1471-2105-9-532)), followed by label of the reticulation node that can have three values: branch length:bootstrap support:inheritance probability. 
-
+Assuming that we already have parsed the sequence alignment data following [Example input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example-input-data), we need to specify a topology. A network topology is typically represented in an extended Newick format. Briefly, a network wih *k* hybrid nodes is written as a Newick string with *k* repeated nodes using `#` (see [Cardona et al. (2008)](doi.org/10.1186/1471-2105-9-532)), followed by label of the reticulation node that can have three values: branch length:bootstrap support:inheritance probability. 
 
 For example, a simple five-taxon network with a single hybridization that includes an outgroup that can be written in the extended Newick format as: 
 
 ```
 (outgroup,(species_4,((species_1,(species_2)#H1:::0.1),(species_3,#H1:::0.9))));
 ```
-
-
-
-
 which can be read in using the function `readTopology`. We are going to name this topology as `topology_0`:
 
 ```@julia
@@ -26,6 +21,7 @@ PhyloNetworks.HybridNetwork, Rooted Network
 tip labels: outgroup, species_4, species_1, species_2, ...
 (outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));
 ```
+
 
 
 
