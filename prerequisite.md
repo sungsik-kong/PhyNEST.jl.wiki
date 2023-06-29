@@ -67,7 +67,7 @@ tip labels: outgroup, species_2, species_3, species_1, ...
 
 Now we can use `estimated_starting_topology` as the starting topology.
 
-### Number of hybridization
+## Number of hybridization
 
 The expected number of reticulations (`hmax`) must be specified to initiate network search. Unfortunately, there is no good way to get this value in prior to the analysis. One way to estimate `hmax` is via model selection procedure, the strategy used in `SNaQ` for example. 
 
@@ -77,7 +77,7 @@ Then, one can conduct network estimation sequentially from $hmax=0$ to $hmax \ge
 
 For example, 
 
-### Outgroup
+## Outgroup
 rooting
 
 Other options are explained in the following pages
