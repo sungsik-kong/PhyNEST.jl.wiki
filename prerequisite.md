@@ -73,7 +73,9 @@ The expected number of reticulations (`hmax`) must be specified to initiate netw
 
 First, it is important to know that there is an upper limit of reticulations that a network can have. More specifically, the level-1 networks that are considered in `PhyNEST` can have maximum $\lfloor\frac{n-1}{2}\rfloor$ reticulations, where $n$ is number of ingroup taxa. 
 
-Then, one can conduct network estimation sequentially from $hmax=0$ to $hmax \ge \lfloor\frac{n-1}{2}\rfloor$
+Then, one can conduct network estimation sequentially from $hmax=0$ to $hmax \ge \lfloor\frac{n-1}{2}\rfloor$ and observe the $\gamma$ values in each of the network. When $\gamma$ for one of the reticulations becomes highly skewed for $x$, we set $hmax=x-1$. When identifying $hmax$, observing the composite likelihood is not very helpful because it is expected to improve as the complexity of the model increases (i.e., increase in the number of reticulations).
+
+For example, 
 
 ### Outgroup
 rooting
