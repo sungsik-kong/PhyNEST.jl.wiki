@@ -4,9 +4,11 @@ Vanderpool et al. primates x species; x bp; gene flow found; no network analysis
 
 
 ## provide tasks
-- a
-- b
-- c
+- Read in datafile
+  - store it as .ckp file
+- Run 5 independent runs using hill climbing
+  - hmax=0 and hmax=1
+- 
 
 ## Run 
 <details>

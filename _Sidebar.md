@@ -5,4 +5,4 @@
     * [Pre-requisite](https://github.com/sungsik-kong/PhyNEST.jl/wiki/prerequisite)
     * [Network analysis using `phyne!`](https://github.com/sungsik-kong/PhyNEST.jl/wiki/searches)
 4. [Output](https://github.com/sungsik-kong/PhyNEST.jl/wiki/output)
-5. [Empirical example: Primate dataset](https://github.com/sungsik-kong/PhyNEST.jl/wiki/empirical-input-data)
+5. [Empirical example: Primate dataset](https://github.com/sungsik-kong/PhyNEST.jl/wiki/empirical)
