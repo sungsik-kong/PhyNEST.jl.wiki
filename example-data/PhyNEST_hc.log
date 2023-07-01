@@ -1,20 +1,179 @@
 PhyNEST: Phylogenetic Network Estimation using SiTe patterns
-Analysis start: 2023-06-30 at 11:47:30
+Analysis start: 2023-07-01 at 16:48:52
 Input sequence file: sample_n5h1.phy
 Number of sequences: 5 
 Sequence length: 1000000
-Starting Topology: (outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));
+Starting Topology: (outgroup,species_1,species_2,species_3,species_4);
 Outgroup specified for rooting: outgroup
 Number of maximum reticulation(s): 1
 The maximum number of iterations for each optimization: 1000
 Search algorithm selected: Hill climbing
 The maximum number of steps during search: 250000
 Output file store path: /Users/khaosan/Dropbox/PhyNEST.jl.wiki/example-data
-The number of processors for this analysis: 21
+The number of processors for this analysis: 1
+
+(1/10) Searching for the best network using the hill climbing algorithm, 2023-07-01 16:49:1.496
+The search terminated at step 87 and at 75th consecutive failures.
+Summary of each move:
+Insertion of reticulation edge: 4 proposed, 1 accepted.
+Tail move of reticulation edge: 25 proposed, 0 accepted. 
+Head move of reticulation edge: 25 proposed, 0 accepted.
+Change the direction of reticulation edge: 5 proposed, 0 accepted.
+Deletion of reticulation edge: 0 proposed, 0 accepted.
+Nearest-neighbor interchange (NNI): 27 proposed, 3 accepted.
+On the current topology, 96 moves were made, including 21 unsuccessful moves.
+Terminated although it neither reached the maximum number of steps or failures,
+possibly because there was no more move to make.
+(1/10) Estimated topology in this run: (outgroup:4.099307748692147,((((species_3:0.6316119541666688,species_2:0.6316119541666688):0.31638660078291214,(species_4:1.0000000000000006e-10)#H6:0.947998554849581::2.1857476158833815e-15):6.947399849510649e-5,species_1:0.9480680289480761):0.5673270933421422,#H6:1.5153951221902182::0.9999999999999978):2.5839126264019288);
+(1/10) Composite likelihood of the estimated topology in this run: 4.79908686476507e6
+
+(2/10) Searching for the best network using the hill climbing algorithm, 2023-07-01 16:49:12.663
+The search terminated at step 85 and at 79th consecutive failures.
+Summary of each move:
+Insertion of reticulation edge: 1 proposed, 1 accepted.
+Tail move of reticulation edge: 25 proposed, 0 accepted. 
+Head move of reticulation edge: 25 proposed, 0 accepted.
+Change the direction of reticulation edge: 5 proposed, 1 accepted.
+Deletion of reticulation edge: 0 proposed, 0 accepted.
+Nearest-neighbor interchange (NNI): 28 proposed, 2 accepted.
+On the current topology, 96 moves were made, including 17 unsuccessful moves.
+Terminated although it neither reached the maximum number of steps or failures,
+possibly because there was no more move to make.
+(2/10) Estimated topology in this run: (outgroup:9.873014355923681,(species_4:4.978557302744444,((species_3:1.5703960202935816,(species_2:1.4303350626712767)#H6:0.14006095762230486::0.5246318237325145):1.4274316184507447,(species_1:1.4303350626712767,#H6:0.0::0.4753681762674855):1.5674925760730496):1.9807296640001177):4.894457053179237);
+(2/10) Composite likelihood of the estimated topology in this run: 4.7413446340573225e6
+
+(3/10) Searching for the best network using the hill climbing algorithm, 2023-07-01 16:49:29.263
+The search terminated at step 129 and at 75th consecutive failures.
+Summary of each move:
+Insertion of reticulation edge: 3 proposed, 1 accepted.
+Tail move of reticulation edge: 40 proposed, 1 accepted. 
+Head move of reticulation edge: 40 proposed, 0 accepted.
+Change the direction of reticulation edge: 12 proposed, 0 accepted.
+Deletion of reticulation edge: 0 proposed, 0 accepted.
+Nearest-neighbor interchange (NNI): 33 proposed, 4 accepted.
+On the current topology, 96 moves were made, including 21 unsuccessful moves.
+Terminated although it neither reached the maximum number of steps or failures,
+possibly because there was no more move to make.
+(3/10) Estimated topology in this run: (outgroup:6.587547566712631,(species_4:3.16335468187287,(#H6:1.6950791623269237::0.2300024805998422,((species_2:2.1704607574918803e-15,(species_1:2.1704607574918803e-15)#H6:0.0::0.7699975194001578):1.2775233699426514,species_3:1.2775233699426536):0.4175557923842723):1.4682755195459443):3.424192884839761);
+(3/10) Composite likelihood of the estimated topology in this run: 4.747676568881772e6
+
+(4/10) Searching for the best network using the hill climbing algorithm, 2023-07-01 16:49:50.109
+The search terminated at step 89 and at 85th consecutive failures.
+Summary of each move:
+Insertion of reticulation edge: 1 proposed, 1 accepted.
+Tail move of reticulation edge: 27 proposed, 1 accepted. 
+Head move of reticulation edge: 25 proposed, 0 accepted.
+Change the direction of reticulation edge: 4 proposed, 0 accepted.
+Deletion of reticulation edge: 0 proposed, 0 accepted.
+Nearest-neighbor interchange (NNI): 31 proposed, 0 accepted.
+On the current topology, 96 moves were made, including 11 unsuccessful moves.
+Terminated although it neither reached the maximum number of steps or failures,
+possibly because there was no more move to make.
+(4/10) Estimated topology in this run: (outgroup:4.588071773551179,(#H8:1.1223574091843962::0.4545680591271708,((species_3:1.1239958623063409,(species_4:1.1239958623063409)#H8:0.0::0.5454319408728292):0.0,(species_1:0.6784288545012462,species_2:0.6784288545012462):0.4455670078050946):1.1223574091843962):2.341718502060442);
+(4/10) Composite likelihood of the estimated topology in this run: 4.799348126943652e6
+
+(5/10) Searching for the best network using the hill climbing algorithm, 2023-07-01 16:49:59.457
+The search terminated at step 98 and at 86th consecutive failures.
+Summary of each move:
+Insertion of reticulation edge: 2 proposed, 1 accepted.
+Tail move of reticulation edge: 28 proposed, 0 accepted. 
+Head move of reticulation edge: 27 proposed, 0 accepted.
+Change the direction of reticulation edge: 6 proposed, 1 accepted.
+Deletion of reticulation edge: 0 proposed, 0 accepted.
+Nearest-neighbor interchange (NNI): 34 proposed, 2 accepted.
+On the current topology, 96 moves were made, including 10 unsuccessful moves.
+Terminated although it neither reached the maximum number of steps or failures,
+possibly because there was no more move to make.
+(5/10) Estimated topology in this run: (outgroup:9.873014056142255,(((species_3:1.5703953920059508,(species_2:0.0)#H6:1.5703953920059508::0.5246316139942712):1.4274321357773632,(species_1:1.4303356774878893,#H6:1.4303356774878893::0.47536838600572884):1.5674918502954247):1.9807296102992824,species_4:4.978557138082596):4.894456918059658);
+(5/10) Composite likelihood of the estimated topology in this run: 4.7413446340573225e6
+
+(6/10) Searching for the best network using the hill climbing algorithm, 2023-07-01 16:50:18.264
+The search terminated at step 101 and at 83th consecutive failures.
+Summary of each move:
+Insertion of reticulation edge: 4 proposed, 1 accepted.
+Tail move of reticulation edge: 28 proposed, 3 accepted. 
+Head move of reticulation edge: 27 proposed, 0 accepted.
+Change the direction of reticulation edge: 7 proposed, 1 accepted.
+Deletion of reticulation edge: 0 proposed, 0 accepted.
+Nearest-neighbor interchange (NNI): 34 proposed, 2 accepted.
+On the current topology, 96 moves were made, including 13 unsuccessful moves.
+Terminated although it neither reached the maximum number of steps or failures,
+possibly because there was no more move to make.
+(6/10) Estimated topology in this run: (outgroup:9.873013935808101,(((species_1:1.430336353730211,(species_2:0.0)#H6:1.430336353730211::0.4753686041425541):1.56749113182852,(#H6:1.5703947913279592::0.5246313958574459,species_3:1.5703947913279592):1.4274326942307718):1.9807295865914147,species_4:4.978557072150146):4.894456863657956);
+(6/10) Composite likelihood of the estimated topology in this run: 4.7413446340573225e6
+
+(7/10) Searching for the best network using the hill climbing algorithm, 2023-07-01 16:50:37.779
+The search terminated at step 78 and at 75th consecutive failures.
+Summary of each move:
+Insertion of reticulation edge: 1 proposed, 1 accepted.
+Tail move of reticulation edge: 26 proposed, 1 accepted. 
+Head move of reticulation edge: 25 proposed, 0 accepted.
+Change the direction of reticulation edge: 4 proposed, 0 accepted.
+Deletion of reticulation edge: 0 proposed, 0 accepted.
+Nearest-neighbor interchange (NNI): 21 proposed, 0 accepted.
+On the current topology, 96 moves were made, including 21 unsuccessful moves.
+Terminated although it neither reached the maximum number of steps or failures,
+possibly because there was no more move to make.
+(7/10) Estimated topology in this run: (outgroup:4.071258357173914,((species_2:0.6378694203368405,(species_1:0.6378694203368405)#H8:0.0::1.0):0.697848040883944,(#H8:0.697848040883944::0.0,(species_3:1.3357174612207845,species_4:1.3357174612207845):0.0):0.0):2.7355408959531293);
+(7/10) Composite likelihood of the estimated topology in this run: 4.808939250517484e6
+
+(8/10) Searching for the best network using the hill climbing algorithm, 2023-07-01 16:50:48.932
+The search terminated at step 81 and at 75th consecutive failures.
+Summary of each move:
+Insertion of reticulation edge: 2 proposed, 1 accepted.
+Tail move of reticulation edge: 26 proposed, 1 accepted. 
+Head move of reticulation edge: 26 proposed, 0 accepted.
+Change the direction of reticulation edge: 4 proposed, 0 accepted.
+Deletion of reticulation edge: 0 proposed, 0 accepted.
+Nearest-neighbor interchange (NNI): 22 proposed, 1 accepted.
+On the current topology, 96 moves were made, including 21 unsuccessful moves.
+Terminated although it neither reached the maximum number of steps or failures,
+possibly because there was no more move to make.
+(8/10) Estimated topology in this run: (outgroup:6.910915745453826,((species_4:3.3556875636861974,#H8:1.9927504539207754::0.8602778203425111):3.552713678800501e-15,((species_3:1.362937109765422)#H8:0.0::0.1397221796574889,(species_1:1.3629371097654168,species_2:1.3629371097654168):5.10702591327572e-15):1.992750453920779):3.555228181767625);
+(8/10) Composite likelihood of the estimated topology in this run: 4.748469986286864e6
+
+(9/10) Searching for the best network using the hill climbing algorithm, 2023-07-01 16:51:5.136
+The search terminated at step 105 and at 84th consecutive failures.
+Summary of each move:
+Insertion of reticulation edge: 1 proposed, 1 accepted.
+Tail move of reticulation edge: 27 proposed, 1 accepted. 
+Head move of reticulation edge: 31 proposed, 0 accepted.
+Change the direction of reticulation edge: 9 proposed, 3 accepted.
+Deletion of reticulation edge: 0 proposed, 0 accepted.
+Nearest-neighbor interchange (NNI): 36 proposed, 1 accepted.
+On the current topology, 97 moves were made, including 13 unsuccessful moves.
+Terminated although it neither reached the maximum number of steps or failures,
+possibly because there was no more move to make.
+(9/10) Estimated topology in this run: (outgroup:9.87301380985743,(species_4:4.978556995305276,((species_1:1.4303351997406968,(species_2:1.4303351997406968)#H6:0.0::0.4753682702546477):1.5674922440975587,(species_3:1.570395656690376,#H6:0.14006045694967928::0.5246317297453523):1.4274317871478794):1.9807295514670202):4.894456814552154);
+(9/10) Composite likelihood of the estimated topology in this run: 4.741344634057322e6
+
+(10/10) Searching for the best network using the hill climbing algorithm, 2023-07-01 16:51:25.571
+The search terminated at step 159 and at 87th consecutive failures.
+Summary of each move:
+Insertion of reticulation edge: 1 proposed, 1 accepted.
+Tail move of reticulation edge: 50 proposed, 3 accepted. 
+Head move of reticulation edge: 43 proposed, 0 accepted.
+Change the direction of reticulation edge: 15 proposed, 3 accepted.
+Deletion of reticulation edge: 0 proposed, 0 accepted.
+Nearest-neighbor interchange (NNI): 49 proposed, 1 accepted.
+On the current topology, 96 moves were made, including 9 unsuccessful moves.
+Terminated although it neither reached the maximum number of steps or failures,
+possibly because there was no more move to make.
+(10/10) Estimated topology in this run: (outgroup:9.873013935808101,(((species_1:1.430336353730211,(species_2:0.0)#H6:1.430336353730211::0.4753686041425541):1.56749113182852,(species_3:1.5703947913279592,#H6:1.5703947913279592::0.5246313958574459):1.4274326942307718):1.9807295865914147,species_4:4.978557072150146):4.894456863657956);
+(10/10) Composite likelihood of the estimated topology in this run: 4.7413446340573225e6
 
 -----Summary of the networks found
 Run   Composite Likelihood    Network
-1	4.74134463406e6         (outgroup:9.87301380985743,(species_4:4.978556995305276,((species_1:1.4303351997406968,(species_2:1.4303351997406968)#H6:0.0::0.4753682702546477):1.5674922440975587,(species_3:1.570395656690376,#H6:0.14006045694967928::0.5246317297453523):1.4274317871478794):1.9807295514670202):4.894456814552154);
+1	4.79908686477e6         (outgroup:4.099307748692147,((((species_3:0.6316119541666688,species_2:0.6316119541666688):0.31638660078291214,(species_4:1.0000000000000006e-10)#H6:0.947998554849581::2.1857476158833815e-15):6.947399849510649e-5,species_1:0.9480680289480761):0.5673270933421422,#H6:1.5153951221902182::0.9999999999999978):2.5839126264019288);
+2	4.74134463406e6         (outgroup:9.873014355923681,(species_4:4.978557302744444,((species_3:1.5703960202935816,(species_2:1.4303350626712767)#H6:0.14006095762230486::0.5246318237325145):1.4274316184507447,(species_1:1.4303350626712767,#H6:0.0::0.4753681762674855):1.5674925760730496):1.9807296640001177):4.894457053179237);
+3	4.74767656888e6         (outgroup:6.587547566712631,(species_4:3.16335468187287,(#H6:1.6950791623269237::0.2300024805998422,((species_2:2.1704607574918803e-15,(species_1:2.1704607574918803e-15)#H6:0.0::0.7699975194001578):1.2775233699426514,species_3:1.2775233699426536):0.4175557923842723):1.4682755195459443):3.424192884839761);
+4	4.79934812694e6         (outgroup:4.588071773551179,(#H8:1.1223574091843962::0.4545680591271708,((species_3:1.1239958623063409,(species_4:1.1239958623063409)#H8:0.0::0.5454319408728292):0.0,(species_1:0.6784288545012462,species_2:0.6784288545012462):0.4455670078050946):1.1223574091843962):2.341718502060442);
+5	4.74134463406e6         (outgroup:9.873014056142255,(((species_3:1.5703953920059508,(species_2:0.0)#H6:1.5703953920059508::0.5246316139942712):1.4274321357773632,(species_1:1.4303356774878893,#H6:1.4303356774878893::0.47536838600572884):1.5674918502954247):1.9807296102992824,species_4:4.978557138082596):4.894456918059658);
+6	4.74134463406e6         (outgroup:9.873013935808101,(((species_1:1.430336353730211,(species_2:0.0)#H6:1.430336353730211::0.4753686041425541):1.56749113182852,(#H6:1.5703947913279592::0.5246313958574459,species_3:1.5703947913279592):1.4274326942307718):1.9807295865914147,species_4:4.978557072150146):4.894456863657956);
+7	4.80893925052e6         (outgroup:4.071258357173914,((species_2:0.6378694203368405,(species_1:0.6378694203368405)#H8:0.0::1.0):0.697848040883944,(#H8:0.697848040883944::0.0,(species_3:1.3357174612207845,species_4:1.3357174612207845):0.0):0.0):2.7355408959531293);
+8	4.74846998629e6         (outgroup:6.910915745453826,((species_4:3.3556875636861974,#H8:1.9927504539207754::0.8602778203425111):3.552713678800501e-15,((species_3:1.362937109765422)#H8:0.0::0.1397221796574889,(species_1:1.3629371097654168,species_2:1.3629371097654168):5.10702591327572e-15):1.992750453920779):3.555228181767625);
+9	4.74134463406e6         (outgroup:9.87301380985743,(species_4:4.978556995305276,((species_1:1.4303351997406968,(species_2:1.4303351997406968)#H6:0.0::0.4753682702546477):1.5674922440975587,(species_3:1.570395656690376,#H6:0.14006045694967928::0.5246317297453523):1.4274317871478794):1.9807295514670202):4.894456814552154);
+10	4.74134463406e6         (outgroup:9.873013935808101,(((species_1:1.430336353730211,(species_2:0.0)#H6:1.430336353730211::0.4753686041425541):1.56749113182852,(species_3:1.5703947913279592,#H6:1.5703947913279592::0.5246313958574459):1.4274326942307718):1.9807295865914147,species_4:4.978557072150146):4.894456863657956);
 
 -----end of analysis
 Best topology: (outgroup:9.87301380985743,(species_4:4.978556995305276,((species_1:1.4303351997406968,(species_2:1.4303351997406968)#H6:0.0::0.4753682702546477):1.5674922440975587,(species_3:1.570395656690376,#H6:0.14006045694967928::0.5246317297453523):1.4274317871478794):1.9807295514670202):4.894456814552154);)
