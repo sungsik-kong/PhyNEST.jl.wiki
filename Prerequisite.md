@@ -5,7 +5,7 @@ Function `phyne!(args)` in `PhyNEST` performs the network inference. A user is g
 - Sequence alignment (parsed using `readPhylip`)
 - An outgroup
 
-We present below some suggestions in initiating `phyne!(arg)`. In particular, we discuss how to get a starting topology and how to select the expected number of hybridization events in the final network.
+Below, we present some suggestions in initiating `phyne!(arg)`. In particular, we discuss how to get a starting topology and how to select the expected number of hybridization events in the final network.
 
 ## Starting topology
 ### Random topology
