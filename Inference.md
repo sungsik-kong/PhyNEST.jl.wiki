@@ -74,7 +74,6 @@ julia> stats,topology_1=do_optimization(topology_0,phylipdata)
 
 
 
-```
 
 See [here](http://julianlsolvers.github.io/Optim.jl/v0.9.3/user/minimization/) for the specifics you can see in `stats`. Among the attributes stored in `stats`, `stats.minimum` tells us the composite likelihood of the topology.
 
