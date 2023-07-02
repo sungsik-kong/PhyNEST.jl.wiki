@@ -1,8 +1,8 @@
 # Network inference
-Function `phyne!` in `PhyNEST` performs the network inference. A user is given a choice of two network space searching strategies: hill climbing and simulated annealing. To initiate the network inference, `PhyNEST` requires three arguments:
+Function `phyne!` in `PhyNEST` performs the network inference. A user is given a choice of two network space searching strategies: hill climbing and simulated annealing. To initiate the network inference, `phyne!(args)` requires three arguments:
 
-- Starting topology
-- (Expected) number of hybridization events
+- Starting topology (read using `readTopology`)
+- Sequence alignment (parsed using `readPhylip`)
 - An outgroup
 
 ## Starting topology
@@ -67,8 +67,14 @@ tip labels: outgroup, species_2, species_3, species_1, ...
 
 Now we can use `estimated_starting_topology` as the starting topology.
 
-## Number of hybridization
 
+## Outgroup
+
+`PhyNEST` considers rooted topology. Currently, it requires an outgroup sequence to be specified that is included in the sequence alignment. 
+
+
+## Number of hybridization
+- (Expected) number of hybridization events
 The expected number of reticulations (`hmax`) must be specified to initiate network search. Unfortunately, there is no good way to get this value in prior to the analysis. One way to estimate `hmax` is via model selection procedure, the strategy used in `SNaQ` for example. 
 
 First, it is important to know that there is an upper limit of reticulations that a network can have. More specifically, the level-1 networks that are considered in `PhyNEST` can have maximum $\lfloor\frac{n-1}{2}\rfloor$ reticulations, where $n$ is number of ingroup taxa. 
@@ -76,7 +82,3 @@ First, it is important to know that there is an upper limit of reticulations tha
 Then, one can conduct network estimation sequentially from $hmax=0$ to $hmax \ge \lfloor\frac{n-1}{2}\rfloor$ and observe the $\gamma$ values in each of the network. When $\gamma$ for one of the reticulations becomes highly skewed for $x$, we set $hmax=x-1$. When identifying $hmax$, observing the composite likelihood is not very helpful because it is expected to improve as the complexity of the model increases (i.e., increase in the number of reticulations).
 
 For example, 
-
-## Outgroup
-
-`PhyNEST` considers rooted topology. Currently, it requires an outgroup sequence to be specified that is included in the sequence alignment. 
