@@ -1,5 +1,5 @@
 # Network inference
-In most cases, a `PhyNEST` user would be interested in estimating the network that best describes the data. `PhyNEST` performs the network inference using two heuristic strategies: hill-climbing and simulated-annealing, which are discussed in the subsequent pages. To initiate the network inference, `PhyNEST` requires three arguments:
+Function `phyne!` in `PhyNEST` performs the network inference. A user is given a choice of two network space searching strategies: hill climbing and simulated annealing. To initiate the network inference, `PhyNEST` requires three arguments:
 
 - Starting topology
 - (Expected) number of hybridization events
