@@ -20,6 +20,8 @@ random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,s
 
 A better way to select a starting topology is by estimating a species tree using virtually any reliable phylogenetic tree inference method. SVDQuartets is a good option since it also directly takes the sequence alignment as an input and can estimate the species tree very quickly.
 
+Alternatively, a user can estimate a tree using `phyne!(args)` by setting the optional argument `hmax=0` (i.e., expected number of hybridization event to as zero).
+
 ```@julia
 random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
 julia> estimated_starting_topology=phyne!(random_starting_topology,phylipdata,"outgroup",hmax=0,number_of_runs=1)
