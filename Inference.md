@@ -29,38 +29,49 @@ julia> topology_0=readTopology("(outgroup,(species_4,((species_1,(species_2)#H6:
 
 </details>
 
-Now we are ready to compute the composite likelihood of the network `topology_0` given the data `phylipdata`. We use the function `do_optimization(args)`. Two mandatory arguments are the topology and the data. There are several optional arguments, however we will keep things as simple as possible for this tutorial. 
-
-
+Now we are ready to compute the composite likelihood of the network `topology_0` given the data `phylipdata`. We use the function `do_optimization(args)`. There are two mandatory arguments, which are the topology and the data. There are several optional arguments, however we will keep things as simple as possible for this tutorial. An example script is shown below.
 
 ```@julia
 julia> stats,topology_1=do_optimization(topology_0,phylipdata)
-( * Status: success
+```
 
- * Candidate solution
-    Final objective value:     4.741345e+06
+<details>
+<summary> <b>Click here to see the output</b> </summary>
 
- * Found with
-    Algorithm:     BFGS
+   ```@julia
+   julia> stats,topology_1=do_optimization(topology_0,phylipdata)
+   ( * Status: success
 
- * Convergence measures
-    |x - x'|               = 5.55e-16 ≰ 0.0e+00
-    |x - x'|/|x'|          = 1.21e-16 ≰ 0.0e+00
-    |f(x) - f(x')|         = 0.00e+00 ≤ 0.0e+00
-    |f(x) - f(x')|/|f(x')| = 0.00e+00 ≤ 0.0e+00
-    |g(x)|                 = 1.45e-02 ≰ 1.0e-08
+   * Candidate solution
+      Final objective value:     4.741345e+06
 
- * Work counters
-    Seconds run:   0  (vs limit Inf)
-    Iterations:    38
-    f(x) calls:    120
-    ∇f(x) calls:   39
-, PhyloNetworks.HybridNetwork, Rooted Network
-11 edges
-11 nodes: 5 tips, 1 hybrid nodes, 5 internal tree nodes.
-tip labels: outgroup, species_4, species_1, species_2, ...
-(outgroup:9.873,(species_4:4.979,((species_1:1.43,(species_2:1.43)#H6:0.0::0.475):1.567,(species_3:1.57,#H6:0.14::0.525):1.427):1.981):4.894);
-)
+   * Found with
+      Algorithm:     BFGS
+
+   * Convergence measures
+      |x - x'|               = 5.55e-16 ≰ 0.0e+00
+      |x - x'|/|x'|          = 1.21e-16 ≰ 0.0e+00
+      |f(x) - f(x')|         = 0.00e+00 ≤ 0.0e+00
+      |f(x) - f(x')|/|f(x')| = 0.00e+00 ≤ 0.0e+00
+      |g(x)|                 = 1.45e-02 ≰ 1.0e-08
+
+   * Work counters
+      Seconds run:   0  (vs limit Inf)
+      Iterations:    38
+      f(x) calls:    120
+      ∇f(x) calls:   39
+   , PhyloNetworks.HybridNetwork, Rooted Network
+   11 edges
+   11 nodes: 5 tips, 1 hybrid nodes, 5 internal tree nodes.
+   tip labels: outgroup, species_4, species_1, species_2, ...
+   (outgroup:9.873,(species_4:4.979,((species_1:1.43,(species_2:1.43)#H6:0.0::0.475):1.567,(species_3:1.57,#H6:0.14::0.525):1.427):1.981):4.894);
+   )
+   ```
+
+</details>
+
+
+
 ```
 
 See [here](http://julianlsolvers.github.io/Optim.jl/v0.9.3/user/minimization/) for the specifics you can see in `stats`. Among the attributes stored in `stats`, `stats.minimum` tells us the composite likelihood of the topology.
