@@ -16,6 +16,7 @@ We are going to assume the input sequence alignment data has been parsed followi
 julia> topology_0=readTopology("(outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));")
 ```
 
+> Note the names of taxa in the tree must be the same as the names in the input alignment.
 
 ```@julia
 PhyloNetworks.HybridNetwork, Rooted Network
