@@ -1,7 +1,7 @@
 # Network inference
 Function `phyne!(args)` in `PhyNEST` performs the network inference. A user is given a choice of two network space searching strategies: hill climbing and simulated annealing. To initiate the network inference, `phyne!(args)` requires three mandatory arguments:
 
-- Starting topology (read using `readTopology`)
+- Starting topology (read using `readTopology`; see [here](https://github.com/sungsik-kong/PhyNEST.jl/wiki/inference))
 - Sequence alignment (parsed using `readPhylip`; see [here](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example-input-data))
 - An outgroup
 
