@@ -19,6 +19,7 @@ julia> topology_0=readTopology("(outgroup,(species_4,((species_1,(species_2)#H6:
 <summary> <b>Click here to see the sample output</b> </summary>
   
    ```@julia
+   julia> topology_0=readTopology("(outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));")
    PhyloNetworks.HybridNetwork, Rooted Network
    11 edges
    11 nodes: 5 tips, 1 hybrid nodes, 5 internal tree nodes.
