@@ -18,7 +18,7 @@ random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,s
 
 ### Estimated topology
 
-A better way to select a starting topology is by estimating a tree using virtually any phylogenetic inference method (e.g., SVDQuartets, IQ-Tree, ASTRAL, etc.)
+A better way to select a starting topology is by estimating a species tree using virtually any reliable phylogenetic tree inference method. SVDQuartets is a good option since it also directly takes the sequence alignment as an input and can estimate the species tree very quickly.
 
 ```@julia
 random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
