@@ -8,7 +8,7 @@ Composite likelihood refers to the formation of a likelihood function via multip
 
 Below, we demonstrate obtaining the composite likelihood of a fixed topology by optimizing a set of relevant parameters (i.e., edge lengths $\tau$, inheritance parameter $\gamma$, and population size parameter $\theta$).
 
-We are going to assume the sequence alignment data has been parsed following [Example input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example-input-data).
+We are going to assume the sequence alignment data has been parsed following [Example input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example-input-data) section. Then, we specify a topology in a Newick (for trees) or an extended Newick (for networks; see [Cardona et al. (2008)](doi.org/10.1186/1471-2105-9-532)) format using the function `readTopology`. 
 
 
 
