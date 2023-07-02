@@ -5,6 +5,8 @@ Function `phyne!(args)` in `PhyNEST` performs the network inference. A user is g
 - Sequence alignment (parsed using `readPhylip`)
 - An outgroup
 
+We present below some suggestions in initiating `phyne!(arg)`. In particular, we discuss how to get a starting topology and how to select the expected number of hybridization events in the final network.
+
 ## Starting topology
 ### Random topology
 A random topology can be selected to initiate the network search. See below for an example. Even a completely unresolved topology can be used as a starting topology, however, this is not recommended because it may increase chance of becoming stuck at the *local optimum* (when using hill-climbing searching strategy) and/or increased time to complete the analysis (using either strategy).
