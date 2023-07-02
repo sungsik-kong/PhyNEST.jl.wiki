@@ -26,12 +26,10 @@ julia> topology_0=readTopology("(outgroup,(species_4,((species_1,(species_2)#H6:
    tip labels: outgroup, species_4, species_1, species_2, ...
    (outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));
    ```
-   
+
 </details>
 
-
-
-Using the function `do_optimization` in `PhyNEST`, we optimize the relevant parameter set that maximizes the composite likelihood of the given topology (either tree or network) and data. The relevant parameter set includes node ages measured in coalescent unit, inheritance parameter (i.e., $\gamma$), and the population size parameter, which are subsequently updated on the given topology when the optimization in complete. 
+Now we are ready to compute the composite likelihood of the network `topology_0` given the data `phylipdata`. We use the function `do_optimization(args)`. Two mandatory arguments are the topology and the data. There are several optional arguments, however we will keep things as simple as possible for this tutorial. 
 
 
 
