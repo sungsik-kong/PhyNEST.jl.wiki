@@ -20,7 +20,17 @@ random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,s
 
 A better way to select a starting topology is by estimating a species tree using virtually any reliable phylogenetic tree inference method. SVDQuartets is a good option since it also directly takes the sequence alignment as an input and can estimate the species tree very quickly.
 
-Alternatively, a user can estimate a tree using `phyne!(args)` by setting the optional argument `hmax=0` (i.e., expected number of hybridization event to as zero).
+Alternatively, a user can estimate a tree using `phyne!(args)` by setting the optional argument `hmax=0` (i.e., expected number of hybridization event). However, a starting topology still need to be specified in this case. We may have no other good option but use a random topology in this case. Below we show an example of estimating a species tree topology. 
+
+If the goal is to estimate a network, estimating the starting topology can be further facilitated by setting the optional argument `number_of_runs` to a small value. We set it as 1 in the example below. We name the estimated topology as `estimated_starting_topology`.
+
+```@julia
+random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
+julia> estimated_starting_topology=phyne!(random_starting_topology,phylipdata,"outgroup",hmax=0,number_of_runs=1)
+```
+
+<details>
+<summary> <b>Click here to see the output</b> </summary>
 
 ```@julia
 random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
@@ -64,14 +74,8 @@ PhyloNetworks.HybridNetwork, Rooted Network
 9 nodes: 5 tips, 0 hybrid nodes, 4 internal tree nodes.
 tip labels: outgroup, species_2, species_3, species_1, ...
 (outgroup:6.085,(((species_2:1.116,species_3:1.116):0.244,species_1:1.36):1.543,species_4:2.903):3.181);
-
-julia> estimated_starting_topology
-PhyloNetworks.HybridNetwork, Rooted Network
-8 edges
-9 nodes: 5 tips, 0 hybrid nodes, 4 internal tree nodes.
-tip labels: outgroup, species_2, species_3, species_1, ...
-(outgroup:6.085,(((species_2:1.116,species_3:1.116):0.244,species_1:1.36):1.543,species_4:2.903):3.181);
 ```
+</details>
 
 Now we can use `estimated_starting_topology` as the starting topology.
 
