@@ -6,7 +6,7 @@
 Composite likelihood refers to the formation of a likelihood function via multiplication of components for subsets of the data. It is sometimes called *pseudolikelihood* because such procedure approximates the full likelihood since the subsets may not be independent from one another. `PhyNEST` extends the composite likelihood function using site pattern frequencies for a phylogenetic tree proposed in [Peng et al. (2022)](doi.org/10.1093/bioinformatics/btac679) that decomposes an *n*-taxon tree into a set of quartets that includes all possible choices of four taxa. See [Kong et al. (2022)](doi.org/10.1101/2022.11.14.516468) for details.
 --->
 
-Below, we demonstrate obtaining the composite likelihood of a fixed topology by optimizing a set of relevant parameters. 
+Below, we demonstrate obtaining the composite likelihood of a fixed topology by optimizing a set of relevant parameters (i.e., edge lengths $\tau$, inheritance parameter $\gamma$, and population size parameter $\theta$).
 
 Assuming that we already have parsed the sequence alignment data following [Example input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example-input-data), we need to specify a topology. A network topology is typically represented in an extended Newick format. Briefly, a network wih *k* hybrid nodes is written as a Newick string with *k* repeated nodes using `#` (see [Cardona et al. (2008)](doi.org/10.1186/1471-2105-9-532)), followed by label of the reticulation node that can have three values: branch length:bootstrap support:inheritance probability. 
 
