@@ -72,20 +72,10 @@ julia> stats,topology_1=do_optimization(topology_0,phylipdata)
 
 </details>
 
-
-
-
-See [here](http://julianlsolvers.github.io/Optim.jl/v0.9.3/user/minimization/) for the specifics you can see in `stats`. Among the attributes stored in `stats`, `stats.minimum` tells us the composite likelihood of the topology.
+The `stats` portion of `do_optimization` results may not be of interest for the majority of users. However, it also contains some useful information, the composite likelihood, for instance which stored in `stats.minimum`. See below for an example and in you are interested, see [here](http://julianlsolvers.github.io/Optim.jl/v0.9.3/user/minimization/) for other information stored in `stats`.
 
 ```@julia
 julia> stats.minimum
 4.7413446340573225e6
-
-julia> topology_1
-PhyloNetworks.HybridNetwork, Rooted Network
-11 edges
-11 nodes: 5 tips, 1 hybrid nodes, 5 internal tree nodes.
-tip labels: outgroup, species_4, species_1, species_2, ...
-(outgroup:9.873,(species_4:4.979,((species_1:1.43,(species_2:1.43)#H6:0.0::0.475):1.567,(species_3:1.57,#H6:0.14::0.525):1.427):1.981):4.894);
 ```
 
