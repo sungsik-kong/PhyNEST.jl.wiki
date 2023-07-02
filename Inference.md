@@ -15,15 +15,19 @@ We are going to assume the input sequence alignment data has been parsed followi
 ```@julia 
 julia> topology_0=readTopology("(outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));")
 ```
+<details>
+<summary> <b>Click here to see the sample output</b> </summary>
+  
+   ```@julia
+   PhyloNetworks.HybridNetwork, Rooted Network
+   11 edges
+   11 nodes: 5 tips, 1 hybrid nodes, 5 internal tree nodes.
+   tip labels: outgroup, species_4, species_1, species_2, ...
+   (outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));
+   ```
+</details>
 
 
-```@julia
-PhyloNetworks.HybridNetwork, Rooted Network
-11 edges
-11 nodes: 5 tips, 1 hybrid nodes, 5 internal tree nodes.
-tip labels: outgroup, species_4, species_1, species_2, ...
-(outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));
-```
 
 Using the function `do_optimization` in `PhyNEST`, we optimize the relevant parameter set that maximizes the composite likelihood of the given topology (either tree or network) and data. The relevant parameter set includes node ages measured in coalescent unit, inheritance parameter (i.e., $\gamma$), and the population size parameter, which are subsequently updated on the given topology when the optimization in complete. 
 
