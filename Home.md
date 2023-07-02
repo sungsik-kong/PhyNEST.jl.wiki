@@ -16,10 +16,10 @@ The workshop covers steps to go from parsing input sequence alignment to estimat
 
     >*`julia` version >= 1.7 is recommended to use PhyNEST.*
 
-- Install the Julia package [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl). You can check the version of the installed [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) by typing `Pkg.status("PhyNEST")` in [`julia`](https://julialang.org) prompt. [`julia`](https://julialang.org) can be closed by typing `exit()`. See below for an example. 
+- Install the [`julia`](https://julialang.org) package [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl). Using another [`julia`](https://julialang.org) package called `Pkg`, you can check the version of the installed [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) by typing `Pkg.status("PhyNEST")` in [`julia`](https://julialang.org) prompt. [`julia`](https://julialang.org) can be closed by typing `exit()`. See below for an example. 
 
 ```@julia
-julia> using Pkg #load julia package manager
+julia> using Pkg
 julia> Pkg.add("PhyNEST") #install PhyNEST. This can take a while.
 julia> using PhyNEST #load PhyNEST
 julia> Pkg.status("PhyNEST") #check the installed version of PhyNEST
@@ -29,5 +29,6 @@ julia> Pkg.status("PhyNEST") #check the installed version of PhyNEST
 julia> exit()
 ```
 
+    - a
 
 - Download and install [Dendroscope](https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/dendroscope/) to visualize the final network. (Alternatively, another [`julia`](https://julialang.org) package [`PhyloPlot`](https://github.com/cecileane/PhyloPlots.jl) that displays phylogenetic networks and trees can be used.)
