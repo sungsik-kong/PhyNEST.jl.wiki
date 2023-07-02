@@ -19,13 +19,13 @@ The workshop covers steps to go from parsing input sequence alignment to estimat
 - Install the [`julia`](https://julialang.org) package [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl). Using a [`julia`](https://julialang.org) package [`Pkg`](https://docs.julialang.org/en/v1/stdlib/Pkg/), you can check the version of the installed [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) by typing `Pkg.status("PhyNEST")` in [`julia`](https://julialang.org) prompt. [`julia`](https://julialang.org) can be closed by typing `exit()`. See below for an example. Note below includes comments that begin with the hashtag symbol (`#`).
 
 ```@julia
-julia> using Pkg #load Pkg
+julia> using Pkg #loads Pkg
 
-julia> Pkg.add("PhyNEST") #install PhyNEST. This can take a while.
+julia> Pkg.add("PhyNEST") #installs PhyNEST. This can take a while.
 
-julia> using PhyNEST #load PhyNEST
+julia> using PhyNEST #loads PhyNEST
 
-julia> Pkg.status("PhyNEST") #check the installed version of PhyNEST
+julia> Pkg.status("PhyNEST") #checks the installed version of PhyNEST
       Status `~/.julia/environments/v1.7/Project.toml`
   [115de871] PhyNEST v0.1.10
 
