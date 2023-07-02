@@ -10,11 +10,7 @@ Below, we present some suggestions for executing `phyne!(arg)`. In particular, w
 ## Starting topology
 ### Random topology
 
-
-
-
-
-A random topology can be selected to initiate the network search. See below for an example. Even a completely unresolved topology can be used as a starting topology, however, this is not recommended because it may increase chance of becoming stuck at the *local optimum* (when using hill-climbing searching strategy) and/or increased time to complete the analysis (using either strategy).
+Using a random topology as a starting point of the network search is not recommended because it is expected to result in increased time to the completion of the analysis and potentially increase the risk of becoming stuck at the local optimum (particularly when using the hill climbing strategy). Nevertheless, this is one way to quickly initiate the network analysis. Below we specified `random_starting_topology`, a completely unresolved topology as a starting topology.
 
 ```@julia
 random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
