@@ -1,3 +1,6 @@
+In this page, we are going to estimate a phylogenetic network using the data from [Vanderpool et al., 2020](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000954) that contains eight sequences from eight species (including an outgroup), with an alignment length of 1,761,114 bp.
+
+
 Describe empirical data
 
 Vanderpool et al. primates x species; x bp; gene flow found; no network analysis; show pseudonetwork
