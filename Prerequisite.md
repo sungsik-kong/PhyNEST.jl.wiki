@@ -13,7 +13,7 @@ Below, we present some suggestions for executing `phyne!(arg)`. In particular, w
 Using a random starting topology is not recommended because it is expected to take longer for finishing the analysis and potentially increase the risk of becoming stuck at the local optimum (particularly when using the hill climbing strategy). Nevertheless, this is one way to quickly initiate the network analysis. Below we specified `random_starting_topology`, a completely unresolved topology as a starting topology.
 
 ```@julia
-random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
+julia> random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
 ```
 
 ### Estimated topology
@@ -25,7 +25,7 @@ Alternatively, a user can estimate a tree using `phyne!(args)` by setting the op
 If the goal is to estimate a network, estimating the starting topology can be further facilitated by setting the optional argument `number_of_runs` to a small value. We set it as 1 in the example below. We name the estimated topology as `estimated_starting_topology`.
 
 ```@julia
-random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
+julia> random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
 julia> estimated_starting_topology=phyne!(random_starting_topology,phylipdata,"outgroup",hmax=0,number_of_runs=1)
 ```
 
