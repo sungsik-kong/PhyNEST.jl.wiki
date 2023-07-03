@@ -1,4 +1,6 @@
-`PhyNEST` can search the network space using one of two strategies: hill-climbing and simulated annealing. Hill climbing is a straight forward heuristic strategy that traverses the network space by strictly allowing upward movement. It is relatively efficient and reasonable well performing strategy, however, one should keep in mind that it has risk of becoming stuck at the local optimum.
+`PhyNEST` can search the network space using one of two strategies: hill climbing and simulated annealing. Briefly, hill climbing would complete the analysis quicker but has risk of becoming stuck at the local optimum whereas simulated annealing searches the network space more exhaustively but can take longer than hill climbing.
+
+
 
 Function `phyne!(args)` is the main function of the package `PhyNEST` that conducts the network analysis. As mentioned previously, the mandatory arguments are the starting topology, quartet site pattern frequencies stored in the `PHYLIP` object, and name of the outgroup.
 
