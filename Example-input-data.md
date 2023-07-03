@@ -10,12 +10,20 @@ Let's execute function `greet()` to make sure `PhyNEST` is loaded correctly. `gr
 
 ```@julia
 julia> greet()
+```
+
+<details>
+<summary> <b>Click here to see the output</b> </summary>
+
+```@julia
 Thank you for using PhyNEST: Phylogenetic Network Estimation using SiTe patterns (current time: 2023-06-18T14:59:14.416).
 Please report bugs or make suggestions to https://groups.google.com/g/phynest-users.
 If you conduct an analysis using PhyNEST, please cite:
 Sungsik Kong, David Swofford, and Laura Kubatko (2022) Inference of Phylogenetic Networks from Sequence Data using Composite Likelihood.
 Preprint available online on BioRxiv at https://doi.org/10.1101/2022.11.14.516468.
 ```
+
+</details>
 
 ## Parsing DNA alignment
 
