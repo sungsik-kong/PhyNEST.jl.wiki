@@ -94,14 +94,6 @@ A single outgroup needs to be specified. It must be present in both starting top
 
 By default, `phyne!(args)` assumes there is a single hybridization event in the final network. The number of hybridization events can be modified by altering the optional parameter `hmax`. While `hmax` must be specified in prior to the analysis, there is no good way to get this value in prior to the analysis. However, the upper bound of `hmax` in `PhyNEST` can be calculated using $\lfloor\frac{n-1}{2}\rfloor$, where $n$ is number of ingroup taxa.
 
-If possible, it is recommended to conduct multiple network analysis from `hmax=1` to `hmax=x` where `x` is the upper bound of `hmax`.
+If possible, it is recommended to conduct multiple network analysis from `hmax=1` to `hmax=x` where `x` is the upper bound of `hmax`. Then, one can observe the pattern of the composite likelihood improvement for the networks estimated for each `hmax`. See [here](https://github.com/crsl4/PhyloNetworks.jl/wiki/Choice-of-number-of-hybridizations) for an example.
 
-
-- (Expected) number of hybridization events
-The expected number of reticulations (`hmax`) must be specified to initiate network search. Unfortunately, there is no good way to get this value in prior to the analysis. One way to estimate `hmax` is via model selection procedure, the strategy used in `SNaQ` for example. 
-
-First, it is important to know that there is an upper limit of reticulations that a network can have. More specifically, the level-1 networks that are considered in `PhyNEST` can have maximum $\lfloor\frac{n-1}{2}\rfloor$ reticulations, where $n$ is number of ingroup taxa. 
-
-Then, one can conduct network estimation sequentially from $hmax=0$ to $hmax \ge \lfloor\frac{n-1}{2}\rfloor$ and observe the $\gamma$ values in each of the network. When $\gamma$ for one of the reticulations becomes highly skewed for $x$, we set $hmax=x-1$. When identifying $hmax$, observing the composite likelihood is not very helpful because it is expected to improve as the complexity of the model increases (i.e., increase in the number of reticulations).
-
-For example, 
+Alternatively, one can observe $\gamma$ values in the estimated network for each `hmax`. For example, if the true `hmax=z` and the network was estimated for `hmax=z+1`, it is expected that one of the of the two reticulations would have $\gamma$ value very close to 1. Then, the final network with `hmax=z` can be reported. Indeed, this is somewhat qualitative and involves a subjective decision. 
