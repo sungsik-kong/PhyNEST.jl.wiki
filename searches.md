@@ -36,13 +36,7 @@ Hill climbing can be selected by setting the optional argument `do_hill_climbing
 net1=phyne!(random_starting_topology,phylipdata,"outgroup")
 ```
 
-
-
-
-
-
-
-As the analysis starts, the following will print on screen
+As the analysis starts, the following will print on screen that includes useful information about the analysis including time of the analysis onset, dataset size, selected searching strategy, and so on.
 
 ```@julia
 julia> net1=phyne!(random_starting_topology,phylipdata,"outgroup")
