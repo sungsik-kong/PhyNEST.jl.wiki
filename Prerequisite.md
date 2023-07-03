@@ -78,7 +78,7 @@ tip labels: outgroup, species_2, species_3, species_1, ...
 
 </details>
 
-Now we can use `estimated_starting_topology` as the starting topology.We are going to discuss how to interpret the result of the independent run in the following section. 
+Now we can use `estimated_starting_topology` as the starting topology. We are going to discuss how to interpret the result of the independent run in the following section. 
 
 
 ## Outgroup
