@@ -30,11 +30,17 @@ phyne!(starting_topology::HybridNetwork,p::Phylip,outgroup::String;
 
 # Hill-climbing
 
-Network searching strategies can be selected using the boolean option `do_hill_climbing`. Obviously, when  `do_hill_climbing=true`, the network space is being searched using the hill-climbing and if `do_hill_climbing=false`, the network space is being searched using the simulated annealing strategy.
+Hill climbing can be selected by setting the optional argument `do_hill_climbing=true`. In `phyne!`, hill climbing is selected by default. Therefore, a network analysis using `phyne!` using the starting topology (we use a random starting topology in the example below), data, and the outgroup (that is named as "outgorup" in our data) as shown below. We decided to name our final network as `net1`.
 
 ```@julia
 net1=phyne!(random_starting_topology,phylipdata,"outgroup")
 ```
+
+
+
+
+
+
 
 As the analysis starts, the following will print on screen
 
