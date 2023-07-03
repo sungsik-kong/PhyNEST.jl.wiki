@@ -87,7 +87,7 @@ An input sequence alignment can be parsed and stored in the `PHYLIP` object as s
 
 ## Outgroup
 
-`PhyNEST` considers rooted topology. Currently, it requires an outgroup sequence to be specified that is included in the sequence alignment. 
+A single outgroup needs to be specified. It must be present in both starting topology and sequence alignment. 
 
 
 ## Number of hybridization
