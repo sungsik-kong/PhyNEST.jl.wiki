@@ -1,11 +1,8 @@
-In this page, we are going to estimate a phylogenetic network using the data from [Vanderpool et al., 2020](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000954) that contains eight sequences from eight species (including an outgroup), with an alignment length of 1,761,114 bp.
+The evidence of hybridization among primates has increased with growing fossil evidence and genomic dataset. [Vanderpool et al., 2020](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000954) aims to explore hybridization among primate deeper in evolutionary time. 
 
+![fishy](../figures/journal.pbio.3000954.g004.PNG)
 
-Describe empirical data
-
-Vanderpool et al. primates x species; x bp; gene flow found; no network analysis; show pseudonetwork
-
-
+In this page, we are going to estimate a phylogenetic network using the data from [Vanderpool et al., 2020](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000954) that contains eight sequences from eight species (including an outgroup), with an alignment length of 1,761,114 bp. 
 ## provide tasks
 - Read in datafile
   - store it as .ckp file
