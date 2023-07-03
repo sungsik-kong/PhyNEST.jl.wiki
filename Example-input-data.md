@@ -76,6 +76,12 @@ The observed quartet site pattern frequencies can be presented in a tabular form
 
 ```@julia
 julia> df=show_sp(phylipdata)
+```
+
+<details>
+<summary> <b>Click here to see the output</b> </summary>
+
+```@julia
 120×19 DataFrame
  Row │ i          j          k          l          AAAA    AAAB    AABA    AABB   AABC   ABAA    ABAB   ABAC   ABBA   BAAA    ABBC   CABC   BACA   BCAA   ABCD
      │ Any        Any        Any        Any        Int64   Int64   Int64   Int64  Int64  Int64   Int64  Int64  Int64  Int64   Int64  Int64  Int64  Int64  Int64
@@ -120,6 +126,8 @@ julia> df=show_sp(phylipdata)
  120 │ species_2  species_1  species_3  species_4  832577   67905   27149   7836   2109   27291   7852   2009   1427   20558   1165    640    716    706     60
                                                                                                                                                  83 rows omitted
 ```
+
+</details>
 
 Typically, *n* is large and `show_sp(arg)` will print the truncated table. For example, 83 rows are omitted in the above example. The truncated table is sufficient when quickly checking if `readPhylip(args)` has completed properly. However, the full table may be needed if a user plans to conduct other analysis using quartet site pattern frequencies like Patterson's *D*-statistic, for instance.
 
