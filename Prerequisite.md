@@ -80,6 +80,10 @@ tip labels: outgroup, species_2, species_3, species_1, ...
 
 Now we can use `estimated_starting_topology` as the starting topology. We are going to discuss how to interpret the result of the independent run in the following section. 
 
+## Sequence alignment
+
+An input sequence alignment can be parsed and stored in the `PHYLIP` object as shown [here](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example-input-data). 
+
 
 ## Outgroup
 
