@@ -46,6 +46,14 @@ There are a few optional arguments:
 
 Below we use the function `readPhylip(args)` to parse the input alignment `sample_n5h1.phy`. We will name the `Phylip` object as `phylipdata`. Using the optional arguments, we disallow visualizing the progress, and create `.ckp` and `.csv` file upon completion, where the `.csv` file will have the name `sample_n5h1.csv`. This should take less than a minute.
 
+
+```@julia
+julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, 
+```
+
+<details>
+<summary> <b>Click here to see the output</b> </summary>
+
 ```@julia
 julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, writecsv=true, csvname="sample_n5h1")
 A [.csv] file is saved as sample_n5h1.csv.csv in the current working directory.
@@ -57,6 +65,8 @@ Alignment length (b.p): 1000000
 Site patterns frequencies for 120 quartets computed and stored.
 Try `show_sp()` function to see all quartet site patterns.
 ```
+
+</details>
 
 Now, we have parsed the input sequence alignment and computed observed quartet site pattern frequencies. But what does this mean?
 
