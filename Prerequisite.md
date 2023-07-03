@@ -91,6 +91,12 @@ A single outgroup needs to be specified. It must be present in both starting top
 
 
 ## Number of hybridization
+
+By default, `phyne!(args)` assumes there is a single hybridization event in the final network. The number of hybridization events can be modified by altering the optional parameter `hmax`. While `hmax` must be specified in prior to the analysis, there is no good way to get this value in prior to the analysis. However, the upper limit of `hmax` in `PhyNEST` can be calculated using $\lfloor\frac{n-1}{2}\rfloor$, where $n$ is number of ingroup taxa.
+
+
+
+
 - (Expected) number of hybridization events
 The expected number of reticulations (`hmax`) must be specified to initiate network search. Unfortunately, there is no good way to get this value in prior to the analysis. One way to estimate `hmax` is via model selection procedure, the strategy used in `SNaQ` for example. 
 
