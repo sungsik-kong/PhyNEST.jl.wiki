@@ -101,6 +101,8 @@ tip labels: outgroup, species_4, species_1, species_2, ...
 
 # Simulated annealing
 
+
+
 Simulated annealing - explain 
 
 Simulated annealing can be done using phyne! just like hill climbing but with do_hill_climbing=false. 
@@ -137,7 +139,7 @@ Otherwise it will be same as hill climbing.
 
 ## Pararellization
 
-Simulated annealing traverses the network space much more exhaustively than hill climbing. Unfortunately, this means it is going to take more time complete the analysis. Consequently, it is recommended to paralelize each independent run when using the simulated anenaling strategy. This can be done using the julia package distributed. See below
+Simulated annealing traverses the network space much more exhaustively than hill climbing. Unfortunately, this means that it would require longer time to complete the analysis. We recommend, if possible, to parallelize each independent run when using the simulated annealing strategy (or hill climbing as well). This can be done very simply by using the `julia` package `Distributed`:
 
 ```@julia
 using Distributed
@@ -145,4 +147,4 @@ addprocs(10)
 net1=phyne!(random_starting_topology,phylipdata,"outgroup",do_hill_climbing=false)
 ```
 
-That's it. Very easy. However, parallelization makes it complicated to produce detailed log. You will see things that are printed on screen like when not using parallelziatn. But the log file will be different. See next.
+In the above example, we loaded the package `Distributed` (may need to install this package), launched 10 worker processes (this value would vary depending on machine), and conducted the network analysis. Note the `.log` file will be much simplified when using parallelization.
