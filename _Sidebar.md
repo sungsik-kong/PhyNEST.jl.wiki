@@ -1,6 +1,6 @@
 1. [Home](https://github.com/sungsik-kong/PhyNEST.jl/wiki/home)
 2. [Input](https://github.com/sungsik-kong/PhyNEST.jl/wiki/input)
-    * [Example input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example-input-data)
+    * [Example input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example-input)
 3. [Inference](https://github.com/sungsik-kong/PhyNEST.jl/wiki/inference)
     * [Pre-requisite](https://github.com/sungsik-kong/PhyNEST.jl/wiki/prerequisite)
     * [Network analysis using `phyne!`](https://github.com/sungsik-kong/PhyNEST.jl/wiki/searches)
