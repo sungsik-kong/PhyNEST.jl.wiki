@@ -36,7 +36,7 @@ Hill climbing can be selected by setting the optional argument `do_hill_climbing
 net1=phyne!(random_starting_topology,phylipdata,"outgroup")
 ```
 
-As the analysis starts, the following will print on screen that includes useful information about the analysis including time of the analysis onset, dataset size, selected searching strategy, and so on.
+As the analysis starts, something similar to the following is printed on screen that includes useful information about the analysis including time of the analysis onset, dataset size, selected searching strategy, and so on.
 
 ```@julia
 julia> net1=phyne!(random_starting_topology,phylipdata,"outgroup")
@@ -55,9 +55,7 @@ Output file store path: /Users/khaosan/Dropbox/PhyNEST.jl.wiki/example-data
 The number of processors for this analysis: 1
 ```
 
-explain
-
-Then, for each independent run, the following ...
+Then, for each independent run, something similar to the following is printed on screen. These tell us some specific of the network search at independent run. Roughly, it summarizes how many of each network 'moves' were made during the search, the reason for terminating the search (e.g., researched maximum number of steps, researched maximum number of consecutive failures, or others), and the final network estimated at each independent run.
 
 ```@julia
 (1/10) Searching for the best network using the hill climbing algorithm, 2023-07-01 16:49:1.496
@@ -75,6 +73,7 @@ possibly because there was no more move to make.
 (1/10) Estimated topology in this run: (outgroup:4.099307748692147,((((species_3:0.6316119541666688,species_2:0.6316119541666688):0.31638660078291214,(species_4:1.0000000000000006e-10)#H6:0.947998554849581::2.1857476158833815e-15):6.947399849510649e-5,species_1:0.9480680289480761):0.5673270933421422,#H6:1.5153951221902182::0.9999999999999978):2.5839126264019288);
 (1/10) Composite likelihood of the estimated topology in this run: 4.79908686476507e6
 ```
+
 explain
 
 At the end of the analysis the following... 
