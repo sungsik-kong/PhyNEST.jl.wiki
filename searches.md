@@ -103,39 +103,70 @@ tip labels: outgroup, species_4, species_1, species_2, ...
 
 Simulated annealing can be selected as a searching strategy by setting the optional argument `do_hill_climbing=false`. Just like in hill climbing, three mandatory arguments are required: the starting topology, data, and the outgroup. 
 
-While not necessary to modify, there are a number of parameters that can be controlled using optional arguments that may influence the results. For example, the optional argument `number_of_burn_in` and the values of `alph` and `cons`. Obviously, `number_of_burn_in` controls the number of steps that are taken during the burn in process and set as 25 by default, and `alph` and `cons` values represents $\alpha$ and $c$ values control the value of $\Beta$ in the cooling schedule. $\alpha$ and $c$ must be between 0 and 1 and roughly, smaller values would result in slower cooling, which is desirable in more difficult problems, and larger values would result in faster cooling, which would complete the search more quickly. 
-
-Simulated annealing - explain 
-
-Simulated annealing can be done using phyne! just like hill climbing but with do_hill_climbing=false. 
-
-There are a number of parameters that can be modified.
-
-- number_of_burn_in=25::Integer,
-- k=10::Integer,
-- cons=0.5::Float64,
-- alph=0.5::Float64,
-- burn-in
-
-explain.
-
 ```@julia
 net1=phyne!(random_starting_topology,phylipdata,"outgroup",do_hill_climbing=false)
 ```
 
-The contents that are printed on screen at the begininng of the search is similar. But conducts burn-in.
+While not necessary to modify, there are a number of parameters that can be controlled using optional arguments that may influence the results. For example, the optional argument `number_of_burn_in` and the values of `alph` and `cons`. Obviously, `number_of_burn_in` controls the number of steps that are taken during the burn in process and set as 25 by default, and `alph` and `cons` values represents $\alpha$ and $c$ values control the value of $\Beta$ in the cooling schedule. $\alpha$ and $c$ must be between 0 and 1 and roughly, smaller values would result in slower cooling, which is desirable in more difficult problems, and larger values would result in faster cooling, which would complete the search more quickly. At the end of each independent run, $k$ best topologies that has been visited during the would be printed. This $k$ value can be controlled by a user. By default $k=10$.
 
+<details>
+<summary> <b>Example output</b> </summary>
+  
 ```@julia
+PhyNEST: Phylogenetic Network Estimation using SiTe patterns
+Analysis start: 2023-07-01 at 16:56:26
+Input sequence file: sample_n5h1.phy
+Number of sequences: 5 
+Sequence length: 1000000
+Starting Topology: (outgroup,species_1,species_2,species_3,species_4);
+Outgroup specified for rooting: outgroup
+Number of maximum reticulation(s): 1
+The maximum number of iterations for each optimization: 1000
+Search algorithm selected: Simulated annealing
+The maximum number of steps during search: 250000
+Output file store path: /Users/khaosan/Dropbox/PhyNEST.jl.wiki/example-data
+The number of processors for this analysis: 1
+
 (1/10) Searching for the best network using the simulated annealing algorithm, 2023-07-01 16:56:26.756
 Running 25 burn ins...
 Burn in complete. At most -log likelihood value can change 334460.5637747077 at a single step.
 ```
 
+</details>
+
 At each independent run, a list of $k$ best networks will be printed.
 
+<details>
+<summary> <b>Example output</b> </summary>
+  
 ```@julia
-
+Showing 10 best topologies found in this run:
+Rank   Composite Likelihood    Network
+1	1.41045407074e6         (1:6.195575145970819,(#H6:1.2881002563610928::1.4926100354274023e-15,(5:1.3481949252801053,((3:1.0918264248336704,4:1.0918264248336704):0.24503103729578535,(2:1.3368574621294558)#H6:0.0::0.9999999999999986):0.01133746315064954):1.2767627932104433):3.5706174274802707);
+2	1.41045407074e6         (1:6.195575021870366,((2:2.624957665887544,(5:1.3481948973358706,(3:1.0918264171751508,(4:1.0e-10)#H6:1.0918264170751508::1.0):0.2563684801607198):1.2767627685516734):0.0020052427574452913,#H6:2.6269629085449893::0.0):3.5686121132253765);
+3	1.41045407074e6         (1:6.195575162656915,((2:2.6249577346405264,(5:1.3481949367282322,(3:1.0918264348070574,(4:1.0e-10)#H6:1.0918264347070574::1.0):0.2563685019211748):1.2767627979122942):0.05133036023135018,#H6:2.6762880947718766::0.0):3.5192870677850387);
+4	1.41045407074e6         (1:6.1955751046203416,(2:2.6249577019000703,(5:1.3481949162083158,(3:1.0918264144562486,4:1.0918264144562486):0.25636850175206716):1.2767627856917545):3.5706174027202713);
+5	1.42089231005e6         (1:4.6604430075836705,(#H6:1.2540250029650095::0.9007323179970405,((2:1.4126539020195648,(3:0.6437696847893324,(4:0.6437696847893324)#H6:0.0::0.09926768200295955):0.7688842172302324):0.0,5:1.4126539020195648):0.48514078573477715):2.762648319829329);
+6	1.4209277277e6         (1:4.502798942260914,((3:0.7190732988974696,(4:0.7190732988974696)#H6:0.0::0.9999999999999907):0.6501746196368557,(#H6:0.6501746196368557::9.325873406851315e-15,(5:1.3692479185343254,2:1.3692479185343254):0.0):0.0):3.1335510237265884);
+7	1.4209277277e6         (1:4.502799259563019,((3:0.7190733462600911,(4:0.7190733462600911)#H6:0.0::0.9999999999994471):0.650174660042353,(#H6:0.6501746600423504::5.52891066263328e-13,(5:1.3692480063024348,2:1.3692480063024348):6.661338147750939e-15):2.6645352591003757e-15):3.1335512532605745);
+8	1.4209277277e6         (1:4.502799106116794,(((5:1.3692479824278694,2:1.3692479824278694):0.0,(3:0.7190733365272576,(4:1.0e-10)#H6:0.7190733364272576::0.9999999999997198):0.6501746459006118):1.370805703659883e-5,#H6:1.369261690384906::2.802202914153895e-13):3.133537415631888);
+9	1.4209277277e6         (1:4.502799151147617,(#H6:0.6796474811952736::0.9999999999999993,((3:0.7190733619644721,(4:0.7190733619644721)#H6:0.0::6.661338147750939e-16):0.6501746395298197,(5:1.3692480014942918,2:1.3692480014942918):0.0):0.02947284166545394):3.104078307987871);
+10	1.42291984999e6         (1:2.86047844773003,(#H6:0.2454165679195::6.582024037805734e-15,((2:0.46993873394143965,((3:0.0,4:0.0):0.46993873394143965)#H6:0.0::0.9999999999999934):0.004398154656165942,5:0.4743368885976056):0.24101841326333406):2.1451231458690905);
+Speciation times for some newicks may not have updated if estimates are weird (e.g., NaN).
+The search terminated at step 96 and at 75th consecutive failures and (Cooling schedule)ci=1102.2536556919686.
+Summary of each move:
+Insertion of reticulation edge: 1 proposed, 1 accepted.
+Tail move of reticulation edge: 28 proposed, 2 accepted.
+Head move of reticulation edge: 27 proposed, 2 accepted.
+Change the direction of reticulation edge: 7 proposed, 0 accepted.
+Deletion of reticulation edge: 0 proposed, 0 accepted.
+Nearest-neighbor interchange (NNI): 32 proposed, 5 accepted.
+On the current topology, 96 moves were made, including 21 unsuccessful moves.
+Terminated although it neither reached the maximum number of steps or failures,
+possibly because there was no more move to make.
 ```
+
+</details>
 
 Otherwise it will be same as hill climbing.
 
