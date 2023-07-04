@@ -46,5 +46,3 @@ Please do the following tasks:
     </details>
 
 - Visualize the output file using DendroScope
-
-## Discuss
