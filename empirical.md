@@ -9,7 +9,7 @@ In this page, we are going to estimate a phylogenetic network using the data fro
 Please do the following tasks:
 
 - Read in the alignment `Vanderpool2020.phy` and save `.ckp` file
-  *<details>
+  * <details>
     <summary> <b>hide and show code upon click</b> </summary>
       
       hide and show code upon click
