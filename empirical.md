@@ -8,28 +8,44 @@ In this page, we are going to estimate a phylogenetic network using the data fro
 ## Tasks
 Please do the following tasks:
 
+- Move to the working directory that contains the sequence alignment
 - Read in the alignment `Vanderpool2020.phy` and save `.ckp` file
   * <details>
-    <summary> <b>hide and show code upon click</b> </summary>
-      
-      hide and show code upon click
-      
+    <summary> <b>See example code click</b> </summary>
+            
       ```@julia
-        hello
+        data=readPhylip("Vanderpool2020.phy",checkpoint=true)
       ```
     </details>
 
 - Set the starting topology using the Newick provided above.
+  * <details>
+    <summary> <b>See example code click</b> </summary>
+      
+      ```@julia
+        topology0=readTopology("
+(Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));")
+      ```
+    </details>
+
+- Compute the composite likelihood of the starting topology given the data
+  * <details>
+    <summary> <b>See example code click</b> </summary>
+      
+      ```@julia
+        stat,topology_01=do_optimization(topology0,data))
+      ```
+    </details>
+
 - Run 1 independent runs using hill climbing assuming `hmax=1`.
+  * <details>
+    <summary> <b>See example code</b> </summary>
+            
+      ```@julia
+        net0=phyne!(topology0,data,"Callithrix_jacchus",do_hill_climbing=true,hmax=1)
+      ```
+    </details>
+
 - Visualize the output file using DendroScope
 
-## Run 
-<details>
-<summary> <b>hide and show code upon click</b> </summary>
-  
-  hide and show code upon click
-  
-  ```@julia
-    hello
-  ```
-</details>
+## Discuss
