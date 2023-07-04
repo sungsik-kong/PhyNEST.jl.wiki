@@ -103,7 +103,7 @@ tip labels: outgroup, species_4, species_1, species_2, ...
 
 Simulated annealing can be selected as a searching strategy by setting the optional argument `do_hill_climbing=false`. Just like in hill climbing, three mandatory arguments are required: the starting topology, data, and the outgroup. 
 
-While not necessary to modify, there are a number of parameters that can be controlled using optional arguments that may influence the results. For example, the optional argument `number_of_burn_in` and the values of `alph` and `cons`. Obviously, `number_of_burn_in` controls the number of steps that are taken during the burn in process and set as 25 by default, and `alph` and `cons` values represents $\alpha$ and $c$
+While not necessary to modify, there are a number of parameters that can be controlled using optional arguments that may influence the results. For example, the optional argument `number_of_burn_in` and the values of `alph` and `cons`. Obviously, `number_of_burn_in` controls the number of steps that are taken during the burn in process and set as 25 by default, and `alph` and `cons` values represents $\alpha$ and $c$ values control the value of $\Beta$ in the cooling schedule. $\alpha$ and $c$ must be between 0 and 1 and roughly, smaller values would result in slower cooling, which is desirable in more difficult problems, and larger values would result in faster cooling, which would complete the search more quickly. 
 
 Simulated annealing - explain 
 
