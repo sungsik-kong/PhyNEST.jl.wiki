@@ -12,6 +12,6 @@ In DendroScope, browse to `File>Enter Trees or Networks`. Copy and paste the bot
 
 ![dendroscope1](figures/dendroscope1.png)
 
-![[dendroscope2](figures/dendroscope2.png)
+![dendroscope2](figures/dendroscope2.png)
 
-![[dendroscope3](figures/dendroscope3.png)
+![dendroscope3](figures/dendroscope3.png)
