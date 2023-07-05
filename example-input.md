@@ -48,7 +48,7 @@ Below we use the function `readPhylip(args)` to parse the input alignment `sampl
 
 
 ```@julia
-julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, 
+julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, writecsv=true, csvname="sample_n5h1")
 ```
 
 <details>
