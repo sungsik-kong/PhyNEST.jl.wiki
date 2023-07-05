@@ -6,3 +6,12 @@ The `.out` file contains two strings of the extended Newick on line 1 and 3 (see
 
 ![outfile](figures/outfile.png)
 
+The top extended Newick string can be visualized using `PhyloPlots`. See [here](https://github.com/crsl4/PhyloNetworks.jl/wiki/SNaQ) for detailed explanation on how to do this. The bottom network can be visualized using `DendroScope`. 
+
+In DendroScope, browse to `File>Enter Trees or Networks`. Copy and paste the bottom Newick the to prompt, and click `OK`.
+
+![dendroscope1](figures/dendroscope1.png)
+
+![[dendroscope2](figures/dendroscope2.png)
+
+![[dendroscope3](figures/dendroscope3.png)
