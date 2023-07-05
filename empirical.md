@@ -1,6 +1,6 @@
 The evidence of hybridization among primates has increased with growing fossil evidence and genomic dataset. [Vanderpool et al., 2020](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000954) aims to explore hybridization among primate deeper in evolutionary time. Using $\Delta$-test (similar to the *D*-statistics, but using gene trees), the authors ietected six introgression events, all of which occurred among th Papionini (see the figure below (Figure 4 of the original study)). The authors reported that estimating phylogenetic networks using PhyloNet failed and SNaQ gave ambiguous results.
 
-![fishy](figures/journal.pbio.3000954.g004.PNG)
+![monkey](figures/journal.pbio.3000954.g004.PNG)
 
 (Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));
 
