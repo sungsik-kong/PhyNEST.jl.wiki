@@ -1,6 +1,6 @@
-The evidence of hybridization among primates has increased with growing fossil evidence and genomic dataset. [Vanderpool et al., 2020](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000954) aims to explore hybridization among primate deeper in evolutionary time. Using $\Delta$-test (similar to the *D*-statistics, but using gene trees), the authors ietected six introgression events, all of which occurred among th Papionini (see the figure below (Figure 4 of the original study)). The authors reported that estimating phylogenetic networks using PhyloNet failed and SNaQ gave ambiguous results.
+The evidence of hybridization among primates has increased with growing fossil evidence and genomic dataset. [Vanderpool et al., 2020](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000954) explore hybridization among primate deeper in evolutionary time. Using $\Delta$-test (similar to the *D*-statistic, but using gene trees), the authors detected six introgression events, all of which occurred among the species that belong to Papionini. The putative introgression events are shown below (Figure 4 in the original study). The authors mention that the phylogenetic networks analyses using `PhyloNet` and `SNaQ` failed and gave ambiguous results, respectively.
 
-![monkey](figures/journal.pbio.3000954.g004.PNG)
+<img src="figures/journal.pbio.3000954.g004.PNG" width=300px>"
 
 (Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));
 
@@ -36,7 +36,7 @@ Please do the following tasks:
       ```
     </details>
 
-- Run 1 independent runs using hill climbing assuming `hmax=1`.
+- Run 1 independent run using hill climbing assuming `hmax=1`.
   * <details>
     <summary> <b>See example code</b> </summary>
             
