@@ -17,7 +17,7 @@ Please do the following tasks:
             
       ```@julia
         $ julia
-        >julia using PhyNEST
+        julia> using PhyNEST
       ```
   </details>
 
