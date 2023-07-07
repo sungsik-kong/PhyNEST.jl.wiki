@@ -29,6 +29,15 @@ Please do the following tasks:
       ```@julia
         data=readPhylip("Vanderpool2020.phy",checkpoint=true)
       ```
+
+      Here, you should be able to see the progress bar like below as we did not set the optional argument `showProgress=false`.
+
+      ```@julia
+      julia> data=readPhylip("Vanderpool2020.phy",checkpoint=true)
+      Progress:  21%[==========>                                       ]  ETA: 0:04:06
+      ```
+
+      It took <5 minutes to complete parsing the alignment for me. 
   </details>
 
 - Set the starting topology using the Newick provided above.
