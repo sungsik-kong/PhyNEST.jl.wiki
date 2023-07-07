@@ -15,8 +15,8 @@ Please do the following tasks:
     <summary> <b>See a suggestion</b> </summary>
             
       ```@julia
-        $ julia
-        julia> using PhyNEST
+      $ julia
+      julia> using PhyNEST
       ```
   </details>
 
@@ -26,7 +26,7 @@ Please do the following tasks:
     <summary> <b>See a suggestion</b> </summary>
             
       ```@julia
-        data=readPhylip("Vanderpool2020.phy",checkpoint=true)
+      julia> data=readPhylip("Vanderpool2020.phy",checkpoint=true)
       ```
 
       Here, you should be able to see the progress bar like below as we did not set the optional argument `showProgress=false`.
