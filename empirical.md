@@ -44,7 +44,7 @@ Please do the following tasks:
     <summary> <b>See a suggestion</b> </summary>
       
       ```@julia
-      >julia start_topology=readTopology("(Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));")
+     julia> start_topology=readTopology("(Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));")
       ```
 
       You should be able to see something like:
