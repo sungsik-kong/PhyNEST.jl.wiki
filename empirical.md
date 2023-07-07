@@ -60,7 +60,7 @@ Please do the following tasks:
 
 - Compute the composite likelihood of the starting tree given the data.
   * <details>
-    <summary> <b>See example code click</b> </summary>
+    <summary> <b>See a suggestion</b> </summary>
       
       ```@julia
       julia> stat,start_topology_upd=do_optimization(start_topology,data)
@@ -76,23 +76,15 @@ Please do the following tasks:
   - Set outgroup as "Callithrix_jacchus"
   - Hill climbing searching strategy
   - Number of hybridization is assumed to be 1
+  - Name the output file as `monkey_tree`
+  - Conduct a single independent search by setting the optional argument `number_of_runs=1`
   - <details>
-    <summary> <b>See example code</b> </summary>
+    <summary> <b>See a suggestion</b> </summary>
             
       ```@julia
-      network=phyne!(start_topology,data,"Callithrix_jacchus",do_hill_climbing=true,hmax=1)
+      network=phyne!(start_topology,data,"Callithrix_jacchus",do_hill_climbing=true,hmax=1,outfile="monkey_tree",number_of_runs=1)
       ```
     </details>
+    This took about 30 minutes to complete.
 
-- To end the anaysis 
-
-  - run 1 independent run using hill climbing assuming `hmax=1`. And to force the analysis to end fast, we will also reduce the number of steps to 100. This almost guarantees that the final network is unlikely to be the 
-  * <details>
-    <summary> <b>See example code</b> </summary>
-            
-      ```@julia
-        net0=phyne!(topology0,data,"Callithrix_jacchus",do_hill_climbing=true,hmax=1)
-      ```
-    </details>
-
-- Visualize the output file using DendroScope
+- Once complete, visualize the output file using DendroScope
