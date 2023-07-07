@@ -14,6 +14,6 @@ Running on Mac, open DendroScope, browse to `File>Enter Trees or Networks`.
 
 Copy and paste the bottom Newick in the `.out` file into the to prompt, then click `OK`.
 
-<img src="figures/dendroscope2.png width="500">
+<img src="figures/dendroscope2.png" width="500">
 
 ![dendroscope3](figures/dendroscope3.png)
