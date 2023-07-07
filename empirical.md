@@ -13,8 +13,8 @@ Please do the following tasks:
 
 
 - Read in the alignment `Vanderpool2020.phy` and save `.ckp` file as well.
-  * <details>
-    <summary> <b>!CLICK! to see suggested answers</b> </summary>
+  <details>
+    <summary> <b>See suggested answers</b> </summary>
             
       ```@julia
         data=readPhylip("Vanderpool2020.phy",checkpoint=true)
