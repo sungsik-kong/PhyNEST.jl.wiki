@@ -8,7 +8,10 @@ In this last part of the tutorial, we are going use `PhyNEST` to estimate a phyl
 ## Tasks
 Please do the following tasks:
 
-- Move to the working directory that contains the sequence alignment
+- Move to the directory that contains the sequence alignment. 
+  * The `/example` folder should be inside where you cloned `PhyNEST` github wiki locally (see [Input](https://github.com/sungsik-kong/PhyNEST.jl/wiki/input) if you don't remember this step.)
+
+
 - Read in the alignment `Vanderpool2020.phy` and save `.ckp` file
   * <details>
     <summary> <b>See example code click</b> </summary>
