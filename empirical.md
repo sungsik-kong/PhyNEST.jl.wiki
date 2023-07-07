@@ -58,15 +58,18 @@ Please do the following tasks:
       ```
     </details>
 
-- Compute the composite likelihood of the starting topology given the data
+- Compute the composite likelihood of the starting tree given the data.
   * <details>
     <summary> <b>See example code click</b> </summary>
       
       ```@julia
-        stat,topology_01=do_optimization(topology0,data))
+      julia> stat,start_topology_upd=do_optimization(start_topology,data)
       ```
-
-      
+      It took about 3 seconds to finish and I got `1.2042195993374506e8` for the composite likelihood of the starting tree. 
+      ```@julia
+      julia> stat.minimum
+      1.2042195993374506e8
+      ```
     </details>
 
 - Run 1 independent run using hill climbing assuming `hmax=1`.
