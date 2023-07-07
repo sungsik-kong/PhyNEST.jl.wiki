@@ -76,7 +76,7 @@ Please do the following tasks:
   - Set outgroup as "Callithrix_jacchus"
   - Hill climbing searching strategy
   - Number of hybridization is assumed to be 1
-  * <details>
+  - <details>
   <summary> <b>See example code</b> </summary>
           
     ```@julia
