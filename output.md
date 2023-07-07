@@ -10,7 +10,7 @@ The two strings represent identical topology, but the one on top is formatted fo
 
 In DendroScope, browse to `File>Enter Trees or Networks`. Copy and paste the bottom Newick the to prompt, and click `OK`.
 
-![dendroscope1](figures/dendroscope1.png =100x20)
+![dendroscope1](figures/dendroscope1.png){ width=50% }
 
 ![dendroscope2](figures/dendroscope2.png)
 
