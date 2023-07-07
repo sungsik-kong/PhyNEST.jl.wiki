@@ -22,8 +22,8 @@ Please do the following tasks:
   </details>
 
 
-- Read in the alignment `Vanderpool2020.phy` and save `.ckp` file as well.
-  <details>
+- Parse the alignment file `Vanderpool2020.phy` and save `.ckp` file as well.
+  * <details>
     <summary> <b>See a suggestion</b> </summary>
             
       ```@julia
