@@ -77,7 +77,7 @@ Please do the following tasks:
   - Hill climbing searching strategy
   - Number of hybridization is assumed to be 1
   - Name the output file as `monkey_tree`
-  - Conduct a single independent search by setting the optional argument `number_of_runs=1`
+  - Conduct a single independent search by setting the optional argument `number_of_runs=1`. This is not recommended and `PhyNEST` set `number_of_runs=10` by default. We set it to 1 here only to complete the analysis fast for tutorial purpose.
   - <details>
     <summary> <b>See a suggestion</b> </summary>
             
@@ -85,6 +85,7 @@ Please do the following tasks:
       network=phyne!(start_topology,data,"Callithrix_jacchus",do_hill_climbing=true,hmax=1,outfile="monkey_tree",number_of_runs=1)
       ```
     </details>
-    This took about <10 minutes to complete. File `monkey_tree_full.out` contains the final output file for this analysis conducted previously. If you don't want to wait, use this file to move on to the next task.
+   
+- Above step can take about <10 minutes to complete. File `monkey_tree_full.out` contains the final output file for this analysis conducted previously. If you don't want to wait, use this file to move on to the next task.
 
 - Visualize the best network estimated with `DendroScope`.
