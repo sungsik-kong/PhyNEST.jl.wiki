@@ -85,6 +85,6 @@ Please do the following tasks:
       network=phyne!(start_topology,data,"Callithrix_jacchus",do_hill_climbing=true,hmax=1,outfile="monkey_tree",number_of_runs=1)
       ```
     </details>
-    This took about 30 minutes to complete.
+    This took about <10 minutes to complete. File `monkey_tree_full.out` contains the final output file for this analysis conducted previously. If you don't want to wait, use this file to move on to the next task.
 
-- Once complete, visualize the output file using DendroScope
+- Visualize the best network estimated with `DendroScope`.

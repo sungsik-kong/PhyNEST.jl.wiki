@@ -13,3 +13,23 @@ Output file store path: /Users/khaosan/Dropbox/PhyNEST.jl.wiki/example-data
 The number of processors for this analysis: 1
 
 (1/1) Searching for the best network using the hill climbing algorithm, 2023-07-07 16:36:36.64
+The search terminated at step 100 and at 85th consecutive failures.
+Summary of each move:
+Insertion of reticulation edge: 1 proposed, 1 accepted.
+Tail move of reticulation edge: 23 proposed, 0 accepted. 
+Head move of reticulation edge: 26 proposed, 0 accepted.
+Change the direction of reticulation edge: 7 proposed, 1 accepted.
+Deletion of reticulation edge: 0 proposed, 0 accepted.
+Nearest-neighbor interchange (NNI): 43 proposed, 4 accepted.
+On the current topology, 86 moves were made, including 1 unsuccessful moves.
+Terminated because it reached the maximum number of steps (current maximum_number_of_steps=100). 
+It is recommended to increase the number of maximum_number_of_steps and rerun the analysis.
+(1/1) Estimated topology in this run: (Callithrix_jacchus:1.492466034076613,((Papio_anubis:0.3369594199287073,((((Macaca_fascicularis:7.980998915588023e-18,Macaca_mulatta:7.980998915588023e-18):0.059085431792603074,Macaca_nemestrina:0.05908543179260308):0.25155040212921403,(Cercocebus_atys:0.3106358339218171,(Mandrillus_leucophaeus:1.0000000000000006e-10)#H9:0.3106358338218171::0.4490074165557838):0.0):0.02632358600689022,Theropithecus_gelada:0.3369594199287073):0.0):1.1555066141479056,#H9:1.492466033976613::0.5509925834442162):0.0);
+(1/1) Composite likelihood of the estimated topology in this run: 1.1931296302486442e8
+
+-----Summary of the networks found
+Run   Composite Likelihood    Network
+1	1.1931296302486e8         (Callithrix_jacchus:1.492466034076613,((Papio_anubis:0.3369594199287073,((((Macaca_fascicularis:7.980998915588023e-18,Macaca_mulatta:7.980998915588023e-18):0.059085431792603074,Macaca_nemestrina:0.05908543179260308):0.25155040212921403,(Cercocebus_atys:0.3106358339218171,(Mandrillus_leucophaeus:1.0000000000000006e-10)#H9:0.3106358338218171::0.4490074165557838):0.0):0.02632358600689022,Theropithecus_gelada:0.3369594199287073):0.0):1.1555066141479056,#H9:1.492466033976613::0.5509925834442162):0.0);
+
+-----end of analysis
+Best topology: (Callithrix_jacchus:1.492466034076613,((Papio_anubis:0.3369594199287073,((((Macaca_fascicularis:7.980998915588023e-18,Macaca_mulatta:7.980998915588023e-18):0.059085431792603074,Macaca_nemestrina:0.05908543179260308):0.25155040212921403,(Cercocebus_atys:0.3106358339218171,(Mandrillus_leucophaeus:1.0000000000000006e-10)#H9:0.3106358338218171::0.4490074165557838):0.0):0.02632358600689022,Theropithecus_gelada:0.3369594199287073):0.0):1.1555066141479056,#H9:1.492466033976613::0.5509925834442162):0.0);)
