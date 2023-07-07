@@ -44,7 +44,17 @@ Please do the following tasks:
     <summary> <b>See a suggestion</b> </summary>
       
       ```@julia
-        start_topology=readTopology("(Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));")
+        >julia start_topology=readTopology("(Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));")
+      ```
+
+      You should be able to see something like:
+      ```@julia
+      julia> start_topology=readTopology("(Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));")
+      PhyloNetworks.HybridNetwork, Rooted Network
+      14 edges
+      15 nodes: 8 tips, 0 hybrid nodes, 7 internal tree nodes.
+      tip labels: Callithrix_jacchus, Cercocebus_atys, Mandrillus_leucophaeus, Papio_anubis, ...
+      (Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));
       ```
     </details>
 
@@ -55,6 +65,8 @@ Please do the following tasks:
       ```@julia
         stat,topology_01=do_optimization(topology0,data))
       ```
+
+      
     </details>
 
 - Run 1 independent run using hill climbing assuming `hmax=1`.
