@@ -72,7 +72,9 @@ Please do the following tasks:
       ```
     </details>
 
-- Using the starting topology, run 1 independent run using hill climbing assuming `hmax=1`. And to force the analysis to end fast, we will also reduce the number of steps to 100. This almost guarantees that the final network is unlikely to be the 
+- Run a network analysis using the following conditions:
+  - Using the starting topology, 
+  - run 1 independent run using hill climbing assuming `hmax=1`. And to force the analysis to end fast, we will also reduce the number of steps to 100. This almost guarantees that the final network is unlikely to be the 
   * <details>
     <summary> <b>See example code</b> </summary>
             
