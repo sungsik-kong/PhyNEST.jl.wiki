@@ -39,9 +39,7 @@ Please do the following tasks:
       It took <5 minutes to complete on my machine. 
   </details>
 
-- Set the starting topology using the Newick: ````
-(Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));
-`
+- Set the starting topology using the Newick: `(Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));`
   * <details>
     <summary> <b>See example code click</b> </summary>
       
