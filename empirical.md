@@ -39,12 +39,12 @@ Please do the following tasks:
       It took <5 minutes to complete on my machine. 
   </details>
 
-- Set the starting topology using the Newick: `(Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));`
+- Set the starting topology using the Newick `(Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));` that represents species topology shown above plus an outgroup. 
   * <details>
-    <summary> <b>See example code click</b> </summary>
+    <summary> <b>See a suggestion</b> </summary>
       
       ```@julia
-        topology0=readTopology("(Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));")
+        start_topology=readTopology("(Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));")
       ```
     </details>
 
