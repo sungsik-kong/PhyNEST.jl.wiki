@@ -12,9 +12,9 @@ Please do the following tasks:
   * The `/example` folder should be inside where you cloned `PhyNEST` github wiki locally (see [Input](https://github.com/sungsik-kong/PhyNEST.jl/wiki/input) if you don't remember this step).
 
 
-- Read in the alignment `Vanderpool2020.phy` and save `.ckp` file
+- Read in the alignment `Vanderpool2020.phy` and save `.ckp` file as well.
   * <details>
-    <summary> <b>See example code click</b> </summary>
+    <summary> <b>!CLICK! to see suggested answers</b> </summary>
             
       ```@julia
         data=readPhylip("Vanderpool2020.phy",checkpoint=true)
