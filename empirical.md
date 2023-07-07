@@ -9,17 +9,27 @@ In this last part of the tutorial, we are going use `PhyNEST` to estimate a phyl
 Please do the following tasks:
 
 - Move to the directory that contains the sequence alignment. 
-  * The `/example` folder should be inside where you cloned `PhyNEST` github wiki locally (see [Input](https://github.com/sungsik-kong/PhyNEST.jl/wiki/input) if you don't remember this step).
+  * The `/example-data` folder should be inside where you cloned `PhyNEST` github wiki locally (see [Input](https://github.com/sungsik-kong/PhyNEST.jl/wiki/input) if you don't remember this step).
+
+- Open `julia` and execute `PhyNEST`.
+  <details>
+    <summary> <b>See a suggestion</b> </summary>
+            
+      ```@julia
+        julia
+        using PhyNEST
+      ```
+  </details>
 
 
 - Read in the alignment `Vanderpool2020.phy` and save `.ckp` file as well.
   <details>
-    <summary> <b>See suggested answers</b> </summary>
+    <summary> <b>See a suggestion</b> </summary>
             
       ```@julia
         data=readPhylip("Vanderpool2020.phy",checkpoint=true)
       ```
-    </details>
+  </details>
 
 - Set the starting topology using the Newick provided above.
 
