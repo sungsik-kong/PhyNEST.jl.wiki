@@ -4,8 +4,7 @@ Once the analysis is complete, `PhyNEST` creates two output files with extension
 
 The `.out` file contains two extended Newick strings on line 1 and 3. 
 
-![outfile](figures/outfile.png)
-*image_caption*
+![outfile](figures/outfile.png)*image_caption*
 
 The two strings represent identical topology, but the one on top is formatted for `PhyloNetworks` and `PhyloPlot` and the bottom is formatted for `DendroScope`. Simply, the `DendroScope` cannot recognize inheritance probabilities assigned to the hybrid node. We provide both version to maximize interoperability.
 
