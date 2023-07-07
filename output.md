@@ -6,9 +6,7 @@ The `.out` file contains two extended Newick strings on line 1 and 3 (see below)
 
 ![outfile](figures/outfile.png)
 
-The two strings represent identical topology, but the one on top is formatted for `PhyloNetworks` and `PhyloPlot` and the bottom is formatted for `DendroScope`. Simply, the `DendroScope` cannot recognize inheritance probabilities assigned to the hybrid node. We provide both version to maximize interoperability.
-
-The top extended Newick string can be visualized using `PhyloPlots`. See [here](https://github.com/crsl4/PhyloNetworks.jl/wiki/SNaQ) for detailed explanation on how to do this.
+The two strings represent identical topology, but the one on top is formatted for `PhyloNetworks` and `PhyloPlot` and the bottom is formatted for `DendroScope`. Simply, the `DendroScope` cannot recognize inheritance probabilities assigned to the hybrid node. We provide both version to maximize interoperability. See [here](https://github.com/crsl4/PhyloNetworks.jl/wiki/SNaQ) for detailed explanation on how to do visualize a network using `PhyloPlots`.
 
 In DendroScope, browse to `File>Enter Trees or Networks`. Copy and paste the bottom Newick the to prompt, and click `OK`.
 
