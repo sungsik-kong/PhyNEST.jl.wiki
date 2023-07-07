@@ -16,4 +16,5 @@ Copy and paste the bottom Newick in the `.out` file into the to prompt, then cli
 
 <img src="figures/dendroscope2.png" width="500">
 
-![dendroscope3](figures/dendroscope3.png)
+
+<img src="figures/dendroscope3.png" width="500">
