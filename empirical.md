@@ -73,10 +73,18 @@ Please do the following tasks:
     </details>
 
 - Run a network analysis using the starting topology with the following conditions:
+  - Set outgroup as "Callithrix_jacchus"
   - Hill climbing searching strategy
   - Number of hybridization is assumed to be 1
+    * <details>
+    <summary> <b>See example code</b> </summary>
+            
+      ```@julia
+      network=phyne!(start_topology,data,"Callithrix_jacchus",do_hill_climbing=true,hmax=1)
+      ```
+    </details>
 
-  - Single independent run
+- To end the anaysis 
 
   - run 1 independent run using hill climbing assuming `hmax=1`. And to force the analysis to end fast, we will also reduce the number of steps to 100. This almost guarantees that the final network is unlikely to be the 
   * <details>
