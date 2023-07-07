@@ -1,10 +1,9 @@
-The evidence of hybridization among primates has increased with growing fossil evidence and genomic dataset. [Vanderpool et al., 2020](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000954) explore hybridization among primate deeper in evolutionary time. Using $\Delta$-test (similar to the *D*-statistic, but using gene trees), the authors detected six introgression events, all of which occurred among the species that belong to Papionini. The putative introgression events are shown below (Figure 4 in the original study). The authors mention that the phylogenetic networks analyses using `PhyloNet` and `SNaQ` failed and gave ambiguous results, respectively.
+The evidence of hybridization among primates has increased with growing fossil evidence and genomic dataset. [Vanderpool et al., 2020](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000954) explore hybridization among primate deeper in evolutionary time. Using $\Delta$-test (similar to the *D*-statistic, but using gene trees), the authors detected six introgression events, all of which occurred among the species that belong to Papionini. The putative introgression events are shown below (Fig. 4 in the original study). The authors mention that the phylogenetic networks analyses using `PhyloNet` and `SNaQ` failed and gave ambiguous results, respectively.
 
 <img src="figures/papionini1.png" width=800px class="center">
 
-(Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));
+In this part of the tutorial, we are going use `PhyNEST` to estimate a phylogenetic network using the data from [Vanderpool et al., 2020](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000954). The PHYLIP sequence alignment is stored in the folder `example-data` with name `Vanderpool2020.phy`. This alignment contains eight sequences, one for each ingroup species in the above tree plus an outgroup *Callithrix_jacchus*. The alignment length is 1,761,114 bp.
 
-In this page, we are going to estimate a phylogenetic network using the data from [Vanderpool et al., 2020](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000954) that contains eight sequences from eight species (including an outgroup), with an alignment length of 1,761,114 bp. We selected *Callithrix_jacchus* as an outgroup as it is still in Haplorrhini like all ingroup species but belongs to different group Platyrrhini. The sequence alignment is stored in `exaple-data` folder with filename `Vanderpool2020.phy`.
 ## Tasks
 Please do the following tasks:
 
@@ -19,6 +18,9 @@ Please do the following tasks:
     </details>
 
 - Set the starting topology using the Newick provided above.
+
+(Callithrix_jacchus,(((Cercocebus_atys,Mandrillus_leucophaeus),(Papio_anubis,Theropithecus_gelada)),(Macaca_nemestrina,(Macaca_fascicularis,Macaca_mulatta))));
+
   * <details>
     <summary> <b>See example code click</b> </summary>
       
