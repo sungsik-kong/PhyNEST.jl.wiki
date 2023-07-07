@@ -16,8 +16,8 @@ Please do the following tasks:
     <summary> <b>See a suggestion</b> </summary>
             
       ```@julia
-        julia
-        using PhyNEST
+        $ julia
+        >julia using PhyNEST
       ```
   </details>
 
