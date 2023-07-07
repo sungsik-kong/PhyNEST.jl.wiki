@@ -34,7 +34,7 @@ Please do the following tasks:
 
       ```@julia
       julia> data=readPhylip("Vanderpool2020.phy",checkpoint=true)
-      Progress:  21%[==========>                                ]  ETA: 0:04:06
+      Progress:  21%[==========>                       ]  ETA: 0:04:06
       ```
 
       It took <5 minutes to complete on my machine. 
