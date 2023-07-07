@@ -72,8 +72,12 @@ Please do the following tasks:
       ```
     </details>
 
-- Run a network analysis using the following conditions:
-  - Using the starting topology, 
+- Run a network analysis using the starting topology with the following conditions:
+  - Hill climbing searching strategy
+  - Number of hybridization is assumed to be 1
+
+  - Single independent run
+
   - run 1 independent run using hill climbing assuming `hmax=1`. And to force the analysis to end fast, we will also reduce the number of steps to 100. This almost guarantees that the final network is unlikely to be the 
   * <details>
     <summary> <b>See example code</b> </summary>
