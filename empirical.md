@@ -3,7 +3,7 @@ The evidence of hybridization among primates has increased with growing fossil e
 <img src="figures/papionini1.png" width=800px class="center">
 
 
-In this last part of the tutorial, we are going use `PhyNEST` to estimate a phylogenetic network using the data from [Vanderpool et al., (2020)](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000954). The PHYLIP sequence alignment is stored in the folder `/example-data` with name `Vanderpool2020.phy`. This alignment contains eight sequences, one for each ingroup species in the above tree plus an outgroup *Callithrix_jacchus*. The alignment length is 1,761,114 bp. Please follow the tasks presented below on your own, and let the instructor know if you have any questions or issues. Thank you!
+In this last part of the tutorial, we are going use `PhyNEST` to estimate a phylogenetic network using the data from [Vanderpool et al., (2020)](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000954). The PHYLIP sequence alignment is stored in the folder `/example-data` with the name `Vanderpool2020.phy`. This alignment contains eight sequences, one for each ingroup species in the above tree plus an outgroup *Callithrix_jacchus*. The alignment length is 1,761,114 bp. Please follow the tasks presented below on your own, and let the instructor know if you have any questions or issues. Thank you!
 
 ## Tasks
 Please do the following tasks:
