@@ -12,7 +12,7 @@ Please do the following tasks:
   * The `/example-data` folder should be inside where you cloned `PhyNEST` github wiki locally (see [Input](https://github.com/sungsik-kong/PhyNEST.jl/wiki/input) if you don't remember this step).
 
 - Open `julia` and execute `PhyNEST`.
-  <details>
+  * <details>
     <summary> <b>See a suggestion</b> </summary>
             
       ```@julia
