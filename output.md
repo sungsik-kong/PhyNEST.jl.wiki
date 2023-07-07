@@ -12,6 +12,8 @@ Running on Mac, open DendroScope, browse to `File>Enter Trees or Networks`.
 
 <img src="figures/dendroscope1.png" width="300">
 
-![dendroscope2](figures/dendroscope2.png)
+Copy and paste the bottom Newick in the `.out` file into the to prompt, then click `OK`.
+
+<img src="figures/dendroscope2.png width="500">
 
 ![dendroscope3](figures/dendroscope3.png)
