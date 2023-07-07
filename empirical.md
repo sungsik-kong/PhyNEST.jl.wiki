@@ -37,7 +37,7 @@ Please do the following tasks:
       Progress:  21%[==========>                                       ]  ETA: 0:04:06
       ```
 
-      It took <5 minutes to complete parsing the alignment for me. 
+      It took <5 minutes to complete on my machine. 
   </details>
 
 - Set the starting topology using the Newick provided above.
