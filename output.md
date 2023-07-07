@@ -12,7 +12,7 @@ Running on Mac, open DendroScope, browse to `File>Enter Trees or Networks`.
 
 <img src="figures/dendroscope1.png" width="300">
 
-Copy and paste the bottom Newick in the `.out` file into the to prompt, then click `OK`.
+Copy and paste the bottom Newick in the `.out` file into the to prompt, then click `OK`. Check `Edge lengths` if the extended Newick string contains branch lengths.
 
 <img src="figures/dendroscope2.png" width="500">
 
