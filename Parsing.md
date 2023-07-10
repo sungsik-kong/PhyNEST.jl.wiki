@@ -25,14 +25,18 @@ Function `readPhylip(args)` parses the input alignment and stores the observed s
 - `csvname=""`
     - `csvname` allows users to change the name of the `.csv` file created when `writecsv=true`. Desired name can be specified in the quote. If `csvname` is not specified, the output `.csv` file will have the same name as the input alignment file with a prefix `sitePatternCounts_`.
 
-:question: Let's say we would like to use the function `readPhylip(args)` to parse the input alignment `sample_n5h1.phy`. We want to name the data object as `phylip_data`. Using the optional arguments, we disallow visualizing the progress bar, and create `.ckp` and `.csv` file upon completion, where the `.csv` file will have the name `sample_n5h1.csv`. 
+:question: Let's say we want to use the function `readPhylip(args)` to parse the input alignment `sample_n5h1.phy`. We also want to name the data object as `phylip_data`. Using the optional arguments, we disallow visualizing the progress bar, and create `.ckp` and `.csv` file upon completion, where the `.csv` file will have the name `sample_n5h1.csv`. Can you guess the command?
 
-This should take less than a minute. 
-
+<details>
+<summary> <b>Click here to see the command</b> </summary>
 
 ```@julia
-julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, writecsv=true, csvname="sample_n5h1")
+julia> phylip_data = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, writecsv=true, csvname="sample_n5h1")
 ```
+
+</details>
+
+When you are ready, let's execute the command. This should take less than a minute. 
 
 <details>
 <summary> <b>Click here to see the output</b> </summary>
