@@ -1,6 +1,6 @@
 ## Visualization and output interpretation
 
-Once the analysis is complete, `PhyNEST` creates two output files with extensions `.log` and `.out`. By default, these files are named as either `PhyNEST_hc` or `PhyNEST_sa`, depending on whether the hill climbing or simulated annealing strategies were used, respectively. Note the output file name can be changed to a user-desired name using the optional argument `filename=""` when running `phyne!(args)`. The `.log` file contains the output printed throughout the analysis. 
+Once the analysis is complete, `PhyNEST` creates two output files with extensions `.log` and `.out`. By default, these files are named as either `PhyNEST_hc` or `PhyNEST_sa`, depending on whether the hill climbing or simulated annealing strategies were used, respectively. Note the output file name can be changed to a user-desired name using the optional argument `filename=""` when running `phyne!(args)`. The `.log` file contains the output printed on screen throughout the analysis. 
 
 The `.out` file contains two extended Newick strings on line 1 and 3 (see below). 
 
