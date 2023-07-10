@@ -14,7 +14,7 @@ cd PhyNEST.jl.wiki/example-data
 ```
 --->
 
-Current version of `PhyNEST` requires input sequence alignment to be in *sequential PHYLIP* format (derived from Joe Felsenstein's **PHYL**ogeny **I**nference **P**ackage). See below for an example (or type `cat simple_sample.phy` in terminal if you are in `PhyNEST.jl.wiki/example-data` directory). 
+:warning: Current version of `PhyNEST` requires input sequence alignment to be in *sequential PHYLIP* format (derived from Joe Felsenstein's **PHYL**ogeny **I**nference **P**ackage). See below for an example (or type `cat simple_sample.phy` in terminal if you are in `PhyNEST.jl.wiki/example-data` directory). 
 
 ```
 4 30
