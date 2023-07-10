@@ -15,7 +15,7 @@ cd PhyNEST.jl.wiki/example-data
 (derived from Joe Felsenstein's **PHYL**ogeny **I**nference **P**ackage)
 --->
 
-:warning: Current version of `PhyNEST` requires input sequence alignment to be in *sequential PHYLIP* format, which looks like: 
+:warning: Current version of `PhyNEST` requires input sequence alignment to be in **sequential PHYLIP** format, which looks like: 
 
 ```
 4 30
