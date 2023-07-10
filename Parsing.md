@@ -22,7 +22,8 @@ Function `readPhylip(args)` parses the input alignment and stores the observed s
 - `writecsv=true/false`
     - The boolean argument `writecsv` creates a `.csv` file in the working directory upon the completion of the data parsing. This `.csv` file contains observed site pattern frequencies extracted from the data for every quartet. `writecsv=false` by default.
 
-- `csvname` allows users to change the name of the `.csv` file created when `writecsv=true`. Desired name can be specified in the parenthesis. If `csvname` is not specified, the output `.csv` file will have the same name as the input alignment file with a prefix `sitePatternCounts_` by default.
+- `csvname=""`
+    - `csvname` allows users to change the name of the `.csv` file created when `writecsv=true`. Desired name can be specified in the quote. If `csvname` is not specified, the output `.csv` file will have the same name as the input alignment file with a prefix `sitePatternCounts_`.
 
 Below we use the function `readPhylip(args)` to parse the input alignment `sample_n5h1.phy`. We will name the `Phylip` object as `phylipdata`. Using the optional arguments, we disallow visualizing the progress, and create `.ckp` and `.csv` file upon completion, where the `.csv` file will have the name `sample_n5h1.csv`. This should take less than a minute.
 
