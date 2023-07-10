@@ -1,13 +1,15 @@
 
 ## Parsing DNA alignment
 
-Function `readPhylip(args)` parses the input alignment and stores the observed site pattern frequencies for every quartet (i.e., combination of four taxa or sequences) from the data along with other relevant information.
+Function `readPhylip(args)` parses the input alignment and stores the observed site pattern frequencies for every quartet (i.e., combination of four taxa or sequences) from the data along with other relevant information. `readPhylip(args)` can have multiple arguments. What goes to `args`?
 
-`readPhylip(args)` can have multiple arguments. What goes to `args`?
+### Mandatory argument
 
-### Mandatory
+- The name of the sequence alignment. For example,
 
-- The name of the sequence alignment in parenthesis must be provided (e.g., `readPhylip("example_n5h1.phy")` for the example alignment.)
+```@julia
+    data = readPhylip("example_n5h1.phy")
+```
 
 There are a few optional arguments:
 
