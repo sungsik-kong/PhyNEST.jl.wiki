@@ -33,7 +33,7 @@ julia> Pkg.status("PhyNEST")
 
 - [`julia`](https://julialang.org) can be closed by typing `exit()`.
 
-- Download and install [Dendroscope](https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/dendroscope/) to visualize the final network. 
+- Download and install [Dendroscope](https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/dendroscope/) to visualize the network. 
 <!---
 (Alternatively, another [`julia`](https://julialang.org) package [`PhyloPlot`](https://github.com/cecileane/PhyloPlots.jl) that displays phylogenetic networks and trees can be used.)
 --->
