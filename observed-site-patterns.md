@@ -6,7 +6,7 @@ The observed quartet site pattern frequencies can be presented in a tabular form
 julia> df=show_sp(phylip_data)
 ```
 
-The output is `n` x `m` `DataFrame` object where `n` = (`k` choose 4) x 24 and `m` = 19. `k` = number of sequences. `m` is composed of four columns that represents each taxa in a quartet plus 15 possible site patterns in a quartet. Below shows the output of `show_sp(phylipdata)` that contains all quartet site pattern frequencies parsed from `sample_n5h1.phy`:
+The output is `n` x `m` `DataFrame` object where `n` = (`k` choose 4) x 24 and `m` = 19. `k` represents the number of sequences. `m` is composed of four columns that represents each taxon in a quartet plus 15 possible site patterns in a quartet. Below shows the output of `show_sp(phylip_data)` that contains all quartet site pattern frequencies parsed from `sample_n5h1.phy`:
 
 <details>
 <summary> <b>Click here to see the output</b> </summary>
