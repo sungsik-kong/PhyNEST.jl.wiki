@@ -3,14 +3,10 @@
 The observed quartet site pattern frequencies can be presented in a tabular format using the function `show_sp(arg)`. The one and only mandatory `arg` is the objected created using `readPhylip(args)`. In the previous page, we named it `phylip_data`, for example:
 
 ```@julia
-julia> show_sp(phylip_data)
+julia> df=show_sp(phylip_data)
 ```
 
 The output is *n* x *m* `DataFrame` object where *n* = (*k* choose 4) x 24 and *m* = 19. *k* = number of sequences. *m* is composed of four columns that represents each taxa in a quartet plus 15 possible site patterns in a quartet. Below shows the output of `show_sp(phylipdata)` that contains all quartet site pattern frequencies parsed from `sample_n5h1.phy`:
-
-```@julia
-julia> df=show_sp(phylipdata)
-```
 
 <details>
 <summary> <b>Click here to see the output</b> </summary>
