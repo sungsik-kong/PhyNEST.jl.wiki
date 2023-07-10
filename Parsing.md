@@ -42,7 +42,7 @@ When you are ready, let's execute the command. This should take less than a minu
 <summary> <b>Click here to see the output</b> </summary>
 
 ```@julia
-julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, writecsv=true, csvname="sample_n5h1")
+julia> phylip_data = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, writecsv=true, csvname="sample_n5h1")
 A [.csv] file is saved as sample_n5h1.csv.csv in the current working directory.
 Summary of Phylip File
 Parsing the file [sample_n5h1.phy] took 26.123 seconds.
