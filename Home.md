@@ -18,25 +18,19 @@ The workshop covers steps to go from parsing input sequence alignment to estimat
 
 - Install the [`julia`](https://julialang.org) package [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl). 
     - First, load [`Pkg`](https://docs.julialang.org/en/v1/stdlib/Pkg/) (`using Pkg`)
-    - Then 
-    
-    
-    
-    , you can check the version of the installed [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) by typing `Pkg.status("PhyNEST")` in [`julia`](https://julialang.org) prompt. [`julia`](https://julialang.org) can be closed by typing `exit()`. See below for an example. Note below includes comments that begin with the hashtag symbol (`#`).
+    - Then, install [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (`Pkg.add("PhyNEST")`)
+    - Load [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (`using PhyNEST`)
+    - Check the installed version of [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (`Pkg.status("PhyNEST")`)
 
 ```@julia
-julia> using Pkg #loads Pkg
-
-julia> Pkg.add("PhyNEST") #installs PhyNEST. This can take a while.
-
-julia> using PhyNEST #loads PhyNEST
-
-julia> Pkg.status("PhyNEST") #checks the installed version of PhyNEST
+julia> using Pkg
+julia> Pkg.add("PhyNEST")
+julia> using PhyNEST
+julia> Pkg.status("PhyNEST")
       Status `~/.julia/environments/v1.7/Project.toml`
   [115de871] PhyNEST v0.1.10
-
-julia> exit()
 ```
 
+- [`julia`](https://julialang.org) can be closed by typing `exit()`.
 
 - Download and install [Dendroscope](https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/dendroscope/) to visualize the final network. (Alternatively, another [`julia`](https://julialang.org) package [`PhyloPlot`](https://github.com/cecileane/PhyloPlots.jl) that displays phylogenetic networks and trees can be used.)
