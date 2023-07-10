@@ -23,6 +23,7 @@ julia> greet()
 
 ```@julia
 julia> using PhyNEST
+julia> greet()
 Thank you for using PhyNEST: Phylogenetic Network Estimation using SiTe patterns (current time: 2023-06-18T14:59:14.416).
 Please report bugs or make suggestions to https://groups.google.com/g/phynest-users.
 If you conduct an analysis using PhyNEST, please cite:
