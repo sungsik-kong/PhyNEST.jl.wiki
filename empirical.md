@@ -77,7 +77,7 @@ Please do the following tasks:
   - Hill climbing searching strategy
   - Number of hybridization is assumed to be 1
   - Name the output file as `monkey_tree`
-  - Conduct a single independent search by setting the optional argument `number_of_runs=1`. This is not recommended and `PhyNEST` set `number_of_runs=10` by default. We set it to 1 here only to complete the analysis fast for tutorial purpose.
+  - Conduct a single independent search by setting the optional argument `number_of_runs=1`. This is almost never recommended for a phylogenetic analysis and `PhyNEST` set `number_of_runs=10` by default. We set it to 1 here only to complete the analysis fast for tutorial purpose.
   - <details>
     <summary> <b>See a suggestion</b> </summary>
             
