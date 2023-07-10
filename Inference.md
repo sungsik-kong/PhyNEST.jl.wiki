@@ -1,4 +1,4 @@
-# Composite likelihood of a fixed topology
+## Composite likelihood of a fixed topology
 
 `PhyNEST` extends the composite likelihood (sometimes referred to as *pseudolikelihood*) function using the quartet site pattern frequencies for a phylogenetic tree proposed in [Peng et al. (2022)](doi.org/10.1093/bioinformatics/btac679). Briefly, an *n*-taxon phylogenetic network is decomposed into a set of quartets (and quarnets) that includes all possible choices of four taxa. See [Kong et al. (2022)](doi.org/10.1101/2022.11.14.516468) for details. Below, we demonstrate obtaining the composite likelihood of a fixed topology by optimizing a set of relevant parameters (i.e., edge lengths $\tau$, inheritance parameter $\gamma$, and population size parameter $\theta$).
 
