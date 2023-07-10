@@ -10,7 +10,7 @@ Please do the following tasks:
 - Move to the directory that contains the sequence alignment. 
   * The `/example-data` folder should be inside where you cloned `PhyNEST` github wiki locally (see [Input](https://github.com/sungsik-kong/PhyNEST.jl/wiki/input) if you don't remember this step).
 
-- Open `julia` and execute `PhyNEST`.
+- Open `julia` and load `PhyNEST`.
   * <details>
     <summary> <b>See a suggestion</b> </summary>
             
