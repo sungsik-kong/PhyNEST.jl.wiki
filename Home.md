@@ -22,8 +22,8 @@ The workshop covers steps to go from parsing input sequence alignment to estimat
     - Load [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (`using PhyNEST`)
     - Check the installed version of [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (`Pkg.status("PhyNEST")`), just to make sure it is installed correctly.
 
-    > fyi: [`julia`](https://julialang.org) can be closed by typing `exit()`.
     <!---
+    > fyi: [`julia`](https://julialang.org) can be closed by typing `exit()`.
     :sweat_smile:
     ---> 
 
