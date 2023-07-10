@@ -30,5 +30,5 @@ Multiple sequence alignment in a sequential PHYLIP format contains two sections:
 - `PhyNEST` requires the input PHYLIP alignment to:
     - Contain four or more sequences
     - Have sequence name and the sequence at each line (except for the first line)
-    - Hove no space in the sequence names 
+    - Have no space in the sequence names 
     - Have the sequence name and the sequence separated by a single tab or a space
