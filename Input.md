@@ -6,13 +6,13 @@ In terminal, browse to the desired working directory. In the working directory, 
 git clone https://github.com/sungsik-kong/PhyNEST.jl.wiki.git
 ```
 
-A new folder named `PhyNEST.jl.wiki` that contains tutorial markdown and other relevant files is cloned in the working directory. Go to `PhyNEST.jl.wiki/example-data`: 
+A new folder named `PhyNEST.jl.wiki` that contains tutorial markdown and other relevant files is cloned in the working directory. Go to `PhyNEST.jl.wiki/example-data`.
 
-<!--->
+<!---
 ```
 cd PhyNEST.jl.wiki/example-data
 ```
--->
+--->
 
 Current version of `PhyNEST` requires input sequence alignment to be in *sequential PHYLIP* format (derived from Joe Felsenstein's **PHYL**ogeny **I**nference **P**ackage). See below for an example (or type `cat simple_sample.phy` in terminal if you are in `PhyNEST.jl.wiki/example-data` directory). 
 
