@@ -21,6 +21,7 @@ The workshop covers steps to go from parsing input sequence alignment to estimat
     - Then, install [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (`Pkg.add("PhyNEST")`)
     - Load [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (`using PhyNEST`)
     - Check the installed version of [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (`Pkg.status("PhyNEST")`), just to make sure it is installed correctly.
+    > fyi: [`julia`](https://julialang.org) can be closed by typing `exit()`.
     <!---
     :sweat_smile:
     ---> 
@@ -33,8 +34,6 @@ julia> Pkg.status("PhyNEST")
       Status `~/.julia/environments/v1.7/Project.toml`
   [115de871] PhyNEST v0.1.10
 ```
-
-> fyi: [`julia`](https://julialang.org) can be closed by typing `exit()`.
 
 - Download and install [Dendroscope](https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/dendroscope/) to visualize the network. 
 <!---
