@@ -8,7 +8,7 @@ Function `readPhylip(args)` parses the input alignment and stores the observed s
 - The name of the sequence alignment. For example,
 
 ```@julia
-    data = readPhylip("example_n5h1.phy")
+    data = readPhylip("sample_n5h1.phy")
 ```
 
 There are a few optional arguments:
