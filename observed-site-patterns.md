@@ -60,7 +60,7 @@ julia> df=show_sp(phylipdata)
 
 </details>
 
-Typically, *n* is large and `show_sp(arg)` will print the truncated table. For example, 83 rows are omitted in the above example. The truncated table is sufficient when quickly checking if `readPhylip(args)` has completed properly. However, the full table may be needed if a user plans to conduct other analysis using quartet site pattern frequencies like Patterson's *D*-statistic, for instance.
+Typically, *n* is large and `show_sp(arg)` will print the truncated table. The truncated table is often sufficient when the goal is to quickly check if `readPhylip(args)` has parsed the alignment properly. However, the full table may be useful if a user plans to conduct other analysis using the observed quartet site pattern frequencies like Patterson's *D*-statistic, for instance.
 
 To see the complete table, however, one can use the function `show(df, allrows=true)` using `julia` package `CSV`. Alternatively, the complete table can be stored locally if `writecsv=true` when using `readPhylip(args)`
 
