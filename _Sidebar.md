@@ -1,6 +1,6 @@
 1. [Home](https://github.com/sungsik-kong/PhyNEST.jl/wiki/home)
 2. [Input](https://github.com/sungsik-kong/PhyNEST.jl/wiki/input)
-    * [Example input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example-input-data)
+    * [Example input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example)
     * [Parsing input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/parsing)
     * [Observed site patterns](https://github.com/sungsik-kong/PhyNEST.jl/wiki/observed-site-patterns)
     * [Checkpointing](https://github.com/sungsik-kong/PhyNEST.jl/wiki/checkpoint)
