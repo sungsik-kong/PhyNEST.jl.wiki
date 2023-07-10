@@ -12,7 +12,7 @@ Open `julia` and load `PhyNEST`:
 julia> using PhyNEST
 ```
 
-Let's execute function `greet()` to make sure `PhyNEST` is loaded correctly. `greet()` prints the address for Google group where users can report bugs and make suggestions, as well as how to cite `PhyNEST`.
+Execute function `greet()` to make sure `PhyNEST` is loaded correctly. `greet()` prints the address for Google group where users can report bugs and make suggestions, as well as how to cite `PhyNEST`.
 
 ```@julia
 julia> greet()
