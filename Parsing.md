@@ -11,7 +11,7 @@ Function `readPhylip(args)` parses the input alignment and stores the observed s
     julia> phylip_data = readPhylip("sample_n5h1.phy")
 ```
 
-### Optional argument
+### Optional arguments
 
 - The boolean argument `showProgress` visualizes the process of data parsing and estimated remaining time. `showProgress=true` by default.
 
