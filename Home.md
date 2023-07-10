@@ -34,7 +34,7 @@ julia> Pkg.status("PhyNEST")
   [115de871] PhyNEST v0.1.10
 ```
 
-- [`julia`](https://julialang.org) can be closed by typing `exit()`.
+> fyi: [`julia`](https://julialang.org) can be closed by typing `exit()`.
 
 - Download and install [Dendroscope](https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/dendroscope/) to visualize the network. 
 <!---
