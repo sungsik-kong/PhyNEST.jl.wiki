@@ -1,0 +1,44 @@
+
+## Parsing DNA alignment
+
+Function `readPhylip(args)` parses the input alignment and creates a `Phylip` object that contains observed site pattern frequencies for every quartet (i.e., combination of four taxa or sequences) from the data along with other relevant information. 
+
+What goes to `args`:
+
+- The name of the sequence alignment in parenthesis must be provided (e.g., `readPhylip("example_n5h1.phy")` for the example alignment.)
+
+There are a few optional arguments:
+
+- The boolean argument `showProgress` visualizes the process of data parsing and estimated remaining time. `showProgress=true` by default.
+
+- The boolean argument `checkpoint` creates a `.ckp` file in the working directory upon the completion of the data parsing. This file will have the same name as the input alignment file with an extension `.ckp`. By default, `checkpoint=false`.
+
+- The boolean argument `writecsv` creates a `.csv` file in the working directory upon the completion of the data parsing. This `.csv` file contains observed site pattern frequencies extracted from the data for every quartet. `writecsv=false` by default.
+
+- `csvname` allows users to change the name of the `.csv` file created when `writecsv=true`. Desired name can be specified in the parenthesis. If `csvname` is not specified, the output `.csv` file will have the same name as the input alignment file with a prefix `sitePatternCounts_` by default.
+
+Below we use the function `readPhylip(args)` to parse the input alignment `sample_n5h1.phy`. We will name the `Phylip` object as `phylipdata`. Using the optional arguments, we disallow visualizing the progress, and create `.ckp` and `.csv` file upon completion, where the `.csv` file will have the name `sample_n5h1.csv`. This should take less than a minute.
+
+
+```@julia
+julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, writecsv=true, csvname="sample_n5h1")
+```
+
+<details>
+<summary> <b>Click here to see the output</b> </summary>
+
+```@julia
+julia> phylipdata = readPhylip("sample_n5h1.phy", showProgress=false, checkpoint=true, writecsv=true, csvname="sample_n5h1")
+A [.csv] file is saved as sample_n5h1.csv.csv in the current working directory.
+Summary of Phylip File
+Parsing the file [sample_n5h1.phy] took 26.123 seconds.
+Number of taxa: 5
+Species names: ["outgroup", "species_4", "species_3", "species_1", "species_2"]
+Alignment length (b.p): 1000000
+Site patterns frequencies for 120 quartets computed and stored.
+Try `show_sp()` function to see all quartet site patterns.
+```
+
+</details>
+
+Now, we have parsed the input sequence alignment and computed observed quartet site pattern frequencies. But what does this mean?
