@@ -1,6 +1,4 @@
-
-
-## Save time with `readCheckPoint` for repeating analysis
+### Save time with `readCheckPoint(arg)` for repetitive analyses
 
 Parsing the input alignment using `readPhylip(args)` is typically efficient, however it can take a while particularly when the input alignment size is large. Sometimes a user may would like to conduct multiple analysis using the same data, for example, when running the network analysis in various settings. Here, a `.ckp` file can be useful.
 
