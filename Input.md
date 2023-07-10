@@ -12,9 +12,10 @@ A new folder named `PhyNEST.jl.wiki` that contains tutorial markdown and other r
 ```
 cd PhyNEST.jl.wiki/example-data
 ```
+(derived from Joe Felsenstein's **PHYL**ogeny **I**nference **P**ackage)
 --->
 
-:warning: Current version of `PhyNEST` requires input sequence alignment to be in *sequential PHYLIP* format (derived from Joe Felsenstein's **PHYL**ogeny **I**nference **P**ackage). See below for an example (or type `cat simple_sample.phy` in terminal if you are in `PhyNEST.jl.wiki/example-data` directory). 
+:warning: Current version of `PhyNEST` requires input sequence alignment to be in *sequential PHYLIP* format, which looks like: 
 
 ```
 4 30
