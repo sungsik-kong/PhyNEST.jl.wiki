@@ -15,7 +15,7 @@ cd PhyNEST.jl.wiki/example-data
 (derived from Joe Felsenstein's **PHYL**ogeny **I**nference **P**ackage)
 --->
 
-:warning: Current version of `PhyNEST` requires input sequence alignment to be in **sequential PHYLIP** format, which looks like: 
+:warning: Current version of `PhyNEST` requires input sequence alignment to be in **sequential PHYLIP** format, that looks like: 
 
 ```
 4 30
@@ -24,6 +24,8 @@ species_1 ACACTCGCTAGGGGGGGCTCGCGCTTGCGC
 species_2 ACCCTCGCTAGCGCTTGCTTGCTCGCGCAC
 species_3 AGCCTCGCTAGCGCTTGCTTGCTCCCGCAC
 ```
+
+
 
 Multiple sequence alignment in a sequential PHYLIP format contains two sections: (1) a header (line 1) that describes the dimensions of the alignment (i.e., number of sequences and sequence length of the alignment) and (2) multiple sequence alignment itself from line 2 and onward.
 
