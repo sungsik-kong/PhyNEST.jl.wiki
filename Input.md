@@ -1,6 +1,6 @@
 
 
-In terminal, browse to the desired working directory and clone `PhyNEST` github wiki locally by typing:
+In terminal, browse to the desired working directory. In the working directory, clone `PhyNEST` github wiki locally by typing:
 
 ```
 git clone https://github.com/sungsik-kong/PhyNEST.jl.wiki.git
