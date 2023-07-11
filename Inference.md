@@ -29,7 +29,7 @@ julia> topology_0=readTopology("(outgroup,(species_4,((species_1,(species_2)#H6:
 
 </details>
 
-Now we are ready to compute the composite likelihood of the network `topology_0` given the data `phylipdata`. We use the function `do_optimization(args)`. There are two mandatory arguments, which are the topology and the data. There are several optional arguments, however we will keep things as simple as possible for this tutorial. 
+Now we are ready to compute the composite likelihood of the network `topology_0` given the data. We assume that the alignment `sample_n5h1.phy` has been parsed and named `phylip_data`. With these two arguments, we use the function `do_optimization(args)`. There are two mandatory arguments, which are the topology and the data. There are several optional arguments, however we will keep things as simple as possible for this tutorial. 
 
 `do_optimization` returns two things: some specific result from the optimization and the topology with updated parameters. For this tutorial, we are going to name these outputs as `stats` and `topology_1`. An example script is shown below.
 
