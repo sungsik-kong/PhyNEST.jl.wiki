@@ -10,7 +10,7 @@ Below, we present some suggestions when executing `phyne!(args)`. In particular,
 
 ### Estimated topology
 
-A good way to obtain a starting topology is by estimating a species tree using a reliable phylogenetic tree inference method. [`SVDQuartets`](https://www.asc.ohio-state.edu/kubatko.2/software/SVDquartets/) is a good option since it also directly takes the sequence alignment as an input and can estimate a species tree very quickly.
+A good way to obtain a starting topology is by estimating a species tree using a reliable phylogenetic tree inference method. [`SVDQuartets`](https://www.asc.ohio-state.edu/kubatko.2/software/SVDquartets/) is a good option since it also directly takes the sequence alignment as an input and can estimate a species tree very quickly and accurately.
 
 Alternatively, a user can estimate a tree using `phyne!(args)` by setting the optional argument `hmax=0` (i.e., expected number of hybridization event). However, a starting topology still need to be specified in this case. We may have no other good option but use a random topology in this case. Below we show an example of estimating a species tree topology. 
 
