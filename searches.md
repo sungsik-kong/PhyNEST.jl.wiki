@@ -28,7 +28,7 @@ phyne!(starting_topology::HybridNetwork,p::Phylip,outgroup::String;
     )
 --->
 
-# Hill-climbing
+## Hill-climbing
 
 Hill climbing can be selected by setting the optional argument `do_hill_climbing=true`. In `phyne!`, hill climbing is selected by default. Therefore, a network analysis using `phyne!` using the starting topology (we use a random starting topology in the example below), data, and the outgroup (that is named as "outgorup" in our data) as shown below. We decided to name our final network as `net1`.
 
@@ -99,7 +99,7 @@ tip labels: outgroup, species_4, species_1, species_2, ...
 (outgroup:9.873,(species_4:4.979,((species_1:1.43,(species_2:1.43)#H6:0.0::0.475):1.567,(species_3:1.57,#H6:0.14::0.525):1.427):1.981):4.894);
 ```
 
-# Simulated annealing
+## Simulated annealing
 
 Simulated annealing can be selected as a searching strategy by setting the optional argument `do_hill_climbing=false`. Just like in hill climbing, three mandatory arguments are required: the starting topology, data, and the outgroup. 
 
