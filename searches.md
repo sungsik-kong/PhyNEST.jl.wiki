@@ -100,7 +100,7 @@ tip labels: outgroup, species_4, species_1, species_2, ...
 
 ## Simulated annealing
 
-Simulated annealing can be selected as a searching strategy by setting the optional argument `do_hill_climbing=false`. Just like in hill climbing, three mandatory arguments are required: the starting topology, data, and the outgroup. We are going to name the final network from this analysis as `net1`.
+Simulated annealing can be selected as a searching strategy by setting the optional argument `do_hill_climbing=false`, as shown in the command below. Just like in hill climbing, three mandatory arguments are required: the starting topology, data, and the outgroup. We are going to name the final network from this analysis as `net1`.
 
 ```@julia
 net1=phyne!(random_starting_topology,phylipdata,"outgroup",do_hill_climbing=false)
