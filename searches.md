@@ -30,7 +30,7 @@ phyne!(starting_topology::HybridNetwork,p::Phylip,outgroup::String;
 
 ## Hill-climbing
 
-Hill climbing can be selected by setting the optional argument `do_hill_climbing=true`. In `phyne!`, hill climbing is selected by default. Therefore, a network analysis using `phyne!` using the starting topology (we use a random starting topology in the example below), data, and the outgroup (that is named as "outgorup" in our data) as shown below. We decided to name our final network as `net1`.
+In `phyne!(args)`, hill climbing is selected by default. A network analysis can be started using a simple command below. We are going to name the final network from this analysis as `net1`
 
 ```@julia
 net1=phyne!(random_starting_topology,phylipdata,"outgroup")
