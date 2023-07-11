@@ -176,17 +176,17 @@ Otherwise it will be same as hill climbing.
 
 Simulated annealing traverses the network space much more exhaustively than hill climbing. Unfortunately, this means that it would require longer time to complete the analysis. We recommend, if possible, to parallelize each independent run when using the simulated annealing strategy (or hill climbing, too). This can be done very simply by using the `julia` package `Distributed`:
 
-```@julia
-using Distributed
-addprocs(10)
-net1=phyne!(random_starting_topology,phylipdata,"outgroup",do_hill_climbing=false)
-```
-
-In the above example, we loaded the package `Distributed` (may need to install this package), launched 10 worker processes (this value would vary depending on machine), and conducted the network analysis. Note the `.log` file will be much simplified when using parallelization.
-
 To obtain the number of cores available in `julia` in prior to the parallelization, the following can be done, for example.
 
 ```@julia
 julia> length(Sys.cpu_info())
 8
+```
+
+In the below example, we loaded the package `Distributed` (may need to install this package), launched 10 worker processes (this value would vary depending on machine), and conducted the network analysis. Note the `.log` file will be much simplified when using parallelization.
+
+```@julia
+using Distributed
+addprocs(8)
+net1=phyne!(random_starting_topology,phylipdata,"outgroup",do_hill_climbing=false)
 ```
