@@ -100,14 +100,17 @@ tip labels: outgroup, species_4, species_1, species_2, ...
 
 ## Simulated annealing
 
-When running `phyne!(args)`, simulated annealing can be selected as a searching strategy by setting the optional argument `do_hill_climbing=false`, as shown in the command below. Just like in hill climbing, three mandatory arguments are required: the starting topology, data, and the outgroup. We are going to name the final network from this analysis as `net1`.
+When running `phyne!(args)`, simulated annealing can be selected as a searching strategy by setting the optional argument `do_hill_climbing=false`, as shown in the command below. Just like in hill climbing, three mandatory arguments are required: the starting topology, data, and the outgroup taxon. We are going to name the final network from this analysis as `net`.
 
 ```@julia
 net1=phyne!(random_starting_topology,phylipdata,"outgroup",do_hill_climbing=false)
 ```
 
+<!---
 While not necessary to modify, there are a number of parameters that can be controlled using optional arguments that may influence the results. For example, the optional argument `number_of_burn_in` and the values of `alph` and `cons`. Obviously, `number_of_burn_in` controls the number of steps that are taken during the burn in process and set as 25 by default, and `alph` and `cons` values represents $\alpha$ and $c$ values control the value of $\beta$ in the cooling schedule. $\alpha$ and $c$ must be between 0 and 1 and roughly, smaller values would result in slower cooling, which is desirable in more difficult problems, and larger values would result in faster cooling, which would complete the search more quickly. At the end of each independent run, $k$ best topologies that has been visited during the would be printed. This $k$ value can be controlled by a user. By default $k=10$.
+--->
 
+As the analysis begins, some information on the setting of the analysis will be printed on screen.
 
 ```@julia
 PhyNEST: Phylogenetic Network Estimation using SiTe patterns
