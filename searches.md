@@ -77,7 +77,6 @@ possibly because there was no more move to make.
 At the end of the analysis, `phyne!(args)` summarizes the network estimated at each independent run followed by the best network estimated throughout all runs. The final network is also stored in `.out` file that is created upon the completion of the analysis.
 
 ```@julia
-
 -----Summary of the networks found
 Run   Composite Likelihood    Network
 1	4.79908686477e6         (outgroup:4.099307748692147,((((species_3:0.6316119541666688,species_2:0.6316119541666688):0.31638660078291214,(species_4:1.0000000000000006e-10)#H6:0.947998554849581::2.1857476158833815e-15):6.947399849510649e-5,species_1:0.9480680289480761):0.5673270933421422,#H6:1.5153951221902182::0.9999999999999978):2.5839126264019288);
