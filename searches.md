@@ -172,7 +172,7 @@ It is recommended to increase the number of maximum_number_of_steps and rerun th
 
 Otherwise it will be same as hill climbing.
 
-## Pararellization
+## Parallelization
 
 Simulated annealing traverses the network space much more exhaustively than hill climbing. Unfortunately, this means that it would require longer time to complete the analysis. We recommend, if possible, to parallelize each independent run when using the simulated annealing strategy (or hill climbing, too). This can be done very simply by using the `julia` package `Distributed`:
 
