@@ -108,9 +108,7 @@ net1=phyne!(random_starting_topology,phylipdata,"outgroup",do_hill_climbing=fals
 
 While not necessary to modify, there are a number of parameters that can be controlled using optional arguments that may influence the results. For example, the optional argument `number_of_burn_in` and the values of `alph` and `cons`. Obviously, `number_of_burn_in` controls the number of steps that are taken during the burn in process and set as 25 by default, and `alph` and `cons` values represents $\alpha$ and $c$ values control the value of $\beta$ in the cooling schedule. $\alpha$ and $c$ must be between 0 and 1 and roughly, smaller values would result in slower cooling, which is desirable in more difficult problems, and larger values would result in faster cooling, which would complete the search more quickly. At the end of each independent run, $k$ best topologies that has been visited during the would be printed. This $k$ value can be controlled by a user. By default $k=10$.
 
-<details>
-<summary> <b>Example output</b> </summary>
-  
+
 ```@julia
 PhyNEST: Phylogenetic Network Estimation using SiTe patterns
 Analysis start: 2023-07-01 at 16:56:26
@@ -131,7 +129,6 @@ Running 25 burn ins...
 Burn in complete. At most -log likelihood value can change 334460.5637747077 at a single step.
 ```
 
-</details>
 
 At the end of each independent run, a list of $k$ best networks will be printed.
 
