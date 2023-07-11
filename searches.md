@@ -128,6 +128,8 @@ Output file store path: /Users/khaosan/Dropbox/PhyNEST.jl.wiki/example-data
 The number of processors for this analysis: 1
 ```
 
+In contrast to the hill climbing analysis, the simulated annealing conducts the required initial burn-in to compute the maximum change in the composite likelihood that can be made in a single step. See [Kong et al. (2022)](doi.org/10.1101/2022.11.14.516468) for details. The number of steps to be made in the burn-in period can be modified using the optional argument `number_of_burn_in` which is set to 25 by default.
+
 ```@julia
 (1/10) Searching for the best network using the simulated annealing algorithm, 2023-07-01 16:56:26.756
 Running 25 burn ins...
