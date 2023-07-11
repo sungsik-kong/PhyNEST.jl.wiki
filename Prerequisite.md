@@ -9,7 +9,7 @@ Below, we present some suggestions when executing `phyne!(args)`. In particular,
 ## Starting topology
 ### Random topology
 
-Using a random starting topology is not recommended because it is expected to take longer for finishing the analysis and potentially increase the risk of becoming stuck at the local optimum (particularly when using the hill climbing strategy). Nevertheless, this is one way to quickly initiate the network analysis. Below we specified `random_starting_topology`, a completely unresolved topology as a starting topology.
+A network search can be initiated using a star tree or a randomly generated topology. Using a random starting topology is not recommended because it potentially increases the risk of becoming stuck at the local optimum (particularly when using the hill climbing strategy) and can take longer to finish. Below we specified `random_starting_topology`, a completely unresolved star tree.
 
 ```@julia
 julia> random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
