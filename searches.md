@@ -55,7 +55,7 @@ Output file store path: /Users/khaosan/Dropbox/PhyNEST.jl.wiki/example-data
 The number of processors for this analysis: 1
 ```
 
-Then, for each independent run, something similar to the following is printed on screen. These tell us some specific of the network search at independent run. Roughly, it summarizes how many of each network 'moves' were made during the search, the reason for terminating the search (e.g., researched maximum number of steps, researched maximum number of consecutive failures, or others), and the final network estimated at each independent run.
+At the end of each independent run, something similar to the following is printed on screen. These tell us some specific of the network search at the specific independent run. Roughly, it summarizes how many of each network 'moves' were made during the search, the reason for terminating the search (e.g., researched maximum number of steps, reached maximum number of consecutive failures, or else), and the final network estimated and its composite likelihood.
 
 ```@julia
 (1/10) Searching for the best network using the hill climbing algorithm, 2023-07-01 16:49:1.496
