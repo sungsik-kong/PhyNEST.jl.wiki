@@ -34,7 +34,7 @@ Now we are ready to compute the composite likelihood of the network `topology_0`
 There are two mandatory arguments, which are the topology and the data. There are several optional arguments, however we will keep things as simple as possible for this tutorial. 
 --->
 
-`do_optimization` returns two things: some specific result from the optimization and the topology with updated parameters. For this tutorial, we are going to name these outputs as `stats` and `topology_1`. An example script is shown below.
+`do_optimization` returns two things: some specific result from the optimization procedure and the topology with updated parameters. For this tutorial, we are going to name these outputs as `stats` and `topology_1`. An example script is shown below.
 
 ```@julia
 julia> stats,topology_1=do_optimization(topology_0,phylipdata)
