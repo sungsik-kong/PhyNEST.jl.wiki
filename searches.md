@@ -133,11 +133,8 @@ Burn in complete. At most -log likelihood value can change 334460.5637747077 at 
 
 </details>
 
-At each independent run, a list of $k$ best networks will be printed.
+At the end of each independent run, a list of $k$ best networks will be printed.
 
-<details>
-<summary> <b>Example output</b> </summary>
-  
 ```@julia
 Showing 10 best topologies found in this run:
 Rank   Composite Likelihood    Network
@@ -166,8 +163,6 @@ It is recommended to increase the number of maximum_number_of_steps and rerun th
 (1/10) Estimated topology in this run: (outgroup:12.581048551217803,((species_1:1.784703262508248)#H6:4.897582014826698::0.7318362486587091,((species_3:3.039441659676444,(species_2:1.784703262508248,#H6:0.0::0.2681637513412909):1.2547383971681962):3.3885162791746737,species_4:6.427957938851118):0.2543273384838285):5.898763273882857);
 (1/10) Composite likelihood of the estimated topology in this run: 4.741430333620114e6
 ```
-
-</details>
 
 Otherwise it will be same as hill climbing.
 
