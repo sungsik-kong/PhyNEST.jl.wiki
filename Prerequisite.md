@@ -7,12 +7,19 @@ Function `phyne!(args)` in `PhyNEST` performs the network inference. A user is g
 Below, we present some suggestions when executing `phyne!(args)`. In particular, we discuss how to get a starting topology and how to select the expected number of hybridization events in the final network (using the optional argument `hmax`).
 
 ## Starting topology
+### Random topology
+
+A network search can be initiated using a star tree or a randomly generated topology. Using a random starting topology is not recommended because it potentially increases the risk of becoming stuck at the local optimum (particularly when using the hill climbing strategy) and can take longer to finish. Below we specified `random_starting_topology`, a completely unresolved star tree.
+
+```@julia
+julia> random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
+```
 
 ### Estimated topology
 
 A good way to obtain a starting topology is by estimating a species tree using a reliable phylogenetic tree inference method. [`SVDQuartets`](https://www.asc.ohio-state.edu/kubatko.2/software/SVDquartets/) is a good option since it also directly takes the sequence alignment as an input and can estimate a species tree very quickly and accurately.
 
-Alternatively, a user can estimate a tree using `phyne!(args)` by setting the optional argument `hmax=0` (i.e., expected number of hybridization event). However, a starting topology still need to be specified in this case. We may have no other good option but use a random topology in this case. Below we show an example of estimating a species tree topology. 
+Alternatively, a user can estimate a tree using `phyne!(args)` by setting the optional argument `hmax=0`. Again, `hmax` specifies the expected number of hybridization events in the final network. However, a starting topology still need to be specified in this case. We may have no other good option but use a random topology in this case. Below we show an example of estimating a species tree topology. 
 
 If the goal is to estimate a network, estimating the starting topology can be further facilitated by setting the optional argument `number_of_runs` to a small value. We set it as 1 in the example below. We name the estimated topology as `estimated_starting_topology`.
 
@@ -72,13 +79,7 @@ tip labels: outgroup, species_2, species_3, species_1, ...
 
 Now we can use `estimated_starting_topology` as the starting topology. We are going to discuss how to interpret the result of the independent run in the following section. 
 
-### Random topology
 
-A network search can be initiated using a star tree or a randomly generated topology. Using a random starting topology is not recommended because it potentially increases the risk of becoming stuck at the local optimum (particularly when using the hill climbing strategy) and can take longer to finish. Below we specified `random_starting_topology`, a completely unresolved star tree.
-
-```@julia
-julia> random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
-```
 
 
 ## Sequence alignment
