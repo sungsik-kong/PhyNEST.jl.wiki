@@ -33,7 +33,7 @@ julia> estimated_starting_tree=phyne!(random_starting_topology,phylipdata,"outgr
 
 ```@julia
 julia> random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
-julia> estimated_starting_topology=phyne!(random_starting_topology,phylipdata,"outgroup",hmax=0,number_of_runs=1)
+julia> estimated_starting_tree=phyne!(random_starting_topology,phylipdata,"outgroup",hmax=0,number_of_runs=1)
 PhyNEST: Phylogenetic Network Estimation using SiTe patterns
 Analysis start: 2023-06-28 at 13:57:00
 Input sequence file: sample_n5h1.phy
@@ -77,10 +77,7 @@ tip labels: outgroup, species_2, species_3, species_1, ...
 
 </details>
 
-Now we can use `estimated_starting_topology` as the starting topology. We are going to discuss how to interpret the result of the independent run in the following section. 
-
-
-
+Now we can use `estimated_starting_tree` as the starting topology. We are going to discuss how to interpret the result of the independent run in the following section. 
 
 ## Sequence alignment
 
