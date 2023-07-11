@@ -186,7 +186,7 @@ julia> length(Sys.cpu_info())
 In the below example, we loaded the package `Distributed` (may need to install this package), launched 10 worker processes (this value would vary depending on machine), and conducted the network analysis. Note the `.log` file will be much simplified when using parallelization.
 
 ```@julia
-using Distributed
-addprocs(8)
-net1=phyne!(random_starting_topology,phylipdata,"outgroup",do_hill_climbing=false)
+julia> using Distributed
+julia> addprocs(8)
+julia> net1=phyne!(random_starting_topology,phylipdata,"outgroup",do_hill_climbing=false)
 ```
