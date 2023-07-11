@@ -1,8 +1,8 @@
 Function `phyne!(args)` in `PhyNEST` performs the network inference. A user is given a choice of two network space searching strategies: hill climbing and simulated annealing. To initiate the network inference, `phyne!(args)` requires three mandatory arguments:
 
-- Starting topology (read using `readTopology`; see [here](https://github.com/sungsik-kong/PhyNEST.jl/wiki/inference))
-- Sequence alignment (parsed using `readPhylip`; see [here](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example-input-data))
-- An outgroup
+- Starting topology (read in using `readTopology(arg)`; see [here](https://github.com/sungsik-kong/PhyNEST.jl/wiki/inference))
+- Sequence alignment (parsed using `readPhylip(args)`; see [here](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example-input-data))
+- An outgroup taxon
 
 Below, we present some suggestions for executing `phyne!(arg)`. In particular, we discuss how to get a starting topology and how to select the expected number of hybridization events in the final network (i.e., the optional argument `hmax`).
 
