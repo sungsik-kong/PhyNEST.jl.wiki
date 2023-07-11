@@ -125,13 +125,14 @@ Output file store path: /Users/khaosan/Dropbox/PhyNEST.jl.wiki/example-data
 The number of processors for this analysis: 1
 ```
 
-
-At the end of each independent run, a list of $k$ best networks will be printed.
-
 ```@julia
 (1/10) Searching for the best network using the simulated annealing algorithm, 2023-07-01 16:56:26.756
 Running 25 burn ins...
 Burn in complete. At most -log likelihood value can change 334460.5637747077 at a single step.
+```
+At the end of each independent run, a list of $k$ best networks will be printed.
+
+```@julia
 Showing 10 best topologies found in this run:
 Rank   Composite Likelihood    Network
 1	4.74143033362e6         (outgroup:12.581048551217803,(#H6:4.897582014826698::0.7318362486587091,((species_3:3.039441659676444,(species_2:1.784703262508248,(species_1:1.784703262508248)#H6:0.0::0.2681637513412909):1.2547383971681962):3.3885162791746737,species_4:6.427957938851118):0.2543273384838285):5.898763273882857);
