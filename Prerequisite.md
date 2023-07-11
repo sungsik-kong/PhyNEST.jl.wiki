@@ -7,13 +7,6 @@ Function `phyne!(args)` in `PhyNEST` performs the network inference. A user is g
 Below, we present some suggestions when executing `phyne!(args)`. In particular, we discuss how to get a starting topology and how to select the expected number of hybridization events in the final network (using the optional argument `hmax`).
 
 ## Starting topology
-### Random topology
-
-A network search can be initiated using a star tree or a randomly generated topology. Using a random starting topology is not recommended because it potentially increases the risk of becoming stuck at the local optimum (particularly when using the hill climbing strategy) and can take longer to finish. Below we specified `random_starting_topology`, a completely unresolved star tree.
-
-```@julia
-julia> random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
-```
 
 ### Estimated topology
 
@@ -78,6 +71,15 @@ tip labels: outgroup, species_2, species_3, species_1, ...
 </details>
 
 Now we can use `estimated_starting_topology` as the starting topology. We are going to discuss how to interpret the result of the independent run in the following section. 
+
+### Random topology
+
+A network search can be initiated using a star tree or a randomly generated topology. Using a random starting topology is not recommended because it potentially increases the risk of becoming stuck at the local optimum (particularly when using the hill climbing strategy) and can take longer to finish. Below we specified `random_starting_topology`, a completely unresolved star tree.
+
+```@julia
+julia> random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
+```
+
 
 ## Sequence alignment
 
