@@ -33,13 +33,13 @@ phyne!(starting_topology::HybridNetwork,p::Phylip,outgroup::String;
 In `phyne!(args)`, hill climbing is selected by default. A network analysis can be started using a command as simple as the one shown below. We are going to name the final network from this analysis as `net1`
 
 ```@julia
-julia> net1=phyne!(estimated_starting_tree,phylipdata,"outgroup")
+julia> net1=phyne!(random_starting_topology,phylipdata,"outgroup")
 ```
 
 As the analysis begins, something similar to the following is printed on screen. This  includes useful information about the analysis including time of the analysis start, dataset size, selected searching strategy, specified starting topology, some preset settings, and so on.
 
 ```@julia
-julia> net1=phyne!(estimated_starting_tree,phylipdata,"outgroup")
+julia> net1=phyne!(random_starting_topology,phylipdata,"outgroup")
 PhyNEST: Phylogenetic Network Estimation using SiTe patterns
 Analysis start: 2023-07-01 at 16:48:52
 Input sequence file: sample_n5h1.phy
@@ -103,7 +103,7 @@ tip labels: outgroup, species_4, species_1, species_2, ...
 When running `phyne!(args)`, simulated annealing can be selected as a searching strategy by setting the optional argument `do_hill_climbing=false`, as shown in the command below. Just like in hill climbing, three mandatory arguments are required: the starting topology, data, and the outgroup taxon. We are going to name the final network from this analysis as `net`.
 
 ```@julia
-net1=phyne!(estimated_starting_tree,phylipdata,"outgroup",do_hill_climbing=false)
+net1=phyne!(random_starting_topology,phylipdata,"outgroup",do_hill_climbing=false)
 ```
 
 <!---
@@ -203,6 +203,5 @@ In the below example, we loaded the package [`Distributed`](https://docs.juliala
 ```@julia
 julia> using Distributed
 julia> addprocs(8)
-
-julia> net1=phyne!(estimated_starting_tree,phylipdata,"outgroup",do_hill_climbing=false)
+julia> net1=phyne!(random_starting_topology,phylipdata,"outgroup",do_hill_climbing=false)
 ```
