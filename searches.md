@@ -33,7 +33,7 @@ phyne!(starting_topology::HybridNetwork,p::Phylip,outgroup::String;
 In `phyne!(args)`, hill climbing is selected by default. A network analysis can be started using a command as simple as the one shown below. We are going to name the final network from this analysis as `net1`
 
 ```@julia
-julia> net1=phyne!(random_starting_topology,phylipdata,"outgroup")
+julia> net1=phyne!(estimated_starting_tree,phylipdata,"outgroup")
 ```
 
 As the analysis begins, something similar to the following is printed on screen. This  includes useful information about the analysis including time of the analysis start, dataset size, selected searching strategy, specified starting topology, some preset settings, and so on.
@@ -203,5 +203,6 @@ In the below example, we loaded the package [`Distributed`](https://docs.juliala
 ```@julia
 julia> using Distributed
 julia> addprocs(8)
-julia> net1=phyne!(random_starting_topology,phylipdata,"outgroup",do_hill_climbing=false)
+
+julia> net1=phyne!(estimated_starting_tree,phylipdata,"outgroup",do_hill_climbing=false)
 ```
