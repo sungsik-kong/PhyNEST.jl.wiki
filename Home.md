@@ -17,7 +17,7 @@ The workshop covers steps to go from parsing input sequence alignment to estimat
     >*`julia` version >= 1.7 is recommended to use PhyNEST.*
 
 - In [`julia`](https://julialang.org), install [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl). 
-    - First, load [`Pkg`](https://docs.julialang.org/en/v1/stdlib/Pkg/), [`julia`](https://julialang.org)'s builtin package manager (`using Pkg`)
+    - First, load [`Pkg`](https://docs.julialang.org/en/v1/stdlib/Pkg/), [`julia`](https://julialang.org)'s built-in package manager (`using Pkg`)
     - Then, install [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (`Pkg.add("PhyNEST")`)
     - Load [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (`using PhyNEST`)
     - Check the installed version of [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (`Pkg.status("PhyNEST")`), just to make sure it is installed correctly
