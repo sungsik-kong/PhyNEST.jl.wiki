@@ -9,7 +9,7 @@ Below, we present some suggestions when executing `phyne!(args)`. In particular,
 ## Starting topology
 ### Random topology
 
-A network search can be initiated using a star tree or a randomly generated topology. Using a random starting topology is not recommended because it potentially increases the risk of becoming stuck at the local optimum (particularly when using the hill climbing strategy) and can take longer to finish. Below we specified `random_starting_topology`, a completely unresolved star tree.
+A network search can be initiated using a star tree or a randomly generated topology. Using a random starting topology is not recommended because it potentially increases the risk of becoming stuck at the local optimum (particularly when using the hill climbing strategy) and can take longer to finish the analysis. Below we specified `random_starting_topology`, a completely unresolved star tree, for the five species in `sample_n5h1.phy`.
 
 ```@julia
 julia> random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
