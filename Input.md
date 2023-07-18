@@ -1,6 +1,6 @@
 
 
-In terminal, browse to the desired working directory using [`cd`(https://en.wikipedia.org/wiki/Cd_(command)#:~:text=The%20cd%20command%2C%20also%20known,shell%20scripts%20and%20batch%20files.)], for example. In the working directory, clone `PhyNEST` github wiki locally by typing:
+In terminal, browse to the desired working directory using [`cd`](https://en.wikipedia.org/wiki/Cd_(command)#:~:text=The%20cd%20command%2C%20also%20known,shell%20scripts%20and%20batch%20files.), for example. In the working directory, clone `PhyNEST` github wiki locally by typing:
 
 ```
 git clone https://github.com/sungsik-kong/PhyNEST.jl.wiki.git
