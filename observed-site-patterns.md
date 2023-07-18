@@ -1,6 +1,6 @@
 ## Observed quartet site pattern frequencies
 
-The observed quartet site pattern frequencies can be presented in a tabular format using the function `show_sp(arg)`. The one and only mandatory `arg` is the object created using `readPhylip(args)`. In the previous page, we named the object as `phylip_data`, for example:
+The observed quartet site pattern frequencies can be presented in a tabular format using the function `show_sp(arg)`. The one and only mandatory `arg` is the object created using `readPhylip(args)`. Using the name we assigned in the previous page, `phylip_data`, `show_sp(arg)` can be executed using the command:
 
 ```@julia
 julia> df=show_sp(phylip_data)
