@@ -65,11 +65,11 @@ Please do the following tasks:
     <summary> <b>See a suggestion</b> </summary>
       
       ```@julia
-      julia> stat,start_topology_upd=do_optimization(start_topology,data)
+      julia> stats,start_topology_upd=do_optimization(start_topology,data)
       ```
       It took about 3 seconds to finish and I got `1.2042195993374506e8` for the composite likelihood of the starting tree. 
       ```@julia
-      julia> stat.minimum
+      julia> stats.minimum
       1.2042195993374506e8
       ```
     </details>
