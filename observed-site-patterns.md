@@ -66,4 +66,4 @@ Each site pattern has the heading (i.e., AAAA, AAAB, AABA ...). At a given site 
 
 For example, the integer under the column `AAAA` represents the number of sites where the four taxa in the quartet had identical nucleotide states (i.e., AAAA, CCCC, GGGG, or TTTT). Similarly, the integer under the column `AAAB` represents the number of sites where the first three taxa in the quartet share the same nucleotide that is different from the nucleotide observed in the fourth taxa (i.e., AAAC, AAAT, AAAG, CCCA, CCCT, CCCG, ..., etc.). Thus, the sum of the 15 integers in a row is equal to the length of the alignment.
 
-The full table can be stored locally if `writecsv=true` when using `readPhylip(args)`. The full table can be printed on screen using the function `show(df, allrows=true)` after loading the `julia` package `CSV`.
+The full table can be stored locally if the optional argument `writecsv=true` was used when using `readPhylip(args)`. The full table can be also printed on screen using the function `show(df, allrows=true)` after loading the `julia` package `CSV`.
