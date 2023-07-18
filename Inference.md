@@ -1,6 +1,6 @@
 ## Composite likelihood of a fixed topology
 
-`PhyNEST` extends the composite likelihood (sometimes referred to as *pseudolikelihood*) function for trees proposed in [Peng et al. (2022)](https://doi.org/10.1093/bioinformatics/btac679) and see [Kong et al. (2022)](https://www.biorxiv.org/content/10.1101/2022.11.14.516468v1) for details. Below, we demonstrate obtaining the composite likelihood of a fixed topology by optimizing a set of relevant parameters (i.e., node ages $\tau$, inheritance parameter $\gamma$, and population size parameter $\theta$).
+`PhyNEST` extends the composite likelihood (sometimes referred to as *pseudolikelihood*) function for trees proposed in [Peng et al. (2022)](https://doi.org/10.1093/bioinformatics/btac679) and see [Kong et al. (2022)](https://www.biorxiv.org/content/10.1101/2022.11.14.516468v1) for details. Below, we demonstrate obtaining the composite likelihood of a fixed topology by optimizing a set of relevant parameters (i.e., node ages $\tau$, inheritance probability $\gamma$, and population size parameter $\theta$).
 
 <!---
 Briefly, an *n*-taxon phylogenetic network is decomposed into a set of quartets (and quarnets) that includes all possible choices of four taxa. 
