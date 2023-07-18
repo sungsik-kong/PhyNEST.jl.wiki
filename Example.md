@@ -2,7 +2,7 @@
 
 An example PHYLIP sequence alignment is located in `PhyNEST.jl.wiki/example-data` with the file name `sample_n5h1.phy`. This is a simulated dataset that contains five sequences, including an outgroup. Each sequence represents a discrete species and are named as `outgroup`, `species_1`, `species_2`, `species_3`, and `species_4`. The alignment is 1 million base pairs (bp) long, composed of 4000 loci, each of which is 250 bp long. 
 
-Take a look at the first line of the alignment by typing:
+Take a look at the dimensionality of the data by printing the first line of the alignment:
 ```
 $ head -n1 sample_n5h1.phy
 5 1000000
