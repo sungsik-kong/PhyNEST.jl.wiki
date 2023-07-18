@@ -18,10 +18,10 @@ The workshop covers steps to go from parsing input sequence alignment to estimat
 
 - In [`julia`](https://julialang.org), install [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl). 
     - First, load [`Pkg`](https://docs.julialang.org/en/v1/stdlib/Pkg/), [`julia`](https://julialang.org)'s built-in package manager (command: `using Pkg`)
-    - Then, install [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (`Pkg.add("PhyNEST")`)
-    - Load [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (`using PhyNEST`)
-    - Check the installed version of [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (`Pkg.status("PhyNEST")`), just to make sure it is installed correctly
-    - Close [`julia`](https://julialang.org) (`exit()`)
+    - Then, install [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (command: `Pkg.add("PhyNEST")`)
+    - Load [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (command: `using PhyNEST`)
+    - Check the installed version of [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (command: `Pkg.status("PhyNEST")`), just to make sure it is installed correctly
+    - Close [`julia`](https://julialang.org) (command: `exit()`)
 
     <!---
     > fyi: [`julia`](https://julialang.org) can be closed by typing `exit()`.
