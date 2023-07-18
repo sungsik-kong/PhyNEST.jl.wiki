@@ -27,7 +27,7 @@ Function `readPhylip(args)` (`args` means arguments) parses the input alignment 
 
 ## Task
 <!---:question: --->
-Let's say we want to use the function `readPhylip(args)` to parse the input alignment `sample_n5h1.phy` located in `PhyNEST.jl.wiki/example-data` and name the data object as `phylip_data`. Using the optional arguments, we disallow visualizing the progress bar, and create `.ckp` and `.csv` file upon completion, where the `.csv` file will have the name `sample_n5h1.csv`. Can you guess the command?
+Let's say we want to use the function `readPhylip(args)` to parse the input alignment `sample_n5h1.phy` located in `PhyNEST.jl.wiki/example-data` and name the data object as `phylip_data`. Using the optional arguments, we disallow visualizing the progress bar, and create `.ckp` and `.csv` files upon completion, where the `.csv` file will have the name `sample_n5h1.csv`. Can you guess the command?
 
 <details>
 <summary> <b>Click here to see the command</b> </summary>
