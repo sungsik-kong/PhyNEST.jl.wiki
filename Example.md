@@ -4,7 +4,7 @@ An example PHYLIP sequence alignment is located in `PhyNEST.jl.wiki/example-data
 
 Take a look at the dimensionality of the data by printing the first line of the alignment:
 ```
-$ head -n1 sample_n5h1.phy
+head -n1 sample_n5h1.phy
 5 1000000
 ```
 
