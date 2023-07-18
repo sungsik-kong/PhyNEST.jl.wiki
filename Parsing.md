@@ -58,3 +58,5 @@ Try `show_sp()` function to see all quartet site patterns.
 </details>
 
 Now, we have parsed the input sequence alignment and computed observed quartet site pattern frequencies. But what does this mean?
+
+Next: [Parsing input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/parsing)
