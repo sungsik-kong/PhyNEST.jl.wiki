@@ -84,7 +84,7 @@ Please do the following tasks:
     <summary> <b>See a suggestion</b> </summary>
             
       ```@julia
-      network=phyne!(start_topology,data,"Callithrix_jacchus",do_hill_climbing=true,hmax=1,outfile="monkey_tree",number_of_runs=1)
+      julia> network=phyne!(start_topology,data,"Callithrix_jacchus",do_hill_climbing=true,hmax=1,outfile="monkey_tree",number_of_runs=1)
       ```
     </details>
    
