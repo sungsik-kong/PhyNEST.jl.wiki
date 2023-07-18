@@ -83,6 +83,6 @@ julia> stats.minimum
 4.7413446340573225e6
 ```
 
-You can learn more [here](http://julianlsolvers.github.io/Optim.jl/v0.9.3/user/minimization/) for other information stored in `stats`.
+You can learn more [here](http://julianlsolvers.github.io/Optim.jl/v0.9.3/user/minimization/) about other information stored in `stats`.
 
 Next: [Pre-requisite](https://github.com/sungsik-kong/PhyNEST.jl/wiki/prerequisite)
