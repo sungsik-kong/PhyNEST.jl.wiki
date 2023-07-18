@@ -28,3 +28,5 @@ species_3 AGCCTCGCTAGCGCTTGCTTGCTCCCGCAC
 Multiple sequence alignment in a sequential PHYLIP format contains two sections: (1) a header (line 1) that describes the dimensions of the alignment (i.e., number of sequences and sequence length of the alignment) and (2) multiple sequence alignment itself (line 2 and onward).
 
 :bangbang: `PhyNEST` requires the input alignment to contain *four or more* sequences. `PhyNEST` further assumes that each line in the input alignment (except for the first line) only contains sequence name and the sequence. Sequence name should *not contain any space*. Also, the sequence name and the corresponding sequence is separated by a *single tab or a space*.
+
+Next: [Example input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/example)
