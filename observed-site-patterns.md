@@ -60,7 +60,7 @@ julia> df=show_sp(phylipdata)
 
 </details>
 
-Typically, *n* is large and `show_sp(arg)` will print the truncated table. The truncated table is often sufficient when the goal is to quickly check if `readPhylip(args)` has parsed the alignment properly. However, the full table may be useful if a user plans to conduct other analysis using the observed quartet site pattern frequencies like Patterson's *D*-statistic, for instance.
+Typically, `n` is large and `show_sp(arg)` will print the truncated table. The truncated table is often sufficient when the goal is to quickly check if `readPhylip(args)` has parsed the alignment properly. However, the full table may be useful if a user plans to conduct other analysis using the observed quartet site pattern frequencies like Patterson's *D*-statistic, for instance.
 
 Each site pattern has the heading (i.e., AAAA, AAAB, AABA ...). At a given site in an alignment, any one of the four nucleotide states can be assigned to a taxon. This results in 256 possible quartet site patterns, which can be generalized into 15 patterns under the Jukes-Cantor model as shown in [Chifman and Kubatko (2015)](https://www.sciencedirect.com/science/article/abs/pii/S0022519315001095).
 
