@@ -17,7 +17,7 @@ Function `readPhylip(args)` (`args` means arguments) parses the input alignment 
     - The boolean argument `showProgress` visualizes the process of data parsing and estimated remaining time. `showProgress=true` by default.
 
 - `checkpoint=true/false`
-    - The boolean argument `checkpoint` creates a `.ckp` file in the working directory upon the completion of the data parsing. This file will have the same name as the input alignment file with an extension `.ckp`. By default, `checkpoint=false`. See [here](https://github.com/sungsik-kong/PhyNEST.jl/wiki/checkpoint) for more information about the `.ckp` file.
+    - The boolean argument `checkpoint` creates a `.ckp` file in the working directory upon the completion of the data parsing. This file will have the same name as the input alignment file with an extension `.ckp`. By default, `checkpoint=false`. See [here](https://github.com/sungsik-kong/PhyNEST.jl/wiki/checkpoint) for more information about checkpointing.
 
 - `writecsv=true/false`
     - The boolean argument `writecsv` creates a `.csv` file in the working directory upon the completion of the data parsing. This `.csv` file contains observed site pattern frequencies extracted from the data for every quartet. `writecsv=false` by default.
