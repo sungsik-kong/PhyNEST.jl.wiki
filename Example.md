@@ -34,3 +34,5 @@ Preprint available online on BioRxiv at https://doi.org/10.1101/2022.11.14.51646
 ```
 
 </details>
+
+Next: [Parsing input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/parsing)
