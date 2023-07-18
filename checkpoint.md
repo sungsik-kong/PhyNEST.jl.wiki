@@ -4,7 +4,7 @@ Parsing the input alignment using `readPhylip(args)` is typically efficient, how
 
 The checkpoint `.ckp` file is optionally created when parsing the input sequence alignment using `readPhylip(args)`. Using the function `readCheckpoint(arg)`, we can back-transform the `.ckp` file to the data object. The one and only mandatory argument is the `.ckp` file.
 
-Using the `sample_n5h1.phy.ckp` file created in the previous task, it only took 0.001698 seconds to back-transform the `sample_n5h1.phy.ckp` into the data object, which originally took 26.123 seconds using `readPhylip(args)`.
+Using the `sample_n5h1.phy.ckp` file created in the previous task, it only took 0.001698 seconds to back-transform the `sample_n5h1.phy.ckp` into the data object on my machine, which originally took 26.123 seconds using `readPhylip(args)`.
 
 ```@julia
 julia> @time phylipdata=readCheckPoint("sample_n5h1.phy.ckp")
