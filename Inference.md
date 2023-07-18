@@ -76,10 +76,13 @@ julia> stats,topology_1=do_optimization(topology_0,phylipdata)
 
 </details>
 
-The `stats` portion of `do_optimization` outputs may not be interest for the majority of users. However, it contains some useful information. The composite likelihood score, for instance, which stored in `stats.minimum`. See below for an example and if you are interested learn more, see [here](http://julianlsolvers.github.io/Optim.jl/v0.9.3/user/minimization/) for other information stored in `stats`.
+The `stats` portion of `do_optimization` outputs may not be interest for the majority of users. However, it contains some useful information. The composite likelihood score, for instance, is stored in `stats.minimum`. 
 
 ```@julia
 julia> stats.minimum
 4.7413446340573225e6
 ```
 
+You can learn more, see [here](http://julianlsolvers.github.io/Optim.jl/v0.9.3/user/minimization/) for other information stored in `stats`.
+
+Next: [Pre-requisite](https://github.com/sungsik-kong/PhyNEST.jl/wiki/prerequisite)
