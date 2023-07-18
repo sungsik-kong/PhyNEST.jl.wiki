@@ -12,7 +12,7 @@ we need to specify a topology. A network topology is typically represented in an
 
 
 
-We are going to assume the input sequence alignment data has been parsed following [Parsing input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/parsing) page. Now, the topology that we are interested in should be specified in a Newick (for trees) or an extended Newick format using the function [`readTopology(args)`](https://crsl4.github.io/PhyloNetworks.jl/latest/lib/public/#PhyloNetworks.readTopology). Note the names of taxa in the tree must also be present in the input alignment. Below, we specify a simple five taxon network with a single hybridization and name it as `topology_0`: 
+We are going to assume the input sequence alignment data has been parsed following [Parsing input data](https://github.com/sungsik-kong/PhyNEST.jl/wiki/parsing) page. Now, the topology that we are interested in should be specified in a Newick (for trees) or an extended Newick (for networks) format using the function [`readTopology(args)`](https://crsl4.github.io/PhyloNetworks.jl/latest/lib/public/#PhyloNetworks.readTopology). Note the names of taxa in the tree must also be present in the input alignment. Below, we specify a simple five taxon network with a single hybridization and name it as `topology_0`: 
 
 ```@julia 
 julia> topology_0=readTopology("(outgroup,(species_4,((species_1,(species_2)#H6:::0.5),(species_3,#H6:::0.5))));")
