@@ -42,7 +42,7 @@ The workshop covers steps to go from parsing input sequence alignment to estimat
 (Alternatively, another [`julia`](https://julialang.org) package [`PhyloPlot`](https://github.com/cecileane/PhyloPlots.jl) that displays phylogenetic networks and trees can be used.)
 --->
 
-## References
+## Citation
 Sungsik Kong, David Swofford, and Laura Kubatko (2022) Inference of Phylogenetic Networks from Sequence Data using Composite Likelihood. Preprint available online on *BioRxiv* at [https://doi.org/10.1101/2022.11.14.516468](https://doi.org/10.1101/2022.11.14.516468).
 
 ## Getting help
