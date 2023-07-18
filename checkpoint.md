@@ -26,3 +26,5 @@ Try `show_sp()` function to see all quartet site patterns.
 ```
 
 </details>
+
+Next: [Inference](https://github.com/sungsik-kong/PhyNEST.jl/wiki/inference)
