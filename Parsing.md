@@ -8,7 +8,7 @@ Function `readPhylip(args)` (`args` means arguments) parses the input alignment 
 - The file name of the sequence alignment. For example,
 
 ```@julia
-    julia> phylip_data = readPhylip("sample_n5h1.phy")
+    julia> phylip_data = readPhylip("filename.phy")
 ```
 
 ### Optional arguments
