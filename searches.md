@@ -102,10 +102,10 @@ tip labels: outgroup, species_4, species_1, species_2, ...
 
 ## Simulated annealing
 
-When running `phyne!(args)`, simulated annealing can be selected as a searching strategy by setting the optional argument `do_hill_climbing=false`, as shown in the command below. Just like in hill climbing, three mandatory arguments are required: the starting topology, data, and the outgroup taxon. We are going to name the final network from this analysis as `net`.
+When running `phyne!(args)`, simulated annealing can be selected as a searching strategy by setting the optional argument `do_hill_climbing=false`, as shown in the command below. Just like in hill climbing, three mandatory arguments are required: the starting topology, data, and the outgroup taxon. We are going to name the final network from this analysis as `net1`.
 
 ```@julia
-net1=phyne!(random_starting_topology,phylipdata,"outgroup",do_hill_climbing=false)
+net1=phyne!(random_starting_topology,phylip_data,"outgroup",do_hill_climbing=false)
 ```
 
 <!---
@@ -130,7 +130,7 @@ Output file store path: /Users/khaosan/Dropbox/PhyNEST.jl.wiki/example-data
 The number of processors for this analysis: 1
 ```
 
-In contrast to the hill climbing analysis, the simulated annealing conducts the required initial burn-in to compute the maximum change in the composite likelihood that can be made in a single step. See [Kong et al. (2022)](doi.org/10.1101/2022.11.14.516468) for details. The number of steps to be made in the burn-in period can be modified using the optional argument `number_of_burn_in` which is set to 25 by default.
+In contrast to the hill climbing analysis, the simulated annealing conducts initial burn-in to compute the maximum change in the composite likelihood that can be made in a single step. See [Kong et al. (2022)](https://www.biorxiv.org/content/10.1101/2022.11.14.516468v1) for detail. The number of steps to be made in the burn-in period can be modified using the optional argument `number_of_burn_in` which is set to 25 by default.
 
 ```@julia
 (1/10) Searching for the best network using the simulated annealing algorithm, 2023-07-01 16:56:26.756
