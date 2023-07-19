@@ -77,7 +77,7 @@ tip labels: outgroup, species_4, species_1, species_3, ...
 
 </details>
 
-Now we can use `estimated_starting_tree` as the starting topology. We are going to discuss how to interpret the result of the independent run in the following section. 
+Now we can use `estimated_starting_tree` as the starting topology for our network analysis. We are going to discuss how to interpret the result of the independent run in the following section. 
 
 ## Sequence alignment
 
