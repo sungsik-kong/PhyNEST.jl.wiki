@@ -90,7 +90,7 @@ Please do the following tasks:
    
 - Above step should take about <10 minutes to complete. If you are short of time, file `monkey_tree_full.out` in `/example-data` contains the final output file for this analysis conducted previously. You can use this file to move on to the next task.
 
-- Visualize the best network estimated with `DendroScope`.
+- Visualize the best network estimated using `DendroScope`.
   - <details>
     <summary> <b>See a suggestion</b> </summary>
             

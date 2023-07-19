@@ -1,7 +1,7 @@
 Function `phyne!(args)` in `PhyNEST` performs the network inference. A user is given a choice of two network space searching strategies: hill climbing and simulated annealing. To initiate the network inference, `phyne!(args)` requires three mandatory arguments:
 
-- Starting topology (read in using `readTopology(arg)`; see [here](https://github.com/sungsik-kong/PhyNEST.jl/wiki/inference))
-- Sequence alignment (parsed using `readPhylip(arg)`; see [here](https://github.com/sungsik-kong/PhyNEST.jl/wiki/parsing))
+- Starting topology (read in using `readTopology(args)`; see [here](https://github.com/sungsik-kong/PhyNEST.jl/wiki/inference))
+- Sequence alignment (parsed using `readPhylip(args)`; see [here](https://github.com/sungsik-kong/PhyNEST.jl/wiki/parsing))
 - An outgroup taxon
 
 Below, we present some suggestions when executing `phyne!(args)`. In particular, we discuss how to get a starting topology and how to select the expected number of hybridization events in the final network (using the optional argument `hmax`).
@@ -9,7 +9,7 @@ Below, we present some suggestions when executing `phyne!(args)`. In particular,
 ## Starting topology
 ### Random topology
 
-A network search can be initiated using a star tree or a randomly generated topology. Using a random starting topology is not recommended because it potentially increases the risk of becoming stuck at the local optimum (particularly when using the hill climbing strategy) and can take longer to finish the analysis. Below we specified `random_starting_topology`, a completely unresolved star tree, for the five species in `sample_n5h1.phy`.
+A network search can be initiated using a star tree or a randomly generated topology. Using a random starting topology is not recommended because it potentially increases the risk of becoming stuck at the local optimum (particularly when using the hill climbing strategy) and can take longer to finish the analysis. Below we specified `random_starting_topology`, as an example, a completely unresolved star tree, for the five species in `sample_n5h1.phy`.
 
 ```@julia
 julia> random_starting_topology=readTopology("(outgroup,species_1,species_2,species_3,species_4);")
