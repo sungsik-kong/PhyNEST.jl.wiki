@@ -91,7 +91,7 @@ A single outgroup needs to be specified. It must be present in both starting top
 
 ## Number of hybridization
 
-By default, `phyne!(args)` assumes there is a single hybridization event in the final network. The number of hybridization events can be modified by altering the optional parameter `hmax`. While `hmax` must be specified in prior to the analysis, there is no good way to get this in prior to the analysis. However, the upper bound of `hmax` in `PhyNEST` can be calculated using $\lfloor\frac{n-1}{2}\rfloor$, where $n$ is the number of ingroup taxa.
+By default, `phyne!(args)` assumes there is a single hybridization event in the final network (i.e., `hmax=1`). The number of hybridization events can be modified by altering the optional parameter `hmax`. While `hmax` must be specified in prior to the analysis, there is no good way to get this in prior to the analysis. However, the upper bound of `hmax` in `PhyNEST` can be calculated using $\lfloor\frac{n-1}{2}\rfloor$, where $n$ is the number of ingroup taxa.
 
 If possible, it is recommended to conduct multiple network analysis from `hmax=1` to `hmax=z` where `z` is the upper bound of `hmax`. Then, one can observe the pattern of the composite likelihood improvement for the networks estimated for each `hmax`. See [here](https://github.com/crsl4/PhyloNetworks.jl/wiki/Choice-of-number-of-hybridizations) for detail.
 
