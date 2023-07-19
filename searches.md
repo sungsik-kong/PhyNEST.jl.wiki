@@ -76,7 +76,7 @@ possibly because there was no more move to make.
 (1/10) Composite likelihood of the estimated topology in this run: 4.79908686476507e6
 ```
 
-At the end of the analysis, `phyne!(args)` summarizes the network estimated at each independent run followed by the best network estimated throughout all runs. The final network is also stored in `.out` file that is created upon the completion of the analysis.
+At the end of the analysis, `phyne!(args)` summarizes the network estimated at each independent run followed by the best network estimated throughout all runs. The best network is also stored in `.out` file that is created upon the completion of the analysis.
 
 ```@julia
 -----Summary of the networks found
