@@ -205,5 +205,5 @@ In the below example, we load the package [`Distributed`](https://docs.julialang
 ```@julia
 julia> using Distributed
 julia> addprocs(8)
-julia> net1=phyne!(random_starting_topology,phylipdata,"outgroup",do_hill_climbing=false)
+julia> net1=phyne!(random_starting_topology,phylip_data,"outgroup",do_hill_climbing=false)
 ```
