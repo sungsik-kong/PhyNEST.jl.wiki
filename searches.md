@@ -1,3 +1,5 @@
+## Network analysis using `phyne!`
+
 `PhyNEST` can search the network space using one of two strategies: hill climbing and simulated annealing. In brief, hill climbing would complete the analysis quicker but has a risk of becoming stuck at the local optimum; whereas simulated annealing searches the network space much more exhaustively, but can take longer to finish.
 
 As demonstrated in [Pre-requisite](https://github.com/sungsik-kong/PhyNEST.jl/wiki/prerequisite), `phyne!(args)` requires three mandatory arguments: the starting topology, data, and the outgroup. In the following section, we conduct the network analysis using either strategy and go through how to interpret the output.
