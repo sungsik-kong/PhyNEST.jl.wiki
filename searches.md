@@ -38,7 +38,7 @@ In `phyne!(args)`, hill climbing is selected by default. A network analysis can 
 julia> net1=phyne!(random_starting_topology,phylip_data,"outgroup")
 ```
 
-As the analysis begins, something similar to the following is printed on screen. This  includes useful information about the analysis including time of the analysis start, dataset size, selected searching strategy, specified starting topology, some preset settings, and so on.
+As the analysis begins, something similar to the following is printed on screen. This  includes some useful information about the analysis (e.g., time of the analysis start, dataset size, selected searching strategy, specified starting topology, some preset settings, and so on).
 
 ```@julia
 julia> net1=phyne!(random_starting_topology,phylip_data,"outgroup")
