@@ -35,13 +35,13 @@ phyne!(starting_topology::HybridNetwork,p::Phylip,outgroup::String;
 In `phyne!(args)`, hill climbing is selected by default. A network analysis can be started using a command as simple as the one shown below. We are going to name the final network from this analysis as `net1`
 
 ```@julia
-julia> net1=phyne!(random_starting_topology,phylipdata,"outgroup")
+julia> net1=phyne!(random_starting_topology,phylip_data,"outgroup")
 ```
 
 As the analysis begins, something similar to the following is printed on screen. This  includes useful information about the analysis including time of the analysis start, dataset size, selected searching strategy, specified starting topology, some preset settings, and so on.
 
 ```@julia
-julia> net1=phyne!(random_starting_topology,phylipdata,"outgroup")
+julia> net1=phyne!(random_starting_topology,phylip_data,"outgroup")
 PhyNEST: Phylogenetic Network Estimation using SiTe patterns
 Analysis start: 2023-07-01 at 16:48:52
 Input sequence file: sample_n5h1.phy
