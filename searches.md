@@ -200,7 +200,7 @@ julia> length(Sys.cpu_info())
 8
 ```
 
-In the below example, we loaded the package [`Distributed`](https://docs.julialang.org/en/v1/stdlib/Distributed/#man-distributed) (may need to install this package), launched 10 worker processes (this value would vary depending on machine), and conducted the network analysis. Note the `.log` file will be much simplified when the analysis is parallelized.
+In the below example, we load the package [`Distributed`](https://docs.julialang.org/en/v1/stdlib/Distributed/#man-distributed) (may need to install this package), launch 8 worker processes (this value would vary depending on machine), and conduct the network analysis. Note the `.log` file will be much simplified when the analysis is parallelized.
 
 ```@julia
 julia> using Distributed
