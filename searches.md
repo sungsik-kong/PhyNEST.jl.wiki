@@ -191,7 +191,7 @@ Best topology: (outgroup:9.873012622501722,(species_4:4.978556373146908,((specie
 
 ## Parallelization
 
-Simulated annealing traverses the network space much more exhaustively than hill climbing. Unfortunately, this means that it would require longer time to complete the analysis. We recommend, if possible, to parallelize each independent run when using the simulated annealing strategy (or hill climbing, too). This can be done very simply by using the `julia` package [`Distributed`](https://docs.julialang.org/en/v1/stdlib/Distributed/#man-distributed):
+Since simulated annealing traverses the network space much more exhaustively than hill climbing, it would require longer time to complete the analysis. We recommend, if possible, to parallelize each independent run when using the simulated annealing strategy (or hill climbing, too). This can be done very simply by using the `julia` package [`Distributed`](https://docs.julialang.org/en/v1/stdlib/Distributed/#man-distributed):
 
 To obtain the number of cores available in `julia` in prior to the parallelization, the following can be done, for example.
 
