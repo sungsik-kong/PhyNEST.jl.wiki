@@ -138,7 +138,7 @@ Running 25 burn ins...
 Burn in complete. At most -log likelihood value can change 334460.5637747077 at a single step.
 ```
 
-Once the initial burn-in is complete, the network search begins. At the end of each independent run, a list of the best networks visited during the search will be printed. The number of best networks ($k$) to be printed is set as 10 by default, and can be modified using the optional argument `k`. Then, a summary of network search at the particular run will be printed.
+Once the initial burn-in is complete, the network search begins. At the end of each independent run, a list of the best networks visited during the search will be printed. The number of best networks ($k$) to be printed is set as 10 by default, and can be modified using the optional argument `k`. At the end of each independent run, a summary of network search is printed.
 
 ```@julia
 Showing 10 best topologies found in this run:
