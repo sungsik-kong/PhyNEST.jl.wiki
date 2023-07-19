@@ -81,7 +81,7 @@ Now we can use `estimated_starting_tree` as the starting topology for our networ
 
 ## Sequence alignment
 
-An input sequence alignment can be parsed using the function `readPhylip(args)` and stored in the `PHYLIP` object as shown [here](https://github.com/sungsik-kong/PhyNEST.jl/wiki/parsing). 
+An input sequence alignment can be parsed using the function `readPhylip(args)` and stored as a `PHYLIP` object as shown [here](https://github.com/sungsik-kong/PhyNEST.jl/wiki/parsing). 
 
 
 ## Outgroup
