@@ -2,7 +2,7 @@
 
 `PhyNEST` can search the network space using one of two strategies: hill climbing and simulated annealing. In brief, hill climbing would complete the analysis quicker but has a risk of becoming stuck at the local optimum; whereas simulated annealing searches the network space much more exhaustively, but can take longer to finish.
 
-As demonstrated in [Prerequisite](https://github.com/sungsik-kong/PhyNEST.jl/wiki/prerequisite), `phyne!(args)` requires three mandatory arguments: the starting topology, data, and the outgroup. In the following section, we conduct the network analysis using either strategy and go through how to interpret the output.
+As demonstrated in [Prerequisite](https://github.com/sungsik-kong/PhyNEST.jl/wiki/prerequisite), `phyne!(args)` requires three mandatory arguments: the starting topology, data, and the outgroup. In the following section, we conduct the network analysis using one of the two strategies and go through how to interpret the output.
 
 <!---
 Function `phyne!(args)` is the main function of the package `PhyNEST` that conducts the network analysis. As mentioned previously, the mandatory arguments are the starting topology, quartet site pattern frequencies stored in the `PHYLIP` object, and name of the outgroup.
