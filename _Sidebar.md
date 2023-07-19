@@ -5,7 +5,7 @@
     * [Observed site patterns](https://github.com/sungsik-kong/PhyNEST.jl/wiki/observed-site-patterns)
     * [Checkpointing](https://github.com/sungsik-kong/PhyNEST.jl/wiki/checkpoint)
 3. [Inference](https://github.com/sungsik-kong/PhyNEST.jl/wiki/inference)
-    * [Pre-requisite](https://github.com/sungsik-kong/PhyNEST.jl/wiki/prerequisite)
+    * [Prerequisite](https://github.com/sungsik-kong/PhyNEST.jl/wiki/prerequisite)
     * [Network analysis using `phyne!`](https://github.com/sungsik-kong/PhyNEST.jl/wiki/searches)
 4. [Output](https://github.com/sungsik-kong/PhyNEST.jl/wiki/output)
 5. [Empirical example: Primate dataset](https://github.com/sungsik-kong/PhyNEST.jl/wiki/empirical)
