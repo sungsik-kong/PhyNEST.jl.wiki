@@ -95,6 +95,6 @@ By default, `phyne!(args)` assumes there is a single hybridization event in the 
 
 If possible, it is recommended to conduct multiple network analysis from `hmax=1` to `hmax=z` where `z` is the upper bound of `hmax`. Then, one can observe the pattern of the composite likelihood improvement for the networks estimated for each `hmax`. See [here](https://github.com/crsl4/PhyloNetworks.jl/wiki/Choice-of-number-of-hybridizations) for detail.
 
-Alternatively, one can observe $\gamma$ values in the estimated network for each `hmax`. For example, if the true `hmax=z` and the network was estimated for `hmax=z+1`, it is expected that one of the reticulations would have $\gamma$ value very close to 1. Then, the final network with `hmax=z` can be reported. Indeed, this is somewhat qualitative and involves a bit of subjectivity. 
+Alternatively, one can observe the estimated \gamma$ values in the network for each `hmax`. For example, if the true `hmax=z` and the network was estimated for `hmax=z+1`, it is expected that one of the reticulations would have $\gamma$ value very close to 1. Then, the final network with `hmax=z` can be reported. Indeed, this is somewhat qualitative and involves a bit of subjectivity. 
 
 Next: [Network analysis using `phyne!`](https://github.com/sungsik-kong/PhyNEST.jl/wiki/searches)
