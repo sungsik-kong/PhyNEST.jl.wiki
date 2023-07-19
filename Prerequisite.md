@@ -19,7 +19,7 @@ julia> random_starting_topology=readTopology("(outgroup,species_1,species_2,spec
 
 A good way to obtain a starting topology is by estimating a species tree using a reliable phylogenetic tree inference method. For example, [`SVDQuartets`](https://www.asc.ohio-state.edu/kubatko.2/software/SVDquartets/) is a good option since it also directly takes the sequence alignment as an input and can estimate a species tree very quickly and accurately.
 
-Alternatively, a user can estimate a tree using `phyne!(args)` by setting the optional argument `hmax=0`. Again, `hmax` specifies the expected number of hybridization events in the final network. However, a starting topology still needs to be specified in this case. We may have no other good option but use a random topology. Below we show an example of estimating a species tree topology. 
+Alternatively, a user can estimate a tree using `phyne!(args)` by setting the optional argument `hmax=0`. Again, `hmax` specifies the expected number of hybridization events in the final network, and it will estimate a tree when `hmax=0`. However, a starting topology still needs to be specified in this case. We may have no other good option but use a random topology. Below we show an example of estimating a species tree topology. 
 
 If the ultimate goal is to estimate a network with `hmax=<1`, estimating the starting tree topology can be ended early and prematurely by setting another optional argument, `number_of_runs`, to a small value. We set it as 1 in the example below. We name the estimated topology as `estimated_starting_tree`. 
 
