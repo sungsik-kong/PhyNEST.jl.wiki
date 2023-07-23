@@ -45,7 +45,7 @@ julia> stats,topology_1=do_optimization(topology_0,phylip_data)
 <summary> <b>Click here to see the output</b> </summary>
 
    ```@julia
-   julia> stats,topology_1=do_optimization(topology_0,phylipdata)
+   julia> stats,topology_1=do_optimization(topology_0,phylip_data)
    ( * Status: success
 
    * Candidate solution
