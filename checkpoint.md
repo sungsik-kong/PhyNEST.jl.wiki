@@ -14,7 +14,7 @@ julia> @time phylipdata=readCheckPoint("sample_n5h1.phy.ckp")
 <summary> <b>Click here to see the output</b> </summary>
 
 ```@julia
-julia> @time phylipdata=readCheckPoint("sample_n5h1.phy.ckp")
+julia> @time phylip_data=readCheckPoint("sample_n5h1.phy.ckp")
   0.001698 seconds (5.84 k allocations: 490.103 KiB)
 Summary of Phylip File
 Parsing the file [sample_n5h1.phy] took 26.123 seconds.
