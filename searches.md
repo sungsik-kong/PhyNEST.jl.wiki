@@ -200,10 +200,11 @@ julia> length(Sys.cpu_info())
 8
 ```
 
-In the below example, we load the package [`Distributed`](https://docs.julialang.org/en/v1/stdlib/Distributed/#man-distributed) (may need to install this package), launch 8 worker processes (this value would vary depending on machine), and conduct the network analysis. Note the `.log` file will be much simplified when the analysis is parallelized.
+In the below example, we load the package [`Distributed`](https://docs.julialang.org/en/v1/stdlib/Distributed/#man-distributed) (may need to install this package), launch 8 worker processors (this value would vary depending on machine), load `PhyNEST` on each processor, and conduct the network analysis. Note the `.log` file will be much simplified when the analysis is parallelized.
 
 ```@julia
 julia> using Distributed
 julia> addprocs(8)
+julia> @everywhere using PhyNEST
 julia> net1=phyne!(random_starting_topology,phylip_data,"outgroup",do_hill_climbing=false)
 ```
