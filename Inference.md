@@ -38,7 +38,7 @@ There are two mandatory arguments, which are the topology and the data. There ar
 --->
 
 ```@julia
-julia> stats,topology_1=do_optimization(topology_0,phylipdata)
+julia> stats,topology_1=do_optimization(topology_0,phylip_data)
 ```
 
 <details>
