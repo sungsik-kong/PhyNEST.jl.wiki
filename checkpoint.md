@@ -7,7 +7,7 @@ The checkpoint `.ckp` file is optionally created when parsing the input sequence
 Using the `sample_n5h1.phy.ckp` file created in the previous task, it only took 0.001698 seconds to back-transform the `sample_n5h1.phy.ckp` into the data object on my machine, which originally took 26.123 seconds using `readPhylip(args)`.
 
 ```@julia
-julia> @time phylipdata=readCheckPoint("sample_n5h1.phy.ckp")
+julia> @time phylip_data=readCheckPoint("sample_n5h1.phy.ckp")
 ```
 
 <details>
