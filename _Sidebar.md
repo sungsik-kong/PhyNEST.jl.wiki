@@ -9,3 +9,4 @@
     * [Network analysis using `phyne!`](https://github.com/sungsik-kong/PhyNEST.jl/wiki/searches)
 4. [Output](https://github.com/sungsik-kong/PhyNEST.jl/wiki/output)
 5. [Empirical example: Primate dataset](https://github.com/sungsik-kong/PhyNEST.jl/wiki/empirical)
+6. [Other useful functions](https://github.com/sungsik-kong/PhyNEST.jl/wiki/misc)
