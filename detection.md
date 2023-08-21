@@ -4,7 +4,7 @@ hahaha hohoh
 
 Intro
 
-```
+```@julia
 Dstat 
 1. sig
 2. showall
@@ -12,7 +12,7 @@ Dstat
 
 explain res
 
-```
+```@julia
 save csv
 ```
 
@@ -22,7 +22,7 @@ introduce the widget weave
 
 Intro
 
-```
+```@julia
 HyDe 
 1. sig
 2. showall
@@ -32,11 +32,11 @@ explain res
 
 mapfile
 
-```
+``````@julia
 mapfile
 ```
 
-```
+```@julia
 HyDe with map
 1. sig
 2. showall
@@ -44,6 +44,6 @@ HyDe with map
 
 explain res
 
-```
+```@julia
 save csv
 ```
