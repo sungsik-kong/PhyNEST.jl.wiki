@@ -4,6 +4,7 @@ Patterson's *D*-statistic, also known as the ABBA-BABA test, is a commonly used 
 
 In `PhyNEST`, the *D*-statistic can be executed using the function `Dstat`. The mandatory input arguments are the `Phylip` object that contains the site pattern frequency information of the alignment parsed using the function `readPhylip` and the name of the outgroup taxa. By default (the optional argument `display_all=false`), `Dstat` will only show significant tests; whereas by setting `display_all=true`, `Dstat` will display the results for every combination of four taxa in the alignment.
 
+
 ```@julia
 julia> p=readPhylip("sample_n5h1.txt")
 Progress:
@@ -31,8 +32,12 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
    6 │ 5         2       1       4        2069  23703  0.839438  134.761       0.0  *
    7 │ 5         3       2       1        1991   8057  0.603702   60.5149      0.0  *
    8 │ 5         1       2       3        1991   8005  0.601641   60.152       0.0  *
-   
-   
+
+```
+
+<details>
+<summary> <b>Click here to see the full output</b> </summary>
+```@julia
 julia> Dstat(p,"5",display_all=true)
 Tip: if neccessary, use function showallDF(df) to see all the rows.
 24×10 DataFrame
@@ -64,8 +69,11 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
   23 │ 5         2       3       1        8005   8057   0.00323745     0.410302  0.340792
   24 │ 5         2       1       3        8057   8005  -0.00323745    -0.410302  0.659208
 ```
+</details>
 
-A dataframe that has 10 columns is displayed at the end of each run. First four columns are the four taxa included in the test, followed by two columns that represents the frequencies of `ABAB` and `ABBA` site patterns for the four taxa. The subsequent three columns represents test results, in the order of `D-statistic`, `Z-scare`, and `P-value`. Using the $\alpha$ level that is set as 0.05 by default (optional argument `pval=0.05`), the significant test will have `*` at the last column.
+A `dataframe` that has 10 columns is displayed at the end of each run. First four columns are the four taxa included in the test, followed by two columns that represents the frequencies of `ABAB` and `ABBA` site patterns for the four taxa. The subsequent three columns represents test results, in the order of `D-statistic`, `Z-scare`, and `P-value`. Using the $\alpha$ level that is set as 0.05 by default (optional argument `pval=0.05`), the significant test will have `*` at the last column.
+
+By setting the optional argument `writecsv=true`, the results can be locally stored in a `.csv` format. By default, `writecsv=false`. This `.csv` file will be named as `Dstat-out.csv` by default, but can be modified by a user using the optional argument `filename`.
 
 ```@julia
 save csv
