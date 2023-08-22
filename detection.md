@@ -78,7 +78,7 @@ A `dataframe` that has 10 columns is displayed at the end of each run. First fou
 By setting the optional argument `writecsv=true`, the results can be locally stored in a `.csv` format. By default, `writecsv=false`. This `.csv` file will be named as `Dstat-out.csv` by default, but can be modified by a user using the optional argument `filename`.
 
 <details>
-<summary> <b>Click here to see the full output</b> </summary>
+<summary> <b>Click here to see the output</b> </summary>
 
 ```@julia
 julia> Dstat(p,"5",display_all=true,writecsv=true,filename="D-stat-test")
