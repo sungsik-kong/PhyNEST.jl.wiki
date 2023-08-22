@@ -11,4 +11,4 @@
 5. [Empirical example: Primate dataset](https://github.com/sungsik-kong/PhyNEST.jl/wiki/empirical)
 6. [Other useful functions](https://github.com/sungsik-kong/PhyNEST.jl/wiki/misc)
     * [*D*-statistic](https://github.com/sungsik-kong/PhyNEST.jl/wiki/dstat)
-    * [HyDe](https://github.com/sungsik-kong/PhyNEST.jl/wiki/dstat)    
+    * [HyDe](https://github.com/sungsik-kong/PhyNEST.jl/wiki/hyde)    
