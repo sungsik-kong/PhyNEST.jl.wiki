@@ -1,6 +1,6 @@
 ## HyDe
 
-Intro
+HyDe is a method originally implemented in a Python module called `phyde` (Pythonic Hybrid Detection). HyDe performs hypothesis tests on triplets of taxa (excluding outgroup) using phylogenetic invariants. See original [documentation](https://hybridization-detection.readthedocs.io) and [here](https://academic.oup.com/sysbio/article/67/5/821/4944070) for further information.
 
 ```@julia
 julia> p=readPhylip("sample_n5h1.txt")
