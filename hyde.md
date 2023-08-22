@@ -25,6 +25,7 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
    2 │ 5         1       2       3        8057   1991   8005  0.497848  47.6571      0.0  *
 ```
 
+A `dataframe` that has 11 columns is displayed at the end of the analysis. First four columns are the four taxa included in the test (outgroup, parent taxon 1, putative hybrid, parental taxon 2), followed by three columns that represents the frequencies of `AABB`, `ABAB` and `ABBA` site patterns for the four taxa. The subsequent three columns represents test results, in the order of `Gamma`, `Z-scare`, and `P-value`. Using the $\alpha$ level that is set as 0.05 by default (optional argument `pval=0.05`), the significant test will have `*` at the last column.
 
 ```@julia
 julia> HyDe(p,"5",display_all=true)
@@ -98,7 +99,9 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
    6 │ sp5out    sp2     sp1     sp3      3418  15909  15841   0.00541444      -0.270586  0.606645
 ```
 
-explain res
+
+
+By setting the optional argument `writecsv=true`, the results can be locally stored in a `.csv` format. By default, `writecsv=false`. This `.csv` file will be named as `Dstat-out.csv` by default, but can be modified by a user using the optional argument `filename`.
 
 ```@julia
 julia> HyDe(p,"5",map="map.txt", display_all=true, writecsv=true)
