@@ -4,7 +4,6 @@ Patterson's *D*-statistic, also known as the ABBA-BABA test, is a commonly used 
 
 In `PhyNEST`, the *D*-statistic can be executed using the function `Dstat`. The mandatory input arguments are the `Phylip` object that contains the site pattern frequency information of the alignment parsed using the function `readPhylip` and the name of the outgroup taxa. By default (the optional argument `display_all=false`), `Dstat` will only show significant tests; whereas by setting `display_all=true`, `Dstat` will display the results for every combination of four taxa in the alignment.
 
-
 ```@julia
 julia> p=readPhylip("sample_n5h1.txt")
 Progress:
@@ -73,7 +72,7 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
 
 </details>
 
-A `dataframe` that has 10 columns is displayed at the end of each run. First four columns are the four taxa included in the test, followed by two columns that represents the frequencies of `ABAB` and `ABBA` site patterns for the four taxa. The subsequent three columns represents test results, in the order of `D-statistic`, `Z-scare`, and `P-value`. Using the $\alpha$ level that is set as 0.05 by default (optional argument `pval=0.05`), the significant test will have `*` at the last column.
+A `dataframe` that has 10 columns is displayed at the end of each anlaysis. First four columns are the four taxa included in the test, followed by two columns that represents the frequencies of `ABAB` and `ABBA` site patterns for the four taxa. The subsequent three columns represents test results, in the order of `D-statistic`, `Z-scare`, and `P-value`. Using the $\alpha$ level that is set as 0.05 by default (optional argument `pval=0.05`), the significant test will have `*` at the last column.
 
 By setting the optional argument `writecsv=true`, the results can be locally stored in a `.csv` format. By default, `writecsv=false`. This `.csv` file will be named as `Dstat-out.csv` by default, but can be modified by a user using the optional argument `filename`.
 

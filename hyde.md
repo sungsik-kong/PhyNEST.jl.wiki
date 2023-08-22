@@ -2,6 +2,8 @@
 
 `HyDe` is a method originally implemented in a Python module called `phyde` (Pythonic Hybrid Detection). HyDe performs hypothesis tests on triplets of taxa (excluding outgroup) using phylogenetic invariants. See original [documentation](https://hybridization-detection.readthedocs.io) and [here](https://academic.oup.com/sysbio/article/67/5/821/4944070) for further information. `HyDe` is partially implemented in `PhyNEST`, in paticular, `run_hyde.py` is replicated in the function `HyDe`.
 
+`HyDe` implementation in `PhyNEST` can be executed using the function `HyDe`. The mandatory input arguments are the `Phylip` object that contains the site pattern frequency information of the alignment parsed using the function `readPhylip` and the name of the outgroup taxa. By default (the optional argument `display_all=false`), `Dstat` will only show significant tests; whereas by setting `display_all=true`, `HyDe` will display the results for every combination of four taxa in the alignment.
+
 ```@julia
 julia> p=readPhylip("sample_n5h1.txt")
 Progress:
@@ -60,9 +62,7 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
   24 │ 5         2       1       3        1991   8057   8005    0.00849951      -0.412067  0.659855
 ```
 
-explain res
-
-Taxon map file is a simple text file with one individual per row and a tab separating the individual's name from the name of the taxon/population/species it belongs to. Unlike in the original python implementation, our implementation does not require the individuals in the map file to be in the same order as the DNA sequence data file with all individuals in a particular taxon group together sequentially. An example of a map file is shown below.
+`HyDe` can also conduct hybrid detection analysis when there are multiple individuals per taxon/population/species. Taxon map file is a simple text file with one individual per row and a tab separating the individual's name from the name of the taxon it belongs to. Unlike in the original python implementation, our implementation does not require the individuals in the map file to be in the same order as the DNA sequence data file with all individuals in a particular taxon group together sequentially. An example of a map file is shown below.
 
 ```@julia
 shell> cat map.txt
@@ -72,6 +72,8 @@ shell> cat map.txt
 1	sp1
 2	sp2
 ```
+
+To use the map file, simply specify the map file using the optional argument `map`. An example is shown below. Even when multiple individuals were designated as an outgroup, simply specify any one of the outgroup taxon. 
 
 ```@julia
 julia> HyDe(p,"5",map="map.txt")
@@ -99,9 +101,7 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
    6 │ sp5out    sp2     sp1     sp3      3418  15909  15841   0.00541444      -0.270586  0.606645
 ```
 
-
-
-By setting the optional argument `writecsv=true`, the results can be locally stored in a `.csv` format. By default, `writecsv=false`. This `.csv` file will be named as `Dstat-out.csv` by default, but can be modified by a user using the optional argument `filename`.
+By setting the optional argument `writecsv=true`, the results can be locally stored in a `.csv` format. By default, `writecsv=false`. This `.csv` file will be named as `HyDe-out.csv` by default, but can be modified by a user using the optional argument `filename`.
 
 ```@julia
 julia> HyDe(p,"5",map="map.txt", display_all=true, writecsv=true)
