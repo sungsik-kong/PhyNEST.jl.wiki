@@ -26,9 +26,6 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
 ```
 
 
-<details>
-<summary> <b>Click here to see the full output</b> </summary>
-
 ```@julia
 julia> HyDe(p,"5",display_all=true)
 Tip: if neccessary, use function showallDF(df) to see all the rows.
@@ -61,8 +58,6 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
   23 │ 5         2       3       1        1991   8005   8057   -0.00872191      -0.408534  0.658559
   24 │ 5         2       1       3        1991   8057   8005    0.00849951      -0.412067  0.659855
 ```
-
-</details>
 
 explain res
 
