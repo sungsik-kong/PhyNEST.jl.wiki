@@ -61,7 +61,7 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
 
 explain res
 
-mapfile
+Taxon map file is a simple text file with one individual per row and a tab separating the individual's name from the name of the taxon/population/species it belongs to. Unlike in the original python implementation, our implementation does not require the individuals in the map file to be in the same order as the DNA sequence data file with all individuals in a particular taxon group together sequentially. An example of a map file is shown below.
 
 ```@julia
 shell> cat map.txt
