@@ -77,11 +77,48 @@ A `dataframe` that has 10 columns is displayed at the end of each run. First fou
 
 By setting the optional argument `writecsv=true`, the results can be locally stored in a `.csv` format. By default, `writecsv=false`. This `.csv` file will be named as `Dstat-out.csv` by default, but can be modified by a user using the optional argument `filename`.
 
+<details>
+<summary> <b>Click here to see the full output</b> </summary>
+
 ```@julia
-save csv
+julia> Dstat(p,"5",display_all=true,writecsv=true,filename="D-stat-test")
+The results are stored as Dstat-out.csv in the working directory.
+Tip: if neccessary, use function showallDF(df) to see all the rows.
+24×10 DataFrame
+ Row │ outgroup  taxa1   taxa2   taxa3   ABAB   ABBA   Dstat        Zscore       Pvalue    significance
+     │ String    String  String  String  Int64  Int64  Float64      Float64      Float64   String
+─────┼──────────────────────────────────────────────────────────────────────────────────────────────────
+   1 │ 5         4       3       1        2573   2611   0.00733025     0.527778  0.298827
+   2 │ 5         4       3       2        2022   2064   0.010279       0.657053  0.255574
+   3 │ 5         4       1       2        2069   2069   0.0            0.0       0.5
+   4 │ 5         3       1       2        8057   1991  -0.603702     -60.5149    1.0
+   5 │ 5         4       1       3        2611   2573  -0.00733025    -0.527778  0.701173
+   6 │ 5         3       4       1       18168   2611  -0.748689    -107.923     1.0
+   7 │ 5         3       1       4        2611  18168   0.748689     107.923     0.0       *
+   8 │ 5         1       4       3       18168   2573  -0.751892    -108.286     1.0
+   9 │ 5         1       3       4        2573  18168   0.751892     108.286     0.0       *
+  10 │ 5         4       2       3        2064   2022  -0.010279      -0.657053  0.744426
+  11 │ 5         3       4       2       23742   2064  -0.840037    -134.946     1.0
+  12 │ 5         3       2       4        2064  23742   0.840037     134.946     0.0       *
+  13 │ 5         2       4       3       23742   2022  -0.843037    -135.317     1.0
+  14 │ 5         2       3       4        2022  23742   0.843037     135.317     0.0       *
+  15 │ 5         4       2       1        2069   2069   0.0            0.0       0.5
+  16 │ 5         1       4       2       23703   2069  -0.839438    -134.761     1.0
+  17 │ 5         1       2       4        2069  23703   0.839438     134.761     0.0       *
+  18 │ 5         2       4       1       23703   2069  -0.839438    -134.761     1.0
+  19 │ 5         2       1       4        2069  23703   0.839438     134.761     0.0       *
+  20 │ 5         3       2       1        1991   8057   0.603702      60.5149    0.0       *
+  21 │ 5         1       3       2        8005   1991  -0.601641     -60.152     1.0
+  22 │ 5         1       2       3        1991   8005   0.601641      60.152     0.0       *
+  23 │ 5         2       3       1        8005   8057   0.00323745     0.410302  0.340792
+  24 │ 5         2       1       3        8057   8005  -0.00323745    -0.410302  0.659208```
+
+shell> ls
+D-stat-test.csv
 ```
 
-introduce the widget weave
+</details>
+
 
 ## HyDe
 
