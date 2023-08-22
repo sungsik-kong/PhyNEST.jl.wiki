@@ -65,7 +65,7 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
   24 │ 5         2       1       3        8057   8005  -0.00323745    -0.410302  0.659208
 ```
 
-explain res
+A dataframe that has 10 columns is displayed at the end of each run. First four columns are the four taxa included in the test, followed by two columns that represents the frequencies of `ABAB` and `ABBA` site patterns for the four taxa. The subsequent three columns represents test results, in the order of `D-statistic`, `Z-scare`, and `P-value`. Using the $\alpha$ level that is set as 0.05 by default (optional argument `pval=0.05`), the significant test will have `*` at the last column.
 
 ```@julia
 save csv
