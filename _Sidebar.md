@@ -10,4 +10,5 @@
 4. [Output](https://github.com/sungsik-kong/PhyNEST.jl/wiki/output)
 5. [Empirical example: Primate dataset](https://github.com/sungsik-kong/PhyNEST.jl/wiki/empirical)
 6. [Other useful functions](https://github.com/sungsik-kong/PhyNEST.jl/wiki/misc)
-    * [Hybrid detection](https://github.com/sungsik-kong/PhyNEST.jl/wiki/detection)
+    * [*D*-statistic](https://github.com/sungsik-kong/PhyNEST.jl/wiki/dstat)
+    * [HyDe](https://github.com/sungsik-kong/PhyNEST.jl/wiki/dstat)    
