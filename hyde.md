@@ -30,7 +30,7 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
 Data frame with 11 columns is displayed at the end of the analysis. First four columns are the four taxa included in the test in the order of `outgroup`, `parent taxon 1`, `putative hybrid`, `parental taxon 2`, followed by three columns that represents the site pattern frequencies `AABB`, `ABAB` and `ABBA` for the four taxa. Next three columns represent test results, estimate of `Gamma`, `Z-scare`, and `P-value`. Using the $\alpha$ level that is set as 0.05 by default (optional argument `pval=0.05`), the significant test will have `*` at the last column.
 
 ```@julia
-julia> HyDe(p,"5",display_all=true)
+julia> df=HyDe(p,"5",display_all=true)
 Tip: if neccessary, use function showallDF(df) to see all the rows.
 24×11 DataFrame
  Row │ outgroup  P1      Hybrid  P2      AABB   ABAB   ABBA   Gamma         Zscore         Pvalue    significance
