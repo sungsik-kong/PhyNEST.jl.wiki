@@ -1,6 +1,6 @@
 ## HyDe
 
-`HyDe` is a method originally implemented in a Python module called `phyde` (Pythonic Hybrid Detection). HyDe performs hypothesis tests on triplets of taxa (excluding outgroup) using phylogenetic invariants. See original [documentation](https://hybridization-detection.readthedocs.io) and [here](https://academic.oup.com/sysbio/article/67/5/821/4944070) for further information. `HyDe` is partially implemented in `PhyNEST`, in paticular, `run_hyde.py` is replicated in the function `HyDe`.
+`HyDe` is a method originally proposed in [Blischak et al., (2018)](https://academic.oup.com/sysbio/article/67/5/821/4944070) and is implemented in a Python module called `phyde` (Pythonic Hybrid Detection). HyDe performs hypothesis tests on quartets of taxa (including outgroup) using phylogenetic invariants. See original [documentation](https://hybridization-detection.readthedocs.io) for more information. `HyDe` is partially implemented in `PhyNEST`, in paticular, `run_hyde.py` is replicated in the function `HyDe`.
 
 `HyDe` implementation in `PhyNEST` can be executed using the function `HyDe`. The mandatory input arguments are the `Phylip` object that contains the site pattern frequency information of the alignment parsed using the function `readPhylip` and the name of the outgroup taxa. By default (the optional argument `display_all=false`), `Dstat` will only show significant tests; whereas by setting `display_all=true`, `HyDe` will display the results for every combination of four taxa in the alignment.
 
