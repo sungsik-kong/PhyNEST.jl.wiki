@@ -1,0 +1,5 @@
+5	sp5out
+4	sp5out
+3	sp3
+1	sp1
+2	sp2
