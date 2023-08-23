@@ -73,10 +73,10 @@ shell> cat map.txt
 2	sp2
 ```
 
-To use the map file, simply specify the map file using the optional argument `map`. An example is shown below. Even when multiple individuals were designated as an outgroup, simply specify any one of the outgroup taxon. 
+To use the map file, simply specify the map file using the optional argument `map`. When multiple individuals were assigned as an outgroup population/species, simply specify any one of the outgroup taxon. An example is shown below. 
 
 ```@julia
-julia> HyDe(p,"5",map="map.txt")
+julia> df=HyDe(p,"5",map="map.txt")
 Map file [map.txt] provided.
 Tip: if neccessary, use function showallDF(df) to see all the rows.
 2×11 DataFrame
@@ -86,7 +86,7 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
    1 │ sp5out    sp3     sp2     sp1     15841   3418  15909  0.501365  49.4337      0.0  *
    2 │ sp5out    sp1     sp2     sp3     15909   3418  15841  0.498635  49.4337      0.0  *
 
-julia> HyDe(p,"5",map="map.txt", display_all=true)
+julia> df=HyDe(p,"5",map="map.txt", display_all=true)
 Map file [map.txt] provided.
 Tip: if neccessary, use function showallDF(df) to see all the rows.
 6×11 DataFrame
@@ -101,10 +101,10 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
    6 │ sp5out    sp2     sp1     sp3      3418  15909  15841   0.00541444      -0.270586  0.606645
 ```
 
-By setting the optional argument `writecsv=true`, the results can be locally stored in a `.csv` format. By default, `writecsv=false`. This `.csv` file will be named as `HyDe-out.csv` by default, but can be modified by a user using the optional argument `filename`.
+By setting the optional argument `writecsv=true` (by default, `writecsv=false`), the results can be locally stored in a `.csv` file. This `.csv` file will be named as `HyDe-out.csv` by default, but can be modified by a user using the optional argument `filename`.
 
 ```@julia
-julia> HyDe(p,"5",map="map.txt", display_all=true, writecsv=true)
+julia> df=HyDe(p,"5",map="map.txt", display_all=true, writecsv=true)
 Map file [map.txt] provided.
 The results are stored as HyDe-out.csv in the working directory.
 Tip: if neccessary, use function showallDF(df) to see all the rows.
