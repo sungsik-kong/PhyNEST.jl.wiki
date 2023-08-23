@@ -62,7 +62,7 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
   24 │ 5         2       1       3        1991   8057   8005    0.00849951      -0.412067  0.659855
 ```
 
-`HyDe` can also conduct hybrid detection analysis when there are multiple individuals per taxon/population/species. Taxon map file is a simple text file with one individual per row and a tab separating the individual's name from the name of the taxon it belongs to. Unlike in the original python implementation, our implementation does not require the individuals in the map file to be in the same order as the DNA sequence data file with all individuals in a particular taxon group together sequentially. An example of a map file is shown below.
+`HyDe` can also conduct hybrid detection analysis with multiple individuals per population/species. In this case, a `map` file is required. Taxon map file is a simple text file with one individual per row and a tab separating the individual's name as appear in the alignment from the name of the population/species it belongs to. Unlike in the original python implementation, our implementation does not require the individuals in the map file to be in the same order as the DNA sequence data file with all individuals in a particular taxon group together sequentially. An example of a map file is shown below.
 
 ```@julia
 shell> cat map.txt
