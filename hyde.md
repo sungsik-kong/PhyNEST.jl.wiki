@@ -17,7 +17,7 @@ Alignment length (b.p): 1000000
 Site patterns frequencies for 120 quartets computed and stored.
 Try `show_sp()` function to see all quartet site patterns.
 
-julia> HyDe(p,"5")
+julia> df=HyDe(p,"5")
 Tip: if neccessary, use function showallDF(df) to see all the rows.
 2×11 DataFrame
  Row │ outgroup  P1      Hybrid  P2      AABB   ABAB   ABBA   Gamma     Zscore   Pvalue   significance
