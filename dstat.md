@@ -1,8 +1,8 @@
 ## Patterson's D-statistic
 
-Patterson's *D*-statistic, also known as the ABBA-BABA test, is a commonly used statistical test to detect introgression. In short, it considers ancestral (`A`) and derived (`B`) alleles across the genomes of four taxa. Two particular allelic patterns `ABBA` and `BABA` (or `ABAB` depending on the order of the four taxa) should occur equally frequent in the absence of introgression. Significantly different frequencies of the two patterns represents the presence of introgression. See [Green et al. (2010)](https://www.science.org/doi/10.1126/science.1188021) and [Durand et al. (2011)](https://academic.oup.com/mbe/article/28/8/2239/1052492?login=true) for more information.
+Patterson's *D*-statistic, also known as the ABBA-BABA test, is a commonly used statistical test to detect introgression. In short, it considers ancestral (`A`) and derived (`B`) alleles across the genomes of four taxa. Two particular allelic patterns `ABBA` and `BABA` (or `ABAB` depending on the order of the four taxa) should occur equally frequent in the absence of introgression. Significantly different frequencies of the two patterns represents the presence of introgression, assuming equal substitution rates and unlinked loci. See [Green et al. (2010)](https://www.science.org/doi/10.1126/science.1188021) and [Durand et al. (2011)](https://academic.oup.com/mbe/article/28/8/2239/1052492?login=true) for more information.
 
-In `PhyNEST`, the *D*-statistic can be executed using the function `Dstat`. The mandatory input arguments are the `Phylip` object that contains the site pattern frequency information of the alignment parsed using the function `readPhylip` and the name of the outgroup taxa. By default (the optional argument `display_all=false`), `Dstat` will only show significant tests; whereas by setting `display_all=true`, `Dstat` will display the results for every combination of four taxa in the alignment.
+In `PhyNEST`, the *D*-statistic can be executed using the function `Dstat`. The mandatory input arguments are the `Phylip` object that contains the site pattern frequency information of the alignment parsed using the function `readPhylip` and the name of the outgroup taxa as appears in the sequence alignment. By default (the optional argument `display_all=false`), `Dstat` will only show significant tests; whereas by setting `display_all=true`, `Dstat` will display the results for every combination of four taxa in the alignment.
 
 ```@julia
 julia> p=readPhylip("sample_n5h1.txt")
@@ -31,7 +31,6 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
    6 │ 5         2       1       4        2069  23703  0.839438  134.761       0.0  *
    7 │ 5         3       2       1        1991   8057  0.603702   60.5149      0.0  *
    8 │ 5         1       2       3        1991   8005  0.601641   60.152       0.0  *
-
 
 julia> Dstat(p,"5",display_all=true)
 Tip: if neccessary, use function showallDF(df) to see all the rows.
@@ -65,9 +64,7 @@ Tip: if neccessary, use function showallDF(df) to see all the rows.
   24 │ 5         2       1       3        8057   8005  -0.00323745    -0.410302  0.659208
 ```
 
-
-
-A `dataframe` that has 10 columns is displayed at the end of each anlaysis. First four columns are the four taxa included in the test, followed by two columns that represents the frequencies of `ABAB` and `ABBA` site patterns for the four taxa. The subsequent three columns represents test results, in the order of `D-statistic`, `Z-scare`, and `P-value`. Using the $\alpha$ level that is set as 0.05 by default (optional argument `pval=0.05`), the significant test will have `*` at the last column.
+A data frame that has 10 columns is displayed at the end of each analysis. First four columns are the four taxa included in the test, followed by two columns that represents the frequencies of `ABAB` and `ABBA` site patterns for the four taxa. The subsequent three columns represents test results, in the order of `D-statistic`, `Z-scare`, and `P-value`. Using the $\alpha$ level that is set as 0.05 by default (optional argument `pval=0.05`), the significant test will have `*` at the last column.
 
 By setting the optional argument `writecsv=true`, the results can be locally stored in a `.csv` format. By default, `writecsv=false`. This `.csv` file will be named as `Dstat-out.csv` by default, but can be modified by a user using the optional argument `filename`.
 
