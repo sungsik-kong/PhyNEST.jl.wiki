@@ -4,6 +4,8 @@ Welcome to the [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl) (**Phy**l
 
 - [Botany 2023](https://2023.botanyconference.org): [Methodological advances in reticulate evolution](https://2023.botanyconference.org/workshops.html) (Boise, ID., USA) ([Slides](slides/Kong-Botany2023-workshop.pdf))
 
+## Documentation
+Please see [here](https://sungsik-kong.github.io/PhyNEST.jl/) for detailed documentation of [`PhyNEST`](https://github.com/sungsik-kong/PhyNEST.jl).
 
 ## Topics covered
 
