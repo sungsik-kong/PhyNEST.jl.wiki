@@ -76,6 +76,5 @@ julia> PhyNEST.cmc(df.Pvalue)
 
 ## Citation
 If you use `GHDet`, please cite:
-```
+
 Md Rejuan Haque and Laura Kubatko (2022) A global test of hybrid ancestry from genome-scale data. Preprint available online on *BioRxiv* at [https://doi.org/10.1101/2023.02.24.529943](https://doi.org/10.1101/2023.02.24.529943).
-```
