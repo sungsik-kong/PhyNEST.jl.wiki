@@ -1,5 +1,5 @@
 ## Background
-`GHDet` (Global Hybridization Detection using Phylogenetic Invariants) is a method that can detect if there is any hybridization event given a set of taxa. This method is originally implemented in a python package [`pyghdet`](https://pypi.org/project/pyghdet/) (Pythonic Global Hybridization Detection). Current implentation in `PhyNEST` uses the p-values computed for triplets in `HyDe`.
+`GHDet` (Global Hybridization Detection using Phylogenetic Invariants) is a method that can detect if there is any hybridization event given a set of taxa. This method is originally implemented in a python package [`pyghdet`](https://pypi.org/project/pyghdet/) (Pythonic Global Hybridization Detection). Current implentation in `PhyNEST` uses the p-values computed for triplets in `HyDe`. 
 
 ## GHDet using HyDe output
 ```@julia
@@ -69,6 +69,13 @@ julia> PhyNEST.cct(df.Pvalue)
 
 julia> PhyNEST.cmc(df.Pvalue)
 1.9999999999999998e-17
-``````
+```
 
 ## Interpretation
+
+
+## Citation
+If you use `GHDet`, please cite:
+```
+Md Rejuan Haque and Laura Kubatko (2022) A global test of hybrid ancestry from genome-scale data. Preprint available online on *BioRxiv* at [https://doi.org/10.1101/2023.02.24.529943](https://doi.org/10.1101/2023.02.24.529943).
+```
