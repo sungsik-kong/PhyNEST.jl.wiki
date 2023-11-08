@@ -11,4 +11,5 @@
 5. [Empirical example: Primate dataset](https://github.com/sungsik-kong/PhyNEST.jl/wiki/empirical)
 6. [Hybrid detection](https://github.com/sungsik-kong/PhyNEST.jl/wiki/misc)
     * [*D*-statistic](https://github.com/sungsik-kong/PhyNEST.jl/wiki/dstat)
-    * [HyDe](https://github.com/sungsik-kong/PhyNEST.jl/wiki/hyde)    
+    * [HyDe](https://github.com/sungsik-kong/PhyNEST.jl/wiki/hyde)
+    * [GHDet](https://github.com/sungsik-kong/PhyNEST.jl/wiki/ghdet)
