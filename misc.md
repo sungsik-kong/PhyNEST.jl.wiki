@@ -2,3 +2,4 @@ On top of phylognetic network analysis, `PhyNEST` can also perform multiple usef
 
  - [*D*-statistic](https://github.com/sungsik-kong/PhyNEST.jl/wiki/dstat)
  - [HyDe](https://github.com/sungsik-kong/PhyNEST.jl/wiki/hyde)
+ - [GHDet](https://github.com/sungsik-kong/PhyNEST.jl/wiki/ghdet)
