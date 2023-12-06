@@ -4,7 +4,7 @@ While analyzing DNA sequence data for several species, one might want to perform
 `GHDet` (Global Hybridization Detection using Phylogenetic Invariants) is a method that can detect if there is any hybridization event given a set of taxa. This method is originally implemented in a python package [`pyghdet`](https://pypi.org/project/pyghdet/) (Pythonic Global Hybridization Detection). Current implentation in `PhyNEST` uses the p-values computed for all triplets (whether or not the significance was found) in `HyDe` using the argument `display_all=true`.
 
 
-## The Cauchy Combination Test
+### The Cauchy Combination Test
 Let $p_i$ be the individual p-values obtained by using HyDe, for $i=1,2, \cdots, l$. Then, the Cauchy combination test statistic is defined as 
 
 $T=\sum_{i=1}^{l} \omega_i \tan\{ (0.5-p_i) \pi \}$,
@@ -19,7 +19,7 @@ $p_{MCM} = 2 \times min \{ p_c , p_m, 0.5 \}$ ,
 
 where $p_c$ is the p-values from the Cauchy combination test and $p_m$ is the p-values from the MinP test. Note that $p_m = l \times min(p_1, p_2, \cdots, p_l)$ with $l$ being the number of individual tests. If the p-value ($p_{MCM}$ is smaller than a pre-defined level of significance $(\alpha)$ (e.g., $\alpha = 0.05)$, we reject the global null and decide that there are at least one hybrid species in the data set.
 
-## GHDet using HyDe output
+### GHDet using HyDe output
 ```@julia
 julia> p=readPhylip("sample_n5h1.txt")
 
