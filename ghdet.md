@@ -1,6 +1,23 @@
 ## Background
 `GHDet` (Global Hybridization Detection using Phylogenetic Invariants) is a method that can detect if there is any hybridization event given a set of taxa. This method is originally implemented in a python package [`pyghdet`](https://pypi.org/project/pyghdet/) (Pythonic Global Hybridization Detection). Current implentation in `PhyNEST` uses the p-values computed for all triplets (whether or not the significance was found) in `HyDe` using the argument `display_all=true`.
 
+While analyzing DNA sequence data for several species, one might want to perform a network or a tree analysis depending on the presence or absence of one or more hybrid species in the data set. Thus, it might be a good idea to first decide which of these two might be the right way to go. To do that, one might want to perform a hypothesis test to assess whether there are any hybrid species present in the data set. In the current literature, some tests provide p-values on testing whether a given species is a hybrid of two selected parents (e.g., `HyDe`). However, we want to test global hypotheses whether there is any hybrid in the data set or not. One way to perform this global test is by incorporating individual p-values from `HyDe` in a combination test framework. The two combination tests that might be useful in this regard are the Cauchy combination test and the Cauchy-Min P-Cauchy (CMC) test. A brief description of these two tests is as follows:
+
+## The Cauchy Combination Test
+Let $p_i$ be the individual p-values obtained by using HyDe, for $i=1,2, \cdots, l$. Then, the Cauchy combination test statistic is defined as 
+
+$T=\sum_{i=1}^{l} \omega_i \tan\{ (0.5-p_i) \pi \}$,
+
+where the weights $\omega_i$'s are nonnegative and $\sum_{i=1}^{l} \omega_i=1$. Under the global null hypothesis that there are no hybrid species in the data set, the above statistic converges to a standard Cauchy distribution even when there is an arbitrary correlation structure between the individual p-values. Using the cutoff value from a standard Cauchy distribution, one can decide whether or not the global null hypothesis can be rejected.
+
+## The MCM Test
+
+The MCM test is a hybrid between the Cauchy combination test and the MinP test. The test statistic for the MCM test is as follows:
+
+$p_{MCM} = 2 \times min \{ p_c , p_m, 0.5 \}$ ,
+
+where $p_c$ is the p-values from the Cauchy combination test and $p_m$ is the p-values from the MinP test. Note that $p_m = l \times min(p_1, p_2, \cdots, p_l)$ with $l$ being the number of individual tests. If the p-value ($p_{MCM}$ is smaller than a pre-defined level of significance $(\alpha)$ (e.g., $\alpha = 0.05)$, we reject the global null and decide that there are at least one hybrid species in the data set.
+
 ## GHDet using HyDe output
 ```@julia
 julia> p=readPhylip("sample_n5h1.txt")
@@ -72,6 +89,7 @@ julia> PhyNEST.cmc(df.Pvalue)
 ```
 
 ## Interpretation
+There are two steps to perform a global test for hybrid detection. The first step involves obtaining individual p-values using a test such as `HyDe`, and the second step is to perform a Cauchy combination test or an MCM test using the individual p-values. In the end, one is left with a single p-value. If the p-value obtained from the Cauchy combination test or the MCM test is smaller than a pre-defined (chosen before looking at the data or individual p-values) then we decide to reject the null hypothesis that there is no hybrid in the data. This would then mean that there is evidence that the data may contain at least one hybrid species and thus a network analysis would be more appropriate. On the other hand, if the obtained p-value from the combination test is bigger than the pre-defined level of significance, one may decide to perform a tree analysis for the data as no evidence of the presence of hybridization was obtained from the data. 
 
 
 ## Citation
