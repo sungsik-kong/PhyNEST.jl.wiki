@@ -11,7 +11,7 @@ $T=\sum_{i=1}^{l} \omega_i \tan\{ (0.5-p_i) \pi \}$,
 
 where the weights $\omega_i$'s are nonnegative and $\sum_{i=1}^{l} \omega_i=1$. Under the global null hypothesis that there are no hybrid species in the data set, the above statistic converges to a standard Cauchy distribution even when there is an arbitrary correlation structure between the individual p-values. Using the cutoff value from a standard Cauchy distribution, one can decide whether or not the global null hypothesis can be rejected.
 
-## The MCM Test
+### The MCM Test
 
 The MCM test is a hybrid between the Cauchy combination test and the MinP test. The test statistic for the MCM test is as follows:
 
@@ -19,7 +19,7 @@ $p_{MCM} = 2 \times min \{ p_c , p_m, 0.5 \}$ ,
 
 where $p_c$ is the p-values from the Cauchy combination test and $p_m$ is the p-values from the MinP test. Note that $p_m = l \times min(p_1, p_2, \cdots, p_l)$ with $l$ being the number of individual tests. If the p-value ($p_{MCM}$ is smaller than a pre-defined level of significance $(\alpha)$ (e.g., $\alpha = 0.05)$, we reject the global null and decide that there are at least one hybrid species in the data set.
 
-### GHDet using HyDe output
+## GHDet using HyDe output
 ```@julia
 julia> p=readPhylip("sample_n5h1.txt")
 
