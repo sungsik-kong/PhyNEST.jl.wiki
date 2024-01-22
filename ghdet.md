@@ -9,7 +9,7 @@ Let $p_i$ be the individual p-values obtained by using HyDe, for $i=1,2, \cdots,
 
 $$T= \sum_{i=1}^l \omega_i \tan\{ (0.5-p_i) \pi \},$$
 
-where the weights $\omega_i$'s are nonnegative and $$\sum_{i=1}^{l} \omega_i=1$$. Under the global null hypothesis that there are no hybrid species in the data set, the above statistic converges to a standard Cauchy distribution even when there is an arbitrary correlation structure between the individual p-values. Using the cutoff value from a standard Cauchy distribution, one can decide whether or not the global null hypothesis can be rejected.
+where the weights $\omega_i$'s are nonnegative and $$\sum_{i=1}^{l} \omega_i=1.$$ Under the global null hypothesis that there are no hybrid species in the data set, the above statistic converges to a standard Cauchy distribution even when there is an arbitrary correlation structure between the individual p-values. Using the cutoff value from a standard Cauchy distribution, one can decide whether or not the global null hypothesis can be rejected.
 
 ### The MCM Test
 
