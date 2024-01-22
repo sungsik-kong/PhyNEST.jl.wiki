@@ -15,7 +15,7 @@ where the weights $\omega_i$'s are nonnegative and $$\sum_{i=1}^{l} \omega_i=1.$
 
 The MCM test is a hybrid between the Cauchy combination test and the MinP test. The test statistic for the MCM test is as follows:
 
-$$p_{MCM} = 2 \times min { p_c , p_m, 0.5 }$$,
+$$p_{MCM} = 2 \times min \{ p_c , p_m, 0.5 \}$$,
 
 where $p_c$ is the p-values from the Cauchy combination test and $p_m$ is the p-values from the MinP test. Note that $p_m = l \times min(p_1, p_2, \cdots, p_l)$ with $l$ being the number of individual tests. If the p-value ($p_{MCM}$ is smaller than a pre-defined level of significance $(\alpha)$ (e.g., $\alpha = 0.05)$, we reject the global null and decide that there are at least one hybrid species in the data set.
 
